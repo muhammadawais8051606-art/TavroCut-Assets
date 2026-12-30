@@ -1,0 +1,7 @@
+{
+    "id":  "pulse_loop",
+    "name":  "Pulse Loop",
+    "mode":  "loop",
+    "speed":  1,
+    "scaleRange":  0.08
+}

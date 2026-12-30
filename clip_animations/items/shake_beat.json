@@ -1,0 +1,9 @@
+{
+    "id":  "shake_beat",
+    "name":  "Shake Beat",
+    "mode":  "in",
+    "durationSec":  0.45,
+    "easing":  "dampedSpring",
+    "shakeAmpPx":  14,
+    "shakeFreqHz":  18
+}

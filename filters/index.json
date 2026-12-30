@@ -1,0 +1,152 @@
+{
+    "category":  "filters",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  12,
+    "items":  [
+                  {
+                      "id":  "8k_clarity",
+                      "name":  "8K Clarity",
+                      "category":  "filters",
+                      "subCategory":  "Trending",
+                      "file":  "filters/items/8k_clarity.json",
+                      "preview":  {
+                                      "tint":  "#06B6D4"
+                                  },
+                      "sizeBytes":  153,
+                      "version":  1
+                  },
+                  {
+                      "id":  "4k_crisp",
+                      "name":  "4K Crisp",
+                      "category":  "filters",
+                      "subCategory":  "Trending",
+                      "file":  "filters/items/4k_crisp.json",
+                      "preview":  {
+                                      "tint":  "#38BDF8"
+                                  },
+                      "sizeBytes":  148,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clear_ii",
+                      "name":  "Clear II",
+                      "category":  "filters",
+                      "subCategory":  "Clean",
+                      "file":  "filters/items/clear_ii.json",
+                      "preview":  {
+                                      "tint":  "#E2E8F0"
+                                  },
+                      "sizeBytes":  150,
+                      "version":  1
+                  },
+                  {
+                      "id":  "oppenheimer",
+                      "name":  "Oppenheimer",
+                      "category":  "filters",
+                      "subCategory":  "Cinema",
+                      "file":  "filters/items/oppenheimer.json",
+                      "preview":  {
+                                      "tint":  "#D97706"
+                                  },
+                      "sizeBytes":  172,
+                      "version":  1
+                  },
+                  {
+                      "id":  "teal_orange",
+                      "name":  "Teal Orange",
+                      "category":  "filters",
+                      "subCategory":  "Cinema",
+                      "file":  "filters/items/teal_orange.json",
+                      "preview":  {
+                                      "tint":  "#0D9488"
+                                  },
+                      "sizeBytes":  177,
+                      "version":  1
+                  },
+                  {
+                      "id":  "moody_fall",
+                      "name":  "Moody Fall",
+                      "category":  "filters",
+                      "subCategory":  "Mood",
+                      "file":  "filters/items/moody_fall.json",
+                      "preview":  {
+                                      "tint":  "#B45309"
+                                  },
+                      "sizeBytes":  149,
+                      "version":  1
+                  },
+                  {
+                      "id":  "vintage_90s",
+                      "name":  "Vintage 90s",
+                      "category":  "filters",
+                      "subCategory":  "Retro",
+                      "file":  "filters/items/vintage_90s.json",
+                      "preview":  {
+                                      "tint":  "#A855F7"
+                                  },
+                      "sizeBytes":  152,
+                      "version":  1
+                  },
+                  {
+                      "id":  "noir_bw",
+                      "name":  "Noir B\u0026W",
+                      "category":  "filters",
+                      "subCategory":  "B\u0026W",
+                      "file":  "filters/items/noir_bw.json",
+                      "preview":  {
+                                      "tint":  "#64748B"
+                                  },
+                      "sizeBytes":  129,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cyber_night",
+                      "name":  "Cyber Night",
+                      "category":  "filters",
+                      "subCategory":  "Neon",
+                      "file":  "filters/items/cyber_night.json",
+                      "preview":  {
+                                      "tint":  "#EC4899"
+                                  },
+                      "sizeBytes":  151,
+                      "version":  1
+                  },
+                  {
+                      "id":  "warm_gold",
+                      "name":  "Warm Gold",
+                      "category":  "filters",
+                      "subCategory":  "Warm",
+                      "file":  "filters/items/warm_gold.json",
+                      "preview":  {
+                                      "tint":  "#F59E0B"
+                                  },
+                      "sizeBytes":  153,
+                      "version":  1
+                  },
+                  {
+                      "id":  "emerald_film",
+                      "name":  "Emerald Film",
+                      "category":  "filters",
+                      "subCategory":  "Cinema",
+                      "file":  "filters/items/emerald_film.json",
+                      "preview":  {
+                                      "tint":  "#10B981"
+                                  },
+                      "sizeBytes":  153,
+                      "version":  1
+                  },
+                  {
+                      "id":  "soft_portrait",
+                      "name":  "Soft Portrait",
+                      "category":  "filters",
+                      "subCategory":  "Portrait",
+                      "file":  "filters/items/soft_portrait.json",
+                      "preview":  {
+                                      "tint":  "#FDA4AF"
+                                  },
+                      "sizeBytes":  181,
+                      "version":  1
+                  }
+              ]
+}

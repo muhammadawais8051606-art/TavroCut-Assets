@@ -1,0 +1,6 @@
+{
+    "id":  "burn_fade",
+    "name":  "Burn Fade",
+    "ffmpegXfade":  "fadeblack",
+    "defaultDurationSec":  0.55
+}

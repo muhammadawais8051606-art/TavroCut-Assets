@@ -1,0 +1,9 @@
+{
+    "id":  "podcast_quote",
+    "name":  "Podcast Quote",
+    "textColor":  "#F8FAFC",
+    "backgroundColor":  "#141923",
+    "backgroundOpacity":  0.82,
+    "backgroundStyle":  "pill",
+    "isItalic":  true
+}

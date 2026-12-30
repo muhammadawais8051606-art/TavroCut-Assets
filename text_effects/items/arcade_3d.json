@@ -1,0 +1,9 @@
+{
+    "id":  "arcade_3d",
+    "name":  "Arcade 3D",
+    "textColor":  "#E9D5FF",
+    "strokeColor":  "#581C87",
+    "strokeWidth":  4,
+    "shadowColor":  "#C026D3",
+    "shadowOffsetY":  4
+}

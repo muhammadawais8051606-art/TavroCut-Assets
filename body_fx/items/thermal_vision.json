@@ -1,0 +1,10 @@
+{
+    "id":  "thermal_vision",
+    "name":  "Thermal Vision",
+    "palette":  [
+                    "#1E1B4B",
+                    "#7C3AED",
+                    "#EF4444",
+                    "#FACC15"
+                ]
+}

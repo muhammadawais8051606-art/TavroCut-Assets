@@ -1,0 +1,8 @@
+{
+    "id":  "scale_elastic",
+    "name":  "Scale Elastic",
+    "mode":  "in",
+    "durationSec":  0.6,
+    "easing":  "elasticOut",
+    "scaleFrom":  0
+}

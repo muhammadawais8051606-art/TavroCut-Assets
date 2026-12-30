@@ -1,0 +1,8 @@
+{
+    "id":  "chromatic_split",
+    "name":  "Chromatic Split",
+    "params":  {
+                   "offsetPx":  5,
+                   "angleDeg":  0
+               }
+}

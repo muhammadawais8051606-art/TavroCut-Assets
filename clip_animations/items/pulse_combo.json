@@ -1,0 +1,9 @@
+{
+    "id":  "pulse_combo",
+    "name":  "Pulse Combo",
+    "mode":  "combo",
+    "durationSec":  1,
+    "easing":  "sineInOut",
+    "scalePeak":  1.08,
+    "cycles":  2
+}

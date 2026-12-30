@@ -1,0 +1,9 @@
+{
+    "id":  "editor_red",
+    "name":  "Editor Red",
+    "textColor":  "#FFFFFF",
+    "backgroundColor":  "#DC2626",
+    "backgroundStyle":  "pill",
+    "isBold":  true,
+    "inAnimationId":  "pop_bounce"
+}

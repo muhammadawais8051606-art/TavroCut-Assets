@@ -1,0 +1,6 @@
+{
+    "id":  "slide_push",
+    "name":  "Slide Push",
+    "ffmpegXfade":  "slideleft",
+    "defaultDurationSec":  0.45
+}

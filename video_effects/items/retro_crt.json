@@ -1,0 +1,8 @@
+{
+    "id":  "retro_crt",
+    "name":  "Retro CRT",
+    "params":  {
+                   "scanlines":  0.6,
+                   "curvature":  0.25
+               }
+}

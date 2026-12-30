@@ -1,0 +1,8 @@
+{
+    "id":  "ice_frost",
+    "name":  "Ice Frost",
+    "gradientStart":  "#F0F9FF",
+    "gradientEnd":  "#38BDF8",
+    "glowColor":  "#0EA5E9",
+    "glowRadius":  12
+}

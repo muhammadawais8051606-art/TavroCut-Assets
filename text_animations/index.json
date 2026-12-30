@@ -1,0 +1,152 @@
+{
+    "category":  "text_animations",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  12,
+    "items":  [
+                  {
+                      "id":  "typewriter",
+                      "name":  "Typewriter",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/typewriter.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  132,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pop_bounce",
+                      "name":  "Pop Bounce",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/pop_bounce.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  159,
+                      "version":  1
+                  },
+                  {
+                      "id":  "slide_up",
+                      "name":  "Slide Up",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/slide_up.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  152,
+                      "version":  1
+                  },
+                  {
+                      "id":  "wave_loop",
+                      "name":  "Wave Loop",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "file":  "text_animations/items/wave_loop.json",
+                      "preview":  {
+                                      "mode":  "loop"
+                                  },
+                      "sizeBytes":  120,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_reveal",
+                      "name":  "Glitch Reveal",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/glitch_reveal.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  134,
+                      "version":  1
+                  },
+                  {
+                      "id":  "neon_flicker",
+                      "name":  "Neon Flicker",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "file":  "text_animations/items/neon_flicker.json",
+                      "preview":  {
+                                      "mode":  "loop"
+                                  },
+                      "sizeBytes":  129,
+                      "version":  1
+                  },
+                  {
+                      "id":  "scale_elastic",
+                      "name":  "Scale Elastic",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/scale_elastic.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  162,
+                      "version":  1
+                  },
+                  {
+                      "id":  "blur_in",
+                      "name":  "Blur In",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/blur_in.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  145,
+                      "version":  1
+                  },
+                  {
+                      "id":  "drop_shadow_bounce",
+                      "name":  "Drop Shadow Bounce",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "file":  "text_animations/items/drop_shadow_bounce.json",
+                      "preview":  {
+                                      "mode":  "in"
+                                  },
+                      "sizeBytes":  179,
+                      "version":  1
+                  },
+                  {
+                      "id":  "fade_out",
+                      "name":  "Fade Out",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "file":  "text_animations/items/fade_out.json",
+                      "preview":  {
+                                      "mode":  "out"
+                                  },
+                      "sizeBytes":  124,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pulse_loop",
+                      "name":  "Pulse Loop",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "file":  "text_animations/items/pulse_loop.json",
+                      "preview":  {
+                                      "mode":  "loop"
+                                  },
+                      "sizeBytes":  124,
+                      "version":  1
+                  },
+                  {
+                      "id":  "kinetic_zoom",
+                      "name":  "Kinetic Zoom",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "file":  "text_animations/items/kinetic_zoom.json",
+                      "preview":  {
+                                      "mode":  "out"
+                                  },
+                      "sizeBytes":  153,
+                      "version":  1
+                  }
+              ]
+}

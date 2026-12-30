@@ -1,0 +1,10 @@
+{
+    "id":  "prime_fire",
+    "name":  "Prime Fire",
+    "textColor":  "#FACC15",
+    "strokeColor":  "#991B1B",
+    "strokeWidth":  4,
+    "glowColor":  "#F97316",
+    "glowRadius":  12,
+    "isBold":  true
+}

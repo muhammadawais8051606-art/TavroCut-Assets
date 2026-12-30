@@ -1,0 +1,7 @@
+{
+    "id":  "typewriter",
+    "name":  "Typewriter",
+    "mode":  "in",
+    "durationSec":  0.8,
+    "type":  "charReveal"
+}

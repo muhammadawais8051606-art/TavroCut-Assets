@@ -1,0 +1,8 @@
+{
+    "id":  "torn_edge",
+    "name":  "Torn Edge",
+    "shape":  "jaggedBand",
+    "jaggedAmp":  0.03,
+    "jaggedFreq":  16,
+    "defaultFeather":  0.03
+}

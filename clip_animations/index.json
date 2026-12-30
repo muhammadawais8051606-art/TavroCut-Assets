@@ -1,0 +1,166 @@
+{
+    "category":  "clip_animations",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  12,
+    "items":  [
+                  {
+                      "id":  "zoom_in",
+                      "name":  "Zoom In",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/zoom_in.json",
+                      "preview":  {
+                                      "scaleTo":  1,
+                                      "curve":  "easeOut",
+                                      "scaleFrom":  0.82
+                                  },
+                      "sizeBytes":  222,
+                      "version":  1
+                  },
+                  {
+                      "id":  "zoom_out",
+                      "name":  "Zoom Out",
+                      "category":  "clip_animations",
+                      "subCategory":  "Out",
+                      "file":  "clip_animations/items/zoom_out.json",
+                      "preview":  {
+                                      "scaleTo":  0.82,
+                                      "curve":  "easeIn",
+                                      "scaleFrom":  1
+                                  },
+                      "sizeBytes":  224,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pendulum",
+                      "name":  "Pendulum",
+                      "category":  "clip_animations",
+                      "subCategory":  "Combo",
+                      "file":  "clip_animations/items/pendulum.json",
+                      "preview":  {
+                                      "curve":  "sine",
+                                      "angleDeg":  6
+                                  },
+                      "sizeBytes":  180,
+                      "version":  1
+                  },
+                  {
+                      "id":  "shake_beat",
+                      "name":  "Shake Beat",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/shake_beat.json",
+                      "preview":  {
+                                      "curve":  "spring",
+                                      "ampPx":  14
+                                  },
+                      "sizeBytes":  186,
+                      "version":  1
+                  },
+                  {
+                      "id":  "swing_left",
+                      "name":  "Swing Left",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/swing_left.json",
+                      "preview":  {
+                                      "curve":  "easeOut",
+                                      "shiftX":  -0.18
+                                  },
+                      "sizeBytes":  193,
+                      "version":  1
+                  },
+                  {
+                      "id":  "bounce_drop",
+                      "name":  "Bounce Drop",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/bounce_drop.json",
+                      "preview":  {
+                                      "curve":  "bounce",
+                                      "shiftY":  -0.25
+                                  },
+                      "sizeBytes":  191,
+                      "version":  1
+                  },
+                  {
+                      "id":  "spin_in",
+                      "name":  "Spin In",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/spin_in.json",
+                      "preview":  {
+                                      "curve":  "easeOut",
+                                      "rotateDeg":  180
+                                  },
+                      "sizeBytes":  183,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_pop",
+                      "name":  "Glitch Pop",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/glitch_pop.json",
+                      "preview":  {
+                                      "curve":  "steps",
+                                      "rgbSplitPx":  8
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "slide_up",
+                      "name":  "Slide Up",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/slide_up.json",
+                      "preview":  {
+                                      "curve":  "easeOut",
+                                      "shiftY":  0.22
+                                  },
+                      "sizeBytes":  186,
+                      "version":  1
+                  },
+                  {
+                      "id":  "flash_cut",
+                      "name":  "Flash Cut",
+                      "category":  "clip_animations",
+                      "subCategory":  "In",
+                      "file":  "clip_animations/items/flash_cut.json",
+                      "preview":  {
+                                      "curve":  "linear",
+                                      "exposureBoost":  0.9
+                                  },
+                      "sizeBytes":  182,
+                      "version":  1
+                  },
+                  {
+                      "id":  "whip_zoom",
+                      "name":  "Whip Zoom",
+                      "category":  "clip_animations",
+                      "subCategory":  "Combo",
+                      "file":  "clip_animations/items/whip_zoom.json",
+                      "preview":  {
+                                      "curve":  "easeInOut",
+                                      "scaleFrom":  1.35
+                                  },
+                      "sizeBytes":  189,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pulse_combo",
+                      "name":  "Pulse Combo",
+                      "category":  "clip_animations",
+                      "subCategory":  "Combo",
+                      "file":  "clip_animations/items/pulse_combo.json",
+                      "preview":  {
+                                      "curve":  "sine",
+                                      "scalePeak":  1.08
+                                  },
+                      "sizeBytes":  180,
+                      "version":  1
+                  }
+              ]
+}

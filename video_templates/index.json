@@ -1,0 +1,120 @@
+{
+    "category":  "video_templates",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "reels_beat_sync",
+                      "name":  "Reels Beat Sync",
+                      "category":  "video_templates",
+                      "subCategory":  "Trending",
+                      "file":  "video_templates/items/reels_beat_sync.json",
+                      "preview":  {
+                                      "slots":  5,
+                                      "accent":  "#06B6D4",
+                                      "durationSec":  12
+                                  },
+                      "sizeBytes":  1592,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cinematic_travel",
+                      "name":  "Cinematic Travel",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinema",
+                      "file":  "video_templates/items/cinematic_travel.json",
+                      "preview":  {
+                                      "slots":  4,
+                                      "accent":  "#F59E0B",
+                                      "durationSec":  14
+                                  },
+                      "sizeBytes":  1373,
+                      "version":  1
+                  },
+                  {
+                      "id":  "product_flash",
+                      "name":  "Product Flash",
+                      "category":  "video_templates",
+                      "subCategory":  "Promo",
+                      "file":  "video_templates/items/product_flash.json",
+                      "preview":  {
+                                      "slots":  4,
+                                      "accent":  "#EF4444",
+                                      "durationSec":  8
+                                  },
+                      "sizeBytes":  1354,
+                      "version":  1
+                  },
+                  {
+                      "id":  "gym_hype_edit",
+                      "name":  "Gym Hype Edit",
+                      "category":  "video_templates",
+                      "subCategory":  "Fitness",
+                      "file":  "video_templates/items/gym_hype_edit.json",
+                      "preview":  {
+                                      "slots":  6,
+                                      "accent":  "#22C55E",
+                                      "durationSec":  10
+                                  },
+                      "sizeBytes":  1815,
+                      "version":  1
+                  },
+                  {
+                      "id":  "vlog_aesthetic",
+                      "name":  "Vlog Aesthetic",
+                      "category":  "video_templates",
+                      "subCategory":  "Vlog",
+                      "file":  "video_templates/items/vlog_aesthetic.json",
+                      "preview":  {
+                                      "slots":  4,
+                                      "accent":  "#EC4899",
+                                      "durationSec":  12
+                                  },
+                      "sizeBytes":  1373,
+                      "version":  1
+                  },
+                  {
+                      "id":  "podcast_shorts",
+                      "name":  "Podcast Shorts",
+                      "category":  "video_templates",
+                      "subCategory":  "Talk",
+                      "file":  "video_templates/items/podcast_shorts.json",
+                      "preview":  {
+                                      "slots":  3,
+                                      "accent":  "#38BDF8",
+                                      "durationSec":  15
+                                  },
+                      "sizeBytes":  1139,
+                      "version":  1
+                  },
+                  {
+                      "id":  "retro_90s_recap",
+                      "name":  "Retro 90s Recap",
+                      "category":  "video_templates",
+                      "subCategory":  "Retro",
+                      "file":  "video_templates/items/retro_90s_recap.json",
+                      "preview":  {
+                                      "slots":  5,
+                                      "accent":  "#A855F7",
+                                      "durationSec":  12.5
+                                  },
+                      "sizeBytes":  1599,
+                      "version":  1
+                  },
+                  {
+                      "id":  "luxury_showcase",
+                      "name":  "Luxury Showcase",
+                      "category":  "video_templates",
+                      "subCategory":  "Luxury",
+                      "file":  "video_templates/items/luxury_showcase.json",
+                      "preview":  {
+                                      "slots":  4,
+                                      "accent":  "#EAB308",
+                                      "durationSec":  10
+                                  },
+                      "sizeBytes":  1376,
+                      "version":  1
+                  }
+              ]
+}

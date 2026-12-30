@@ -1,0 +1,8 @@
+{
+    "id":  "yellow_reels_box",
+    "name":  "Yellow Reels Box",
+    "textColor":  "#0B0E14",
+    "backgroundColor":  "#FACC15",
+    "backgroundStyle":  "pill",
+    "isBold":  true
+}

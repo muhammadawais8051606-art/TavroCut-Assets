@@ -1,0 +1,7 @@
+{
+    "id":  "gradient_sunset",
+    "name":  "Gradient Sunset",
+    "gradientStart":  "#F97316",
+    "gradientEnd":  "#EC4899",
+    "isBold":  true
+}

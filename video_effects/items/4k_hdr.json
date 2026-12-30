@@ -1,0 +1,9 @@
+{
+    "id":  "4k_hdr",
+    "name":  "4K HDR",
+    "params":  {
+                   "clarity":  0.65,
+                   "contrast":  1.14,
+                   "vibrance":  0.22
+               }
+}

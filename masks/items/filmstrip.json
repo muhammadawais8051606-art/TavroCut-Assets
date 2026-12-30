@@ -1,0 +1,8 @@
+{
+    "id":  "filmstrip",
+    "name":  "Filmstrip",
+    "shape":  "roundedRect",
+    "aspectRatio":  2.35,
+    "cornerRadius":  0.04,
+    "defaultFeather":  0.02
+}

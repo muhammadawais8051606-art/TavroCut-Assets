@@ -1,0 +1,8 @@
+{
+    "id":  "mist_glow",
+    "name":  "Mist Glow",
+    "params":  {
+                   "bloom":  0.5,
+                   "radius":  14
+               }
+}

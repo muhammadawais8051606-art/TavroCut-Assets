@@ -1,0 +1,10 @@
+{
+    "id":  "hdr_pop",
+    "name":  "HDR Pop",
+    "brightness":  4,
+    "contrast":  16,
+    "saturation":  12,
+    "clarity":  24,
+    "highlights":  -8,
+    "shadows":  12
+}

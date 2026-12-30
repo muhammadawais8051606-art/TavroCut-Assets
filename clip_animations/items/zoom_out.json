@@ -1,0 +1,11 @@
+{
+    "id":  "zoom_out",
+    "name":  "Zoom Out",
+    "mode":  "out",
+    "durationSec":  0.55,
+    "easing":  "easeInCubic",
+    "scaleFrom":  1,
+    "scaleTo":  0.82,
+    "opacityFrom":  1,
+    "opacityTo":  0
+}

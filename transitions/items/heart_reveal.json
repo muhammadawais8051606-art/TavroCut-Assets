@@ -1,0 +1,7 @@
+{
+    "id":  "heart_reveal",
+    "name":  "Heart Reveal",
+    "ffmpegXfade":  "circlecrop",
+    "defaultDurationSec":  0.65,
+    "shape":  "heart"
+}

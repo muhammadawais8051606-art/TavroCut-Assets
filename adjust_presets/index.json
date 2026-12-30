@@ -1,0 +1,104 @@
+{
+    "category":  "adjust_presets",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "hdr_pop",
+                      "name":  "HDR Pop",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Trending",
+                      "file":  "adjust_presets/items/hdr_pop.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4"
+                                  },
+                      "sizeBytes":  187,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cinema_contrast",
+                      "name":  "Cinema Contrast",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Cinema",
+                      "file":  "adjust_presets/items/cinema_contrast.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B"
+                                  },
+                      "sizeBytes":  180,
+                      "version":  1
+                  },
+                  {
+                      "id":  "warm_glow",
+                      "name":  "Warm Glow",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Warm",
+                      "file":  "adjust_presets/items/warm_glow.json",
+                      "preview":  {
+                                      "accent":  "#FB923C"
+                                  },
+                      "sizeBytes":  143,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cool_tech",
+                      "name":  "Cool Tech",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Cool",
+                      "file":  "adjust_presets/items/cool_tech.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8"
+                                  },
+                      "sizeBytes":  139,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clean_daylight",
+                      "name":  "Clean Daylight",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Clean",
+                      "file":  "adjust_presets/items/clean_daylight.json",
+                      "preview":  {
+                                      "accent":  "#E2E8F0"
+                                  },
+                      "sizeBytes":  154,
+                      "version":  1
+                  },
+                  {
+                      "id":  "deep_dark",
+                      "name":  "Deep Dark",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Mood",
+                      "file":  "adjust_presets/items/deep_dark.json",
+                      "preview":  {
+                                      "accent":  "#475569"
+                                  },
+                      "sizeBytes":  168,
+                      "version":  1
+                  },
+                  {
+                      "id":  "matte_film",
+                      "name":  "Matte Film",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Retro",
+                      "file":  "adjust_presets/items/matte_film.json",
+                      "preview":  {
+                                      "accent":  "#A855F7"
+                                  },
+                      "sizeBytes":  141,
+                      "version":  1
+                  },
+                  {
+                      "id":  "vivid_reels",
+                      "name":  "Vivid Reels",
+                      "category":  "adjust_presets",
+                      "subCategory":  "Trending",
+                      "file":  "adjust_presets/items/vivid_reels.json",
+                      "preview":  {
+                                      "accent":  "#22C55E"
+                                  },
+                      "sizeBytes":  174,
+                      "version":  1
+                  }
+              ]
+}

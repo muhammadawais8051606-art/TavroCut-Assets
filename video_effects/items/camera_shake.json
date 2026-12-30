@@ -1,0 +1,8 @@
+{
+    "id":  "camera_shake",
+    "name":  "Camera Shake",
+    "params":  {
+                   "intensity":  0.5,
+                   "speed":  0.6
+               }
+}

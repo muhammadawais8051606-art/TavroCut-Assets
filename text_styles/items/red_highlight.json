@@ -1,0 +1,8 @@
+{
+    "id":  "red_highlight",
+    "name":  "Red Highlight",
+    "textColor":  "#FFFFFF",
+    "backgroundColor":  "#EF4444",
+    "backgroundStyle":  "hugged_pill",
+    "isBold":  true
+}

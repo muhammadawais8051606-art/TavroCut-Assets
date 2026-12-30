@@ -1,0 +1,6 @@
+{
+    "id":  "white_flash",
+    "name":  "White Flash",
+    "ffmpegXfade":  "fadewhite",
+    "defaultDurationSec":  0.35
+}

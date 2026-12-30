@@ -1,0 +1,9 @@
+{
+    "id":  "swing_left",
+    "name":  "Swing Left",
+    "mode":  "in",
+    "durationSec":  0.5,
+    "easing":  "easeOutBack",
+    "translateXFrom":  -0.18,
+    "rotateFromDeg":  -8
+}

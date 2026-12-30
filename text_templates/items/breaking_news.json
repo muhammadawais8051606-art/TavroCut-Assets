@@ -1,0 +1,9 @@
+{
+    "id":  "breaking_news",
+    "name":  "Breaking News",
+    "textColor":  "#FFFFFF",
+    "backgroundColor":  "#EF4444",
+    "backgroundStyle":  "box",
+    "isAllCaps":  true,
+    "isBold":  true
+}

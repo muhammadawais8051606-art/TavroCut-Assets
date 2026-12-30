@@ -1,0 +1,11 @@
+{
+    "id":  "zoom_in",
+    "name":  "Zoom In",
+    "mode":  "in",
+    "durationSec":  0.55,
+    "easing":  "easeOutCubic",
+    "scaleFrom":  0.82,
+    "scaleTo":  1,
+    "opacityFrom":  0,
+    "opacityTo":  1
+}

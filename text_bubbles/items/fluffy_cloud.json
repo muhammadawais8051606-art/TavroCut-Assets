@@ -1,0 +1,8 @@
+{
+    "id":  "fluffy_cloud",
+    "name":  "Fluffy Cloud",
+    "shape":  "cloud",
+    "fillColor":  "#FFFFFF",
+    "strokeColor":  "#CBD5E1",
+    "textColor":  "#0F172A"
+}

@@ -1,0 +1,9 @@
+{
+    "id":  "glitch_pop",
+    "name":  "Glitch Pop",
+    "mode":  "in",
+    "durationSec":  0.4,
+    "easing":  "steps4",
+    "rgbSplitPx":  8,
+    "scaleFrom":  1.12
+}

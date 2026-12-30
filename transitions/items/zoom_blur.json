@@ -1,0 +1,7 @@
+{
+    "id":  "zoom_blur",
+    "name":  "Zoom Blur",
+    "ffmpegXfade":  "zoomin",
+    "defaultDurationSec":  0.5,
+    "blurStrength":  0.5
+}

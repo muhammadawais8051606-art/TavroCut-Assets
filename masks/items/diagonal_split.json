@@ -1,0 +1,7 @@
+{
+    "id":  "diagonal_split",
+    "name":  "Diagonal Split",
+    "shape":  "halfPlane",
+    "angleDeg":  45,
+    "defaultFeather":  0.05
+}

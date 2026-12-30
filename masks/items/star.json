@@ -1,0 +1,8 @@
+{
+    "id":  "star",
+    "name":  "Star",
+    "shape":  "star",
+    "points":  5,
+    "innerRadiusRatio":  0.45,
+    "defaultFeather":  0.05
+}

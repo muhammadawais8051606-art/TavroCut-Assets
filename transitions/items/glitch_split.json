@@ -1,0 +1,7 @@
+{
+    "id":  "glitch_split",
+    "name":  "Glitch Split",
+    "ffmpegXfade":  "horzopen",
+    "defaultDurationSec":  0.4,
+    "rgbShift":  6
+}

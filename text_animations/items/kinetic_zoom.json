@@ -1,0 +1,8 @@
+{
+    "id":  "kinetic_zoom",
+    "name":  "Kinetic Zoom",
+    "mode":  "out",
+    "durationSec":  0.4,
+    "scaleTo":  1.6,
+    "opacityTo":  0
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "cyan_neon_glow",
+    "name":  "Cyan Neon Glow",
+    "textColor":  "#E0F2FE",
+    "glowColor":  "#06B6D4",
+    "glowRadius":  16,
+    "isBold":  true
+}

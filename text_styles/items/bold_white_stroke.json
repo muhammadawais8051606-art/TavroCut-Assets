@@ -1,0 +1,8 @@
+{
+    "id":  "bold_white_stroke",
+    "name":  "Bold White Stroke",
+    "textColor":  "#FFFFFF",
+    "strokeColor":  "#000000",
+    "strokeWidth":  4,
+    "isBold":  true
+}

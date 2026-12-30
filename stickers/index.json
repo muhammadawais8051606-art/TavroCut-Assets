@@ -1,0 +1,128 @@
+{
+    "category":  "stickers",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  12,
+    "items":  [
+                  {
+                      "id":  "subscribe",
+                      "name":  "Subscribe",
+                      "category":  "stickers",
+                      "subCategory":  "Creator",
+                      "file":  "stickers/files/subscribe.png",
+                      "preview":  "stickers/files/subscribe.png",
+                      "sizeBytes":  8353,
+                      "version":  1
+                  },
+                  {
+                      "id":  "like",
+                      "name":  "Like",
+                      "category":  "stickers",
+                      "subCategory":  "Creator",
+                      "file":  "stickers/files/like.png",
+                      "preview":  "stickers/files/like.png",
+                      "sizeBytes":  7341,
+                      "version":  1
+                  },
+                  {
+                      "id":  "comment_link",
+                      "name":  "Comment Link",
+                      "category":  "stickers",
+                      "subCategory":  "Creator",
+                      "file":  "stickers/files/comment_link.png",
+                      "preview":  "stickers/files/comment_link.png",
+                      "sizeBytes":  11006,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cyan_arrow",
+                      "name":  "Cyan Arrow",
+                      "category":  "stickers",
+                      "subCategory":  "Pointer",
+                      "file":  "stickers/files/cyan_arrow.png",
+                      "preview":  "stickers/files/cyan_arrow.png",
+                      "sizeBytes":  6512,
+                      "version":  1
+                  },
+                  {
+                      "id":  "fire_badge",
+                      "name":  "Fire Badge",
+                      "category":  "stickers",
+                      "subCategory":  "Badge",
+                      "file":  "stickers/files/fire_badge.png",
+                      "preview":  "stickers/files/fire_badge.png",
+                      "sizeBytes":  7588,
+                      "version":  1
+                  },
+                  {
+                      "id":  "4k_badge",
+                      "name":  "4K Badge",
+                      "category":  "stickers",
+                      "subCategory":  "Badge",
+                      "file":  "stickers/files/4k_badge.png",
+                      "preview":  "stickers/files/4k_badge.png",
+                      "sizeBytes":  8470,
+                      "version":  1
+                  },
+                  {
+                      "id":  "star_glow",
+                      "name":  "Star Glow",
+                      "category":  "stickers",
+                      "subCategory":  "Icon",
+                      "file":  "stickers/files/star_glow.png",
+                      "preview":  "stickers/files/star_glow.png",
+                      "sizeBytes":  9149,
+                      "version":  1
+                  },
+                  {
+                      "id":  "new_tag",
+                      "name":  "NEW Tag",
+                      "category":  "stickers",
+                      "subCategory":  "Badge",
+                      "file":  "stickers/files/new_tag.png",
+                      "preview":  "stickers/files/new_tag.png",
+                      "sizeBytes":  8745,
+                      "version":  1
+                  },
+                  {
+                      "id":  "play_icon",
+                      "name":  "Play Icon",
+                      "category":  "stickers",
+                      "subCategory":  "Icon",
+                      "file":  "stickers/files/play_icon.png",
+                      "preview":  "stickers/files/play_icon.png",
+                      "sizeBytes":  11906,
+                      "version":  1
+                  },
+                  {
+                      "id":  "checkmark",
+                      "name":  "Checkmark",
+                      "category":  "stickers",
+                      "subCategory":  "Icon",
+                      "file":  "stickers/files/checkmark.png",
+                      "preview":  "stickers/files/checkmark.png",
+                      "sizeBytes":  12881,
+                      "version":  1
+                  },
+                  {
+                      "id":  "crown",
+                      "name":  "Crown",
+                      "category":  "stickers",
+                      "subCategory":  "Icon",
+                      "file":  "stickers/files/crown.png",
+                      "preview":  "stickers/files/crown.png",
+                      "sizeBytes":  9104,
+                      "version":  1
+                  },
+                  {
+                      "id":  "sparkle",
+                      "name":  "Sparkle",
+                      "category":  "stickers",
+                      "subCategory":  "Icon",
+                      "file":  "stickers/files/sparkle.png",
+                      "preview":  "stickers/files/sparkle.png",
+                      "sizeBytes":  10285,
+                      "version":  1
+                  }
+              ]
+}

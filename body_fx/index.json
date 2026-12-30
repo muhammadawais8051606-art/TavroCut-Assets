@@ -1,0 +1,104 @@
+{
+    "category":  "body_fx",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "neon_outline",
+                      "name":  "Neon Outline",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow",
+                      "file":  "body_fx/items/neon_outline.json",
+                      "preview":  {
+                                      "color":  "#06B6D4"
+                                  },
+                      "sizeBytes":  134,
+                      "version":  1
+                  },
+                  {
+                      "id":  "electric_aura",
+                      "name":  "Electric Aura",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow",
+                      "file":  "body_fx/items/electric_aura.json",
+                      "preview":  {
+                                      "color":  "#38BDF8"
+                                  },
+                      "sizeBytes":  153,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clone_trail",
+                      "name":  "Clone Trail",
+                      "category":  "body_fx",
+                      "subCategory":  "Clone",
+                      "file":  "body_fx/items/clone_trail.json",
+                      "preview":  {
+                                      "color":  "#EC4899"
+                                  },
+                      "sizeBytes":  128,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_body",
+                      "name":  "Glitch Body",
+                      "category":  "body_fx",
+                      "subCategory":  "Glitch",
+                      "file":  "body_fx/items/glitch_body.json",
+                      "preview":  {
+                                      "color":  "#F43F5E"
+                                  },
+                      "sizeBytes":  104,
+                      "version":  1
+                  },
+                  {
+                      "id":  "fire_glow",
+                      "name":  "Fire Glow",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow",
+                      "file":  "body_fx/items/fire_glow.json",
+                      "preview":  {
+                                      "color":  "#F97316"
+                                  },
+                      "sizeBytes":  145,
+                      "version":  1
+                  },
+                  {
+                      "id":  "thermal_vision",
+                      "name":  "Thermal Vision",
+                      "category":  "body_fx",
+                      "subCategory":  "Style",
+                      "file":  "body_fx/items/thermal_vision.json",
+                      "preview":  {
+                                      "color":  "#EF4444"
+                                  },
+                      "sizeBytes":  232,
+                      "version":  1
+                  },
+                  {
+                      "id":  "mirror_ghost",
+                      "name":  "Mirror Ghost",
+                      "category":  "body_fx",
+                      "subCategory":  "Clone",
+                      "file":  "body_fx/items/mirror_ghost.json",
+                      "preview":  {
+                                      "color":  "#94A3B8"
+                                  },
+                      "sizeBytes":  121,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cyber_pulse",
+                      "name":  "Cyber Pulse",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow",
+                      "file":  "body_fx/items/cyber_pulse.json",
+                      "preview":  {
+                                      "color":  "#22D3EE"
+                                  },
+                      "sizeBytes":  143,
+                      "version":  1
+                  }
+              ]
+}

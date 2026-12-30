@@ -1,0 +1,8 @@
+{
+    "id":  "dark_glass_pill",
+    "name":  "Dark Glass Pill",
+    "textColor":  "#FFFFFF",
+    "backgroundColor":  "#141923",
+    "backgroundOpacity":  0.78,
+    "backgroundStyle":  "pill"
+}

@@ -1,0 +1,83 @@
+{
+    "category":  "masks",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  6,
+    "items":  [
+                  {
+                      "id":  "star",
+                      "name":  "Star",
+                      "category":  "masks",
+                      "subCategory":  "Shape",
+                      "file":  "masks/items/star.json",
+                      "preview":  {
+                                      "shape":  "star",
+                                      "points":  5
+                                  },
+                      "sizeBytes":  150,
+                      "version":  1
+                  },
+                  {
+                      "id":  "heart",
+                      "name":  "Heart",
+                      "category":  "masks",
+                      "subCategory":  "Shape",
+                      "file":  "masks/items/heart.json",
+                      "preview":  {
+                                      "shape":  "heart"
+                                  },
+                      "sizeBytes":  159,
+                      "version":  1
+                  },
+                  {
+                      "id":  "diamond",
+                      "name":  "Diamond",
+                      "category":  "masks",
+                      "subCategory":  "Geometric",
+                      "file":  "masks/items/diamond.json",
+                      "preview":  {
+                                      "shape":  "polygon",
+                                      "sides":  4
+                                  },
+                      "sizeBytes":  592,
+                      "version":  1
+                  },
+                  {
+                      "id":  "filmstrip",
+                      "name":  "Filmstrip",
+                      "category":  "masks",
+                      "subCategory":  "Cinema",
+                      "file":  "masks/items/filmstrip.json",
+                      "preview":  {
+                                      "shape":  "filmstrip"
+                                  },
+                      "sizeBytes":  171,
+                      "version":  1
+                  },
+                  {
+                      "id":  "torn_edge",
+                      "name":  "Torn Edge",
+                      "category":  "masks",
+                      "subCategory":  "Creative",
+                      "file":  "masks/items/torn_edge.json",
+                      "preview":  {
+                                      "shape":  "tornEdge"
+                                  },
+                      "sizeBytes":  164,
+                      "version":  1
+                  },
+                  {
+                      "id":  "diagonal_split",
+                      "name":  "Diagonal Split",
+                      "category":  "masks",
+                      "subCategory":  "Split",
+                      "file":  "masks/items/diagonal_split.json",
+                      "preview":  {
+                                      "shape":  "split",
+                                      "angleDeg":  45
+                                  },
+                      "sizeBytes":  146,
+                      "version":  1
+                  }
+              ]
+}

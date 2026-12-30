@@ -1,0 +1,8 @@
+{
+    "id":  "kraft_note",
+    "name":  "Kraft Note",
+    "shape":  "stickyNote",
+    "fillColor":  "#D6B98C",
+    "strokeColor":  "#A88B60",
+    "textColor":  "#292524"
+}

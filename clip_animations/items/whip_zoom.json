@@ -1,0 +1,9 @@
+{
+    "id":  "whip_zoom",
+    "name":  "Whip Zoom",
+    "mode":  "combo",
+    "durationSec":  0.7,
+    "easing":  "easeInOutExpo",
+    "scaleFrom":  1.35,
+    "motionBlur":  0.45
+}

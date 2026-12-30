@@ -1,0 +1,9 @@
+{
+    "id":  "slide_up",
+    "name":  "Slide Up",
+    "mode":  "in",
+    "durationSec":  0.5,
+    "easing":  "easeOutQuart",
+    "translateYFrom":  0.22,
+    "opacityFrom":  0
+}

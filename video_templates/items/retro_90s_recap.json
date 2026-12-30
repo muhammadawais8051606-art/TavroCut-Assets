@@ -1,0 +1,47 @@
+{
+    "id":  "retro_90s_recap",
+    "name":  "Retro 90s Recap",
+    "aspectRatio":  "9:16",
+    "totalDurationSec":  12.5,
+    "filterId":  "vintage_90s",
+    "slots":  [
+                  {
+                      "transitionOut":  "burn_fade",
+                      "durationSec":  2.5,
+                      "inAnim":  "swing_left",
+                      "index":  0
+                  },
+                  {
+                      "transitionOut":  "glitch_split",
+                      "durationSec":  2.5,
+                      "inAnim":  "glitch_pop",
+                      "index":  1
+                  },
+                  {
+                      "transitionOut":  "cross_dissolve",
+                      "durationSec":  2.5,
+                      "inAnim":  "pendulum",
+                      "index":  2
+                  },
+                  {
+                      "transitionOut":  "burn_fade",
+                      "durationSec":  2.5,
+                      "inAnim":  "zoom_out",
+                      "index":  3
+                  },
+                  {
+                      "transitionOut":  "none",
+                      "durationSec":  2.5,
+                      "inAnim":  "zoom_in",
+                      "index":  4
+                  }
+              ],
+    "textSlots":  [
+                      {
+                          "templateId":  "prime_fire",
+                          "startSec":  0.3,
+                          "endSec":  3,
+                          "text":  "1998 MEMORIES"
+                      }
+                  ]
+}

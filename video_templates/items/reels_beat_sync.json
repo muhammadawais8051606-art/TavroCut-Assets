@@ -1,0 +1,47 @@
+{
+    "id":  "reels_beat_sync",
+    "name":  "Reels Beat Sync",
+    "aspectRatio":  "9:16",
+    "totalDurationSec":  12,
+    "filterId":  "4k_crisp",
+    "slots":  [
+                  {
+                      "transitionOut":  "whip_pan",
+                      "durationSec":  2.4,
+                      "inAnim":  "zoom_in",
+                      "index":  0
+                  },
+                  {
+                      "transitionOut":  "zoom_blur",
+                      "durationSec":  2.4,
+                      "inAnim":  "shake_beat",
+                      "index":  1
+                  },
+                  {
+                      "transitionOut":  "white_flash",
+                      "durationSec":  2.4,
+                      "inAnim":  "flash_cut",
+                      "index":  2
+                  },
+                  {
+                      "transitionOut":  "glitch_split",
+                      "durationSec":  2.4,
+                      "inAnim":  "whip_zoom",
+                      "index":  3
+                  },
+                  {
+                      "transitionOut":  "none",
+                      "durationSec":  2.4,
+                      "inAnim":  "pulse_combo",
+                      "index":  4
+                  }
+              ],
+    "textSlots":  [
+                      {
+                          "templateId":  "neon_reels",
+                          "startSec":  0.2,
+                          "endSec":  2.2,
+                          "text":  "WATCH THIS"
+                      }
+                  ]
+}

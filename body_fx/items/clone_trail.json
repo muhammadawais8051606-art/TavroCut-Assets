@@ -1,0 +1,7 @@
+{
+    "id":  "clone_trail",
+    "name":  "Clone Trail",
+    "clones":  3,
+    "offsetPx":  18,
+    "opacityDecay":  0.6
+}

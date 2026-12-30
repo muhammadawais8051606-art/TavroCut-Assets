@@ -1,0 +1,112 @@
+{
+    "category":  "text_styles",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "bold_white_stroke",
+                      "name":  "Bold White Stroke",
+                      "category":  "text_styles",
+                      "subCategory":  "Captions",
+                      "file":  "text_styles/items/bold_white_stroke.json",
+                      "preview":  {
+                                      "stroke":  "#000000",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  180,
+                      "version":  1
+                  },
+                  {
+                      "id":  "yellow_reels_box",
+                      "name":  "Yellow Reels Box",
+                      "category":  "text_styles",
+                      "subCategory":  "Reels",
+                      "file":  "text_styles/items/yellow_reels_box.json",
+                      "preview":  {
+                                      "bg":  "#FACC15",
+                                      "fg":  "#0B0E14"
+                                  },
+                      "sizeBytes":  191,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cyan_neon_glow",
+                      "name":  "Cyan Neon Glow",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/cyan_neon_glow.json",
+                      "preview":  {
+                                      "glow":  "#06B6D4",
+                                      "fg":  "#38BDF8"
+                                  },
+                      "sizeBytes":  172,
+                      "version":  1
+                  },
+                  {
+                      "id":  "dark_glass_pill",
+                      "name":  "Dark Glass Pill",
+                      "category":  "text_styles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_styles/items/dark_glass_pill.json",
+                      "preview":  {
+                                      "bg":  "#141923",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  200,
+                      "version":  1
+                  },
+                  {
+                      "id":  "red_highlight",
+                      "name":  "Red Highlight",
+                      "category":  "text_styles",
+                      "subCategory":  "Trending",
+                      "file":  "text_styles/items/red_highlight.json",
+                      "preview":  {
+                                      "bg":  "#EF4444",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  192,
+                      "version":  1
+                  },
+                  {
+                      "id":  "minimal_shadow",
+                      "name":  "Minimal Shadow",
+                      "category":  "text_styles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_styles/items/minimal_shadow.json",
+                      "preview":  {
+                                      "shadow":  "#000000",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "gradient_sunset",
+                      "name":  "Gradient Sunset",
+                      "category":  "text_styles",
+                      "subCategory":  "Color",
+                      "file":  "text_styles/items/gradient_sunset.json",
+                      "preview":  {
+                                      "end":  "#EC4899",
+                                      "fg":  "#F97316"
+                                  },
+                      "sizeBytes":  156,
+                      "version":  1
+                  },
+                  {
+                      "id":  "outline_hollow",
+                      "name":  "Outline Hollow",
+                      "category":  "text_styles",
+                      "subCategory":  "Outline",
+                      "file":  "text_styles/items/outline_hollow.json",
+                      "preview":  {
+                                      "stroke":  "#FFFFFF",
+                                      "fg":  "transparent"
+                                  },
+                      "sizeBytes":  176,
+                      "version":  1
+                  }
+              ]
+}

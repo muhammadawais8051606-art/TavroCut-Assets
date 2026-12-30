@@ -1,0 +1,8 @@
+{
+    "id":  "teal_orange",
+    "name":  "Teal Orange",
+    "contrast":  0.16,
+    "saturation":  0.14,
+    "shadowsTint":  "#06B6D4",
+    "highlightsTint":  "#F97316"
+}

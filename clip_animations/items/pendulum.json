@@ -1,0 +1,9 @@
+{
+    "id":  "pendulum",
+    "name":  "Pendulum",
+    "mode":  "combo",
+    "durationSec":  1.2,
+    "easing":  "sineInOut",
+    "rotateDeg":  6,
+    "scaleBoost":  1.06
+}

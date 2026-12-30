@@ -1,0 +1,8 @@
+{
+    "id":  "bam_star",
+    "name":  "BAM Star",
+    "shape":  "burst",
+    "fillColor":  "#FACC15",
+    "strokeColor":  "#DC2626",
+    "textColor":  "#0B0E14"
+}

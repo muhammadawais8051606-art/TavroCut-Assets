@@ -1,0 +1,9 @@
+{
+    "id":  "deep_dark",
+    "name":  "Deep Dark",
+    "brightness":  -10,
+    "contrast":  18,
+    "shadows":  -12,
+    "blacks":  -10,
+    "vignette":  18
+}

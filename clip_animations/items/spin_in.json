@@ -1,0 +1,9 @@
+{
+    "id":  "spin_in",
+    "name":  "Spin In",
+    "mode":  "in",
+    "durationSec":  0.55,
+    "easing":  "easeOutExpo",
+    "rotateFromDeg":  -180,
+    "scaleFrom":  0.4
+}

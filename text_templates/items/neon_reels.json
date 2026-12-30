@@ -1,0 +1,9 @@
+{
+    "id":  "neon_reels",
+    "name":  "Neon Reels",
+    "textColor":  "#FFFFFF",
+    "glowMode":  "soft",
+    "glowColor":  "#06B6D4",
+    "glowRadius":  16,
+    "isBold":  true
+}

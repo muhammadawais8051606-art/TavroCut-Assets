@@ -1,0 +1,7 @@
+{
+    "id":  "wave_loop",
+    "name":  "Wave Loop",
+    "mode":  "loop",
+    "speed":  1,
+    "amplitudePx":  8
+}

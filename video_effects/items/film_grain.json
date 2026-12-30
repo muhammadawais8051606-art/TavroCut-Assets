@@ -1,0 +1,8 @@
+{
+    "id":  "film_grain",
+    "name":  "Film Grain",
+    "params":  {
+                   "strength":  0.35,
+                   "size":  1.2
+               }
+}

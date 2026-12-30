@@ -1,0 +1,8 @@
+{
+    "id":  "drop_shadow_bounce",
+    "name":  "Drop Shadow Bounce",
+    "mode":  "in",
+    "durationSec":  0.55,
+    "translateYFrom":  -42,
+    "easing":  "bounceOut"
+}

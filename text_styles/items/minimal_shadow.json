@@ -1,0 +1,8 @@
+{
+    "id":  "minimal_shadow",
+    "name":  "Minimal Shadow",
+    "textColor":  "#FFFFFF",
+    "shadowColor":  "#000000",
+    "shadowBlur":  8,
+    "shadowDistance":  3
+}

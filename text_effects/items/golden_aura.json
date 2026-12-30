@@ -1,0 +1,9 @@
+{
+    "id":  "golden_aura",
+    "name":  "Golden Aura",
+    "textColor":  "#FEF08A",
+    "glowColor":  "#EAB308",
+    "glowRadius":  14,
+    "strokeColor":  "#713F12",
+    "strokeWidth":  2.5
+}

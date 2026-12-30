@@ -1,0 +1,128 @@
+{
+    "category":  "text_effects",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  10,
+    "items":  [
+                  {
+                      "id":  "golden_aura",
+                      "name":  "Golden Aura",
+                      "category":  "text_effects",
+                      "subCategory":  "Glow",
+                      "file":  "text_effects/items/golden_aura.json",
+                      "preview":  {
+                                      "color":  "#FACC15"
+                                  },
+                      "sizeBytes":  202,
+                      "version":  1
+                  },
+                  {
+                      "id":  "chrome_hollow",
+                      "name":  "Chrome Hollow",
+                      "category":  "text_effects",
+                      "subCategory":  "Metallic",
+                      "file":  "text_effects/items/chrome_hollow.json",
+                      "preview":  {
+                                      "color":  "#E2E8F0"
+                                  },
+                      "sizeBytes":  154,
+                      "version":  1
+                  },
+                  {
+                      "id":  "graffiti_drip",
+                      "name":  "Graffiti Drip",
+                      "category":  "text_effects",
+                      "subCategory":  "Urban",
+                      "file":  "text_effects/items/graffiti_drip.json",
+                      "preview":  {
+                                      "color":  "#EC4899"
+                                  },
+                      "sizeBytes":  176,
+                      "version":  1
+                  },
+                  {
+                      "id":  "ice_frost",
+                      "name":  "Ice Frost",
+                      "category":  "text_effects",
+                      "subCategory":  "Glow",
+                      "file":  "text_effects/items/ice_frost.json",
+                      "preview":  {
+                                      "color":  "#38BDF8"
+                                  },
+                      "sizeBytes":  176,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cyan_pink",
+                      "name":  "Cyan-Pink",
+                      "category":  "text_effects",
+                      "subCategory":  "Neon",
+                      "file":  "text_effects/items/cyan_pink.json",
+                      "preview":  {
+                                      "color":  "#06B6D4"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "sunset_metal",
+                      "name":  "Sunset Metal",
+                      "category":  "text_effects",
+                      "subCategory":  "Metallic",
+                      "file":  "text_effects/items/sunset_metal.json",
+                      "preview":  {
+                                      "color":  "#F97316"
+                                  },
+                      "sizeBytes":  184,
+                      "version":  1
+                  },
+                  {
+                      "id":  "arcade_3d",
+                      "name":  "Arcade 3D",
+                      "category":  "text_effects",
+                      "subCategory":  "Retro",
+                      "file":  "text_effects/items/arcade_3d.json",
+                      "preview":  {
+                                      "color":  "#A855F7"
+                                  },
+                      "sizeBytes":  200,
+                      "version":  1
+                  },
+                  {
+                      "id":  "emerald_noir",
+                      "name":  "Emerald Noir",
+                      "category":  "text_effects",
+                      "subCategory":  "Glow",
+                      "file":  "text_effects/items/emerald_noir.json",
+                      "preview":  {
+                                      "color":  "#10B981"
+                                  },
+                      "sizeBytes":  204,
+                      "version":  1
+                  },
+                  {
+                      "id":  "flame_fire",
+                      "name":  "Flame Fire",
+                      "category":  "text_effects",
+                      "subCategory":  "Hot",
+                      "file":  "text_effects/items/flame_fire.json",
+                      "preview":  {
+                                      "color":  "#EF4444"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "red_lightning",
+                      "name":  "Red Lightning",
+                      "category":  "text_effects",
+                      "subCategory":  "Hot",
+                      "file":  "text_effects/items/red_lightning.json",
+                      "preview":  {
+                                      "color":  "#F43F5E"
+                                  },
+                      "sizeBytes":  204,
+                      "version":  1
+                  }
+              ]
+}

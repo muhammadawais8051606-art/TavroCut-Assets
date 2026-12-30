@@ -1,0 +1,9 @@
+{
+    "id":  "vhs_tape",
+    "name":  "VHS Tape",
+    "params":  {
+                   "scanlines":  0.45,
+                   "chromaShift":  4,
+                   "grain":  0.35
+               }
+}

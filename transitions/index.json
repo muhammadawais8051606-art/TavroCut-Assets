@@ -1,0 +1,138 @@
+{
+    "category":  "transitions",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  10,
+    "items":  [
+                  {
+                      "id":  "whip_pan",
+                      "name":  "Whip Pan",
+                      "category":  "transitions",
+                      "subCategory":  "Camera",
+                      "file":  "transitions/items/whip_pan.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "ffmpeg":  "smoothleft"
+                                  },
+                      "sizeBytes":  148,
+                      "version":  1
+                  },
+                  {
+                      "id":  "zoom_blur",
+                      "name":  "Zoom Blur",
+                      "category":  "transitions",
+                      "subCategory":  "Camera",
+                      "file":  "transitions/items/zoom_blur.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "ffmpeg":  "zoomin"
+                                  },
+                      "sizeBytes":  147,
+                      "version":  1
+                  },
+                  {
+                      "id":  "circle_wipe",
+                      "name":  "Circle Wipe",
+                      "category":  "transitions",
+                      "subCategory":  "Mask",
+                      "file":  "transitions/items/circle_wipe.json",
+                      "preview":  {
+                                      "accent":  "#22C55E",
+                                      "ffmpeg":  "circleopen"
+                                  },
+                      "sizeBytes":  128,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_split",
+                      "name":  "Glitch Split",
+                      "category":  "transitions",
+                      "subCategory":  "Glitch",
+                      "file":  "transitions/items/glitch_split.json",
+                      "preview":  {
+                                      "accent":  "#EC4899",
+                                      "ffmpeg":  "horzopen"
+                                  },
+                      "sizeBytes":  149,
+                      "version":  1
+                  },
+                  {
+                      "id":  "white_flash",
+                      "name":  "White Flash",
+                      "category":  "transitions",
+                      "subCategory":  "Light",
+                      "file":  "transitions/items/white_flash.json",
+                      "preview":  {
+                                      "accent":  "#FFFFFF",
+                                      "ffmpeg":  "fadewhite"
+                                  },
+                      "sizeBytes":  128,
+                      "version":  1
+                  },
+                  {
+                      "id":  "spin_blur",
+                      "name":  "Spin Blur",
+                      "category":  "transitions",
+                      "subCategory":  "Camera",
+                      "file":  "transitions/items/spin_blur.json",
+                      "preview":  {
+                                      "accent":  "#A855F7",
+                                      "ffmpeg":  "radial"
+                                  },
+                      "sizeBytes":  121,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cross_dissolve",
+                      "name":  "Cross Dissolve",
+                      "category":  "transitions",
+                      "subCategory":  "Basic",
+                      "file":  "transitions/items/cross_dissolve.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8",
+                                      "ffmpeg":  "fade"
+                                  },
+                      "sizeBytes":  128,
+                      "version":  1
+                  },
+                  {
+                      "id":  "slide_push",
+                      "name":  "Slide Push",
+                      "category":  "transitions",
+                      "subCategory":  "Slide",
+                      "file":  "transitions/items/slide_push.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "ffmpeg":  "slideleft"
+                                  },
+                      "sizeBytes":  126,
+                      "version":  1
+                  },
+                  {
+                      "id":  "burn_fade",
+                      "name":  "Burn Fade",
+                      "category":  "transitions",
+                      "subCategory":  "Light",
+                      "file":  "transitions/items/burn_fade.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "ffmpeg":  "fadeblack"
+                                  },
+                      "sizeBytes":  124,
+                      "version":  1
+                  },
+                  {
+                      "id":  "heart_reveal",
+                      "name":  "Heart Reveal",
+                      "category":  "transitions",
+                      "subCategory":  "Mask",
+                      "file":  "transitions/items/heart_reveal.json",
+                      "preview":  {
+                                      "accent":  "#F43F5E",
+                                      "ffmpeg":  "circlecrop"
+                                  },
+                      "sizeBytes":  155,
+                      "version":  1
+                  }
+              ]
+}

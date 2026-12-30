@@ -1,0 +1,8 @@
+{
+    "id":  "light_flash",
+    "name":  "Light Flash",
+    "params":  {
+                   "frequencyHz":  2,
+                   "intensity":  0.6
+               }
+}

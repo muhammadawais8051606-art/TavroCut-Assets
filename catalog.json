@@ -1,0 +1,23 @@
+{
+    "version":  "1.0.0",
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "categories":  {
+                       "video_templates":  "video_templates/index.json",
+                       "clip_animations":  "clip_animations/index.json",
+                       "transitions":  "transitions/index.json",
+                       "video_effects":  "video_effects/index.json",
+                       "body_fx":  "body_fx/index.json",
+                       "filters":  "filters/index.json",
+                       "adjust_presets":  "adjust_presets/index.json",
+                       "text_templates":  "text_templates/index.json",
+                       "text_animations":  "text_animations/index.json",
+                       "text_effects":  "text_effects/index.json",
+                       "text_styles":  "text_styles/index.json",
+                       "text_bubbles":  "text_bubbles/index.json",
+                       "fonts":  "fonts/index.json",
+                       "stickers":  "stickers/index.json",
+                       "sound_fx":  "sound_fx/index.json",
+                       "backgrounds":  "backgrounds/index.json",
+                       "masks":  "masks/index.json"
+                   }
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "highlight_pill",
+    "name":  "Highlight Pill",
+    "textColor":  "#0B0E14",
+    "backgroundColor":  "#38BDF8",
+    "backgroundStyle":  "hugged_pill",
+    "isBold":  true
+}

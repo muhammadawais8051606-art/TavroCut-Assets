@@ -1,0 +1,8 @@
+{
+    "id":  "vignette_pro",
+    "name":  "Vignette Pro",
+    "params":  {
+                   "strength":  0.55,
+                   "softness":  0.7
+               }
+}

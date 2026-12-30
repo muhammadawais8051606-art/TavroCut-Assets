@@ -1,0 +1,9 @@
+{
+    "id":  "black_friday",
+    "name":  "Black Friday",
+    "textColor":  "#FACC15",
+    "backgroundColor":  "#09090B",
+    "backgroundStyle":  "box",
+    "isAllCaps":  true,
+    "isBold":  true
+}

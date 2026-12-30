@@ -1,0 +1,7 @@
+{
+    "id":  "glitch_reveal",
+    "name":  "Glitch Reveal",
+    "mode":  "in",
+    "durationSec":  0.45,
+    "rgbSplitPx":  6
+}

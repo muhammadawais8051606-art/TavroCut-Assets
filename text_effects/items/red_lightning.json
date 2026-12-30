@@ -1,0 +1,9 @@
+{
+    "id":  "red_lightning",
+    "name":  "Red Lightning",
+    "textColor":  "#FFFFFF",
+    "strokeColor":  "#E11D48",
+    "strokeWidth":  4,
+    "glowColor":  "#FB7185",
+    "glowRadius":  16
+}

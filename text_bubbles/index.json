@@ -1,0 +1,112 @@
+{
+    "category":  "text_bubbles",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "fluffy_cloud",
+                      "name":  "Fluffy Cloud",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Cute",
+                      "file":  "text_bubbles/items/fluffy_cloud.json",
+                      "preview":  {
+                                      "fg":  "#0F172A",
+                                      "fill":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "bam_star",
+                      "name":  "BAM Star",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Comic",
+                      "file":  "text_bubbles/items/bam_star.json",
+                      "preview":  {
+                                      "fg":  "#0B0E14",
+                                      "fill":  "#FACC15"
+                                  },
+                      "sizeBytes":  170,
+                      "version":  1
+                  },
+                  {
+                      "id":  "halftone_oval",
+                      "name":  "Halftone Oval",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Comic",
+                      "file":  "text_bubbles/items/halftone_oval.json",
+                      "preview":  {
+                                      "fg":  "#0B0E14",
+                                      "fill":  "#38BDF8"
+                                  },
+                      "sizeBytes":  179,
+                      "version":  1
+                  },
+                  {
+                      "id":  "thought_bubble",
+                      "name":  "Thought Bubble",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Cute",
+                      "file":  "text_bubbles/items/thought_bubble.json",
+                      "preview":  {
+                                      "fg":  "#1E293B",
+                                      "fill":  "#F8FAFC"
+                                  },
+                      "sizeBytes":  184,
+                      "version":  1
+                  },
+                  {
+                      "id":  "dark_badge",
+                      "name":  "Dark Badge",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Pro",
+                      "file":  "text_bubbles/items/dark_badge.json",
+                      "preview":  {
+                                      "fg":  "#38BDF8",
+                                      "fill":  "#141923"
+                                  },
+                      "sizeBytes":  180,
+                      "version":  1
+                  },
+                  {
+                      "id":  "torn_white",
+                      "name":  "Torn White",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Paper",
+                      "file":  "text_bubbles/items/torn_white.json",
+                      "preview":  {
+                                      "fg":  "#0F172A",
+                                      "fill":  "#F1F5F9"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  1
+                  },
+                  {
+                      "id":  "kraft_note",
+                      "name":  "Kraft Note",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Paper",
+                      "file":  "text_bubbles/items/kraft_note.json",
+                      "preview":  {
+                                      "fg":  "#292524",
+                                      "fill":  "#D6B98C"
+                                  },
+                      "sizeBytes":  179,
+                      "version":  1
+                  },
+                  {
+                      "id":  "neon_frame",
+                      "name":  "Neon Frame",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Neon",
+                      "file":  "text_bubbles/items/neon_frame.json",
+                      "preview":  {
+                                      "fg":  "#06B6D4",
+                                      "fill":  "#0B0E14"
+                                  },
+                      "sizeBytes":  200,
+                      "version":  1
+                  }
+              ]
+}

@@ -1,0 +1,128 @@
+{
+    "category":  "video_effects",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  10,
+    "items":  [
+                  {
+                      "id":  "vhs_tape",
+                      "name":  "VHS Tape",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/vhs_tape.json",
+                      "preview":  {
+                                      "accent":  "#EC4899"
+                                  },
+                      "sizeBytes":  205,
+                      "version":  1
+                  },
+                  {
+                      "id":  "4k_hdr",
+                      "name":  "4K HDR",
+                      "category":  "video_effects",
+                      "subCategory":  "Trending",
+                      "file":  "video_effects/items/4k_hdr.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4"
+                                  },
+                      "sizeBytes":  202,
+                      "version":  1
+                  },
+                  {
+                      "id":  "camera_shake",
+                      "name":  "Camera Shake",
+                      "category":  "video_effects",
+                      "subCategory":  "Motion",
+                      "file":  "video_effects/items/camera_shake.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B"
+                                  },
+                      "sizeBytes":  172,
+                      "version":  1
+                  },
+                  {
+                      "id":  "chromatic_split",
+                      "name":  "Chromatic Split",
+                      "category":  "video_effects",
+                      "subCategory":  "Glitch",
+                      "file":  "video_effects/items/chromatic_split.json",
+                      "preview":  {
+                                      "accent":  "#A855F7"
+                                  },
+                      "sizeBytes":  176,
+                      "version":  1
+                  },
+                  {
+                      "id":  "film_grain",
+                      "name":  "Film Grain",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/film_grain.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8"
+                                  },
+                      "sizeBytes":  167,
+                      "version":  1
+                  },
+                  {
+                      "id":  "mist_glow",
+                      "name":  "Mist Glow",
+                      "category":  "video_effects",
+                      "subCategory":  "Light",
+                      "file":  "video_effects/items/mist_glow.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8"
+                                  },
+                      "sizeBytes":  162,
+                      "version":  1
+                  },
+                  {
+                      "id":  "zoom_lens",
+                      "name":  "Zoom Lens",
+                      "category":  "video_effects",
+                      "subCategory":  "Lens",
+                      "file":  "video_effects/items/zoom_lens.json",
+                      "preview":  {
+                                      "accent":  "#22C55E"
+                                  },
+                      "sizeBytes":  163,
+                      "version":  1
+                  },
+                  {
+                      "id":  "retro_crt",
+                      "name":  "Retro CRT",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/retro_crt.json",
+                      "preview":  {
+                                      "accent":  "#10B981"
+                                  },
+                      "sizeBytes":  171,
+                      "version":  1
+                  },
+                  {
+                      "id":  "vignette_pro",
+                      "name":  "Vignette Pro",
+                      "category":  "video_effects",
+                      "subCategory":  "Lens",
+                      "file":  "video_effects/items/vignette_pro.json",
+                      "preview":  {
+                                      "accent":  "#64748B"
+                                  },
+                      "sizeBytes":  175,
+                      "version":  1
+                  },
+                  {
+                      "id":  "light_flash",
+                      "name":  "Light Flash",
+                      "category":  "video_effects",
+                      "subCategory":  "Light",
+                      "file":  "video_effects/items/light_flash.json",
+                      "preview":  {
+                                      "accent":  "#FACC15"
+                                  },
+                      "sizeBytes":  174,
+                      "version":  1
+                  }
+              ]
+}

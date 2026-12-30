@@ -1,0 +1,8 @@
+{
+    "id":  "halftone_oval",
+    "name":  "Halftone Oval",
+    "shape":  "oval",
+    "fillColor":  "#38BDF8",
+    "strokeColor":  "#0B0E14",
+    "textColor":  "#0B0E14"
+}

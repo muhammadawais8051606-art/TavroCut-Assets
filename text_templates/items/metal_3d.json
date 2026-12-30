@@ -1,0 +1,9 @@
+{
+    "id":  "metal_3d",
+    "name":  "Metal 3D",
+    "gradientStart":  "#F8FAFC",
+    "gradientEnd":  "#94A3B8",
+    "strokeColor":  "#0F172A",
+    "strokeWidth":  3.5,
+    "shadowBlur":  8
+}

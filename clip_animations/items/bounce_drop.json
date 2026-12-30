@@ -1,0 +1,9 @@
+{
+    "id":  "bounce_drop",
+    "name":  "Bounce Drop",
+    "mode":  "in",
+    "durationSec":  0.6,
+    "easing":  "bounceOut",
+    "translateYFrom":  -0.25,
+    "scaleFrom":  0.92
+}

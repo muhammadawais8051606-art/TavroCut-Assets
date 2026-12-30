@@ -1,0 +1,6 @@
+{
+    "id":  "cross_dissolve",
+    "name":  "Cross Dissolve",
+    "ffmpegXfade":  "fade",
+    "defaultDurationSec":  0.6
+}

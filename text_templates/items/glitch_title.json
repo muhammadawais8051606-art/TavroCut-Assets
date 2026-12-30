@@ -1,0 +1,10 @@
+{
+    "id":  "glitch_title",
+    "name":  "Glitch Title",
+    "textColor":  "#FFFFFF",
+    "shadowColor":  "#EC4899",
+    "strokeColor":  "#06B6D4",
+    "strokeWidth":  2.5,
+    "isAllCaps":  true,
+    "isBold":  true
+}

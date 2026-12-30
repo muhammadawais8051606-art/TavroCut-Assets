@@ -1,0 +1,9 @@
+{
+    "id":  "flash_cut",
+    "name":  "Flash Cut",
+    "mode":  "in",
+    "durationSec":  0.3,
+    "easing":  "easeOutQuad",
+    "flashPeak":  0.9,
+    "scaleFrom":  1.08
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "flame_fire",
+    "name":  "Flame Fire",
+    "gradientStart":  "#FEF08A",
+    "gradientEnd":  "#DC2626",
+    "glowColor":  "#F97316",
+    "glowRadius":  14
+}

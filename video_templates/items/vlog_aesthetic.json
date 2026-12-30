@@ -1,0 +1,41 @@
+{
+    "id":  "vlog_aesthetic",
+    "name":  "Vlog Aesthetic",
+    "aspectRatio":  "9:16",
+    "totalDurationSec":  12,
+    "filterId":  "soft_portrait",
+    "slots":  [
+                  {
+                      "transitionOut":  "cross_dissolve",
+                      "durationSec":  3,
+                      "inAnim":  "slide_up",
+                      "index":  0
+                  },
+                  {
+                      "transitionOut":  "heart_reveal",
+                      "durationSec":  3,
+                      "inAnim":  "pendulum",
+                      "index":  1
+                  },
+                  {
+                      "transitionOut":  "cross_dissolve",
+                      "durationSec":  3,
+                      "inAnim":  "zoom_out",
+                      "index":  2
+                  },
+                  {
+                      "transitionOut":  "none",
+                      "durationSec":  3,
+                      "inAnim":  "zoom_in",
+                      "index":  3
+                  }
+              ],
+    "textSlots":  [
+                      {
+                          "templateId":  "cloud_soft",
+                          "startSec":  0.4,
+                          "endSec":  3.2,
+                          "text":  "A DAY IN MY LIFE"
+                      }
+                  ]
+}

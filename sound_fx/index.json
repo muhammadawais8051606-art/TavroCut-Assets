@@ -1,0 +1,112 @@
+{
+    "category":  "sound_fx",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "whoosh",
+                      "name":  "Whoosh",
+                      "category":  "sound_fx",
+                      "subCategory":  "Transition",
+                      "file":  "sound_fx/files/whoosh.wav",
+                      "preview":  {
+                                      "durationSec":  0.75,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  33120,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pop",
+                      "name":  "Pop",
+                      "category":  "sound_fx",
+                      "subCategory":  "UI",
+                      "file":  "sound_fx/files/pop.wav",
+                      "preview":  {
+                                      "durationSec":  0.22,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  9746,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch",
+                      "name":  "Glitch",
+                      "category":  "sound_fx",
+                      "subCategory":  "FX",
+                      "file":  "sound_fx/files/glitch.wav",
+                      "preview":  {
+                                      "durationSec":  0.45,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  19888,
+                      "version":  1
+                  },
+                  {
+                      "id":  "bass_drop",
+                      "name":  "Bass Drop",
+                      "category":  "sound_fx",
+                      "subCategory":  "Impact",
+                      "file":  "sound_fx/files/bass_drop.wav",
+                      "preview":  {
+                                      "durationSec":  1.2,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  52964,
+                      "version":  1
+                  },
+                  {
+                      "id":  "riser",
+                      "name":  "Riser",
+                      "category":  "sound_fx",
+                      "subCategory":  "Build",
+                      "file":  "sound_fx/files/riser.wav",
+                      "preview":  {
+                                      "durationSec":  1.4,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  61784,
+                      "version":  1
+                  },
+                  {
+                      "id":  "click",
+                      "name":  "Click",
+                      "category":  "sound_fx",
+                      "subCategory":  "UI",
+                      "file":  "sound_fx/files/click.wav",
+                      "preview":  {
+                                      "durationSec":  0.14,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  6218,
+                      "version":  1
+                  },
+                  {
+                      "id":  "bell_ding",
+                      "name":  "Bell Ding",
+                      "category":  "sound_fx",
+                      "subCategory":  "Alert",
+                      "file":  "sound_fx/files/bell_ding.wav",
+                      "preview":  {
+                                      "durationSec":  0.95,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  41940,
+                      "version":  1
+                  },
+                  {
+                      "id":  "camera_shutter",
+                      "name":  "Camera Shutter",
+                      "category":  "sound_fx",
+                      "subCategory":  "Camera",
+                      "file":  "sound_fx/files/camera_shutter.wav",
+                      "preview":  {
+                                      "durationSec":  0.35,
+                                      "sampleRate":  22050
+                                  },
+                      "sizeBytes":  15478,
+                      "version":  1
+                  }
+              ]
+}

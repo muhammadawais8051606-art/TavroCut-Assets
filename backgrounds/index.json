@@ -1,0 +1,88 @@
+{
+    "category":  "backgrounds",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  8,
+    "items":  [
+                  {
+                      "id":  "aqua_dark_gradient",
+                      "name":  "Aqua Dark Gradient",
+                      "category":  "backgrounds",
+                      "subCategory":  "Gradient",
+                      "file":  "backgrounds/files/aqua_dark_gradient.png",
+                      "preview":  "backgrounds/files/aqua_dark_gradient.png",
+                      "sizeBytes":  144545,
+                      "version":  1
+                  },
+                  {
+                      "id":  "midnight_purple_grid",
+                      "name":  "Midnight Purple Grid",
+                      "category":  "backgrounds",
+                      "subCategory":  "Grid",
+                      "file":  "backgrounds/files/midnight_purple_grid.png",
+                      "preview":  "backgrounds/files/midnight_purple_grid.png",
+                      "sizeBytes":  246703,
+                      "version":  1
+                  },
+                  {
+                      "id":  "sunset_bokeh",
+                      "name":  "Sunset Bokeh",
+                      "category":  "backgrounds",
+                      "subCategory":  "Bokeh",
+                      "file":  "backgrounds/files/sunset_bokeh.png",
+                      "preview":  "backgrounds/files/sunset_bokeh.png",
+                      "sizeBytes":  208569,
+                      "version":  1
+                  },
+                  {
+                      "id":  "matte_charcoal",
+                      "name":  "Matte Charcoal",
+                      "category":  "backgrounds",
+                      "subCategory":  "Solid",
+                      "file":  "backgrounds/files/matte_charcoal.png",
+                      "preview":  "backgrounds/files/matte_charcoal.png",
+                      "sizeBytes":  56261,
+                      "version":  1
+                  },
+                  {
+                      "id":  "neon_cyber",
+                      "name":  "Neon Cyber",
+                      "category":  "backgrounds",
+                      "subCategory":  "Neon",
+                      "file":  "backgrounds/files/neon_cyber.png",
+                      "preview":  "backgrounds/files/neon_cyber.png",
+                      "sizeBytes":  230864,
+                      "version":  1
+                  },
+                  {
+                      "id":  "soft_pastel",
+                      "name":  "Soft Pastel",
+                      "category":  "backgrounds",
+                      "subCategory":  "Pastel",
+                      "file":  "backgrounds/files/soft_pastel.png",
+                      "preview":  "backgrounds/files/soft_pastel.png",
+                      "sizeBytes":  207984,
+                      "version":  1
+                  },
+                  {
+                      "id":  "film_paper",
+                      "name":  "Film Paper",
+                      "category":  "backgrounds",
+                      "subCategory":  "Texture",
+                      "file":  "backgrounds/files/film_paper.png",
+                      "preview":  "backgrounds/files/film_paper.png",
+                      "sizeBytes":  85610,
+                      "version":  1
+                  },
+                  {
+                      "id":  "deep_ocean",
+                      "name":  "Deep Ocean",
+                      "category":  "backgrounds",
+                      "subCategory":  "Gradient",
+                      "file":  "backgrounds/files/deep_ocean.png",
+                      "preview":  "backgrounds/files/deep_ocean.png",
+                      "sizeBytes":  122019,
+                      "version":  1
+                  }
+              ]
+}

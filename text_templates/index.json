@@ -1,0 +1,164 @@
+{
+    "category":  "text_templates",
+    "version":  1,
+    "updatedAt":  "2026-12-30T15:33:02Z",
+    "count":  12,
+    "items":  [
+                  {
+                      "id":  "editor_red",
+                      "name":  "Editor Red",
+                      "category":  "text_templates",
+                      "subCategory":  "Trending",
+                      "file":  "text_templates/items/editor_red.json",
+                      "preview":  {
+                                      "bg":  "#DC2626",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  216,
+                      "version":  1
+                  },
+                  {
+                      "id":  "prime_fire",
+                      "name":  "Prime Fire",
+                      "category":  "text_templates",
+                      "subCategory":  "Trending",
+                      "file":  "text_templates/items/prime_fire.json",
+                      "preview":  {
+                                      "bg":  "#991B1B",
+                                      "fg":  "#FACC15"
+                                  },
+                      "sizeBytes":  220,
+                      "version":  1
+                  },
+                  {
+                      "id":  "black_friday",
+                      "name":  "Black Friday",
+                      "category":  "text_templates",
+                      "subCategory":  "Promo",
+                      "file":  "text_templates/items/black_friday.json",
+                      "preview":  {
+                                      "bg":  "#09090B",
+                                      "fg":  "#FACC15"
+                                  },
+                      "sizeBytes":  207,
+                      "version":  1
+                  },
+                  {
+                      "id":  "highlight_pill",
+                      "name":  "Highlight Pill",
+                      "category":  "text_templates",
+                      "subCategory":  "Captions",
+                      "file":  "text_templates/items/highlight_pill.json",
+                      "preview":  {
+                                      "bg":  "#38BDF8",
+                                      "fg":  "#0B0E14"
+                                  },
+                      "sizeBytes":  194,
+                      "version":  1
+                  },
+                  {
+                      "id":  "metal_3d",
+                      "name":  "Metal 3D",
+                      "category":  "text_templates",
+                      "subCategory":  "Title",
+                      "file":  "text_templates/items/metal_3d.json",
+                      "preview":  {
+                                      "bg":  "#1E293B",
+                                      "fg":  "#E2E8F0"
+                                  },
+                      "sizeBytes":  201,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cloud_soft",
+                      "name":  "Cloud Soft",
+                      "category":  "text_templates",
+                      "subCategory":  "Vlog",
+                      "file":  "text_templates/items/cloud_soft.json",
+                      "preview":  {
+                                      "bg":  "#F8FAFC",
+                                      "fg":  "#1E293B"
+                                  },
+                      "sizeBytes":  144,
+                      "version":  1
+                  },
+                  {
+                      "id":  "chapter_2",
+                      "name":  "Chapter 2",
+                      "category":  "text_templates",
+                      "subCategory":  "Cinema",
+                      "file":  "text_templates/items/chapter_2.json",
+                      "preview":  {
+                                      "bg":  "#0B0E14",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  169,
+                      "version":  1
+                  },
+                  {
+                      "id":  "neon_reels",
+                      "name":  "Neon Reels",
+                      "category":  "text_templates",
+                      "subCategory":  "Trending",
+                      "file":  "text_templates/items/neon_reels.json",
+                      "preview":  {
+                                      "bg":  "#0B0E14",
+                                      "fg":  "#38BDF8"
+                                  },
+                      "sizeBytes":  190,
+                      "version":  1
+                  },
+                  {
+                      "id":  "breaking_news",
+                      "name":  "Breaking News",
+                      "category":  "text_templates",
+                      "subCategory":  "News",
+                      "file":  "text_templates/items/breaking_news.json",
+                      "preview":  {
+                                      "bg":  "#EF4444",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  209,
+                      "version":  1
+                  },
+                  {
+                      "id":  "podcast_quote",
+                      "name":  "Podcast Quote",
+                      "category":  "text_templates",
+                      "subCategory":  "Captions",
+                      "file":  "text_templates/items/podcast_quote.json",
+                      "preview":  {
+                                      "bg":  "#141923",
+                                      "fg":  "#F8FAFC"
+                                  },
+                      "sizeBytes":  220,
+                      "version":  1
+                  },
+                  {
+                      "id":  "luxury_gold",
+                      "name":  "Luxury Gold",
+                      "category":  "text_templates",
+                      "subCategory":  "Luxury",
+                      "file":  "text_templates/items/luxury_gold.json",
+                      "preview":  {
+                                      "bg":  "#0B0E14",
+                                      "fg":  "#FDE047"
+                                  },
+                      "sizeBytes":  184,
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_title",
+                      "name":  "Glitch Title",
+                      "category":  "text_templates",
+                      "subCategory":  "Glitch",
+                      "file":  "text_templates/items/glitch_title.json",
+                      "preview":  {
+                                      "bg":  "#EC4899",
+                                      "fg":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  229,
+                      "version":  1
+                  }
+              ]
+}
