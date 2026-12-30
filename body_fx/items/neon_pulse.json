@@ -1,0 +1,17 @@
+{
+  "id": "neon_pulse",
+  "name": "Neon Pulse",
+  "category": "body_fx",
+  "effectType": "dual_outline",
+  "baseEffect": "bfx_neon_outline",
+  "primaryColor": "#EC4899",
+  "secondaryColor": "#06B6D4",
+  "edgeWidth": 3.8,
+  "glowRadius": 15.0,
+  "offsetX": 0.0,
+  "opacity": 0.96,
+  "intensity": 85,
+  "speed": 1.2,
+  "previewGradient": ["#EC4899", "#06B6D4"],
+  "icon": "flare"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "frost_edge",
+  "name": "Frost Edge",
+  "category": "body_fx",
+  "effectType": "crystalline_edge",
+  "baseEffect": "bfx_neon_outline",
+  "primaryColor": "#E0F2FE",
+  "secondaryColor": "#38BDF8",
+  "edgeWidth": 3.0,
+  "glowRadius": 12.0,
+  "offsetX": 0.0,
+  "opacity": 0.92,
+  "intensity": 72,
+  "speed": 0.8,
+  "previewGradient": ["#E0F2FE", "#38BDF8"],
+  "icon": "ac_unit"
+}

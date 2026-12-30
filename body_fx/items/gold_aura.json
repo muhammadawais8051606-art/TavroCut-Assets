@@ -1,0 +1,17 @@
+{
+  "id": "gold_aura",
+  "name": "Gold Aura",
+  "category": "body_fx",
+  "effectType": "rim_glow",
+  "baseEffect": "bfx_fire_glow",
+  "primaryColor": "#FACC15",
+  "secondaryColor": "#F59E0B",
+  "edgeWidth": 4.0,
+  "glowRadius": 16.0,
+  "offsetX": 0.0,
+  "opacity": 0.9,
+  "intensity": 75,
+  "speed": 0.9,
+  "previewGradient": ["#FACC15", "#F59E0B"],
+  "icon": "auto_awesome"
+}

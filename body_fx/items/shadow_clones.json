@@ -1,0 +1,17 @@
+{
+  "id": "shadow_clones",
+  "name": "Shadow Clones",
+  "category": "body_fx",
+  "effectType": "clone_trail",
+  "baseEffect": "bfx_clone_trail",
+  "primaryColor": "#0891B2",
+  "secondaryColor": "#0F172A",
+  "edgeWidth": 2.0,
+  "glowRadius": 8.0,
+  "offsetX": 18.0,
+  "opacity": 0.72,
+  "intensity": 82,
+  "speed": 1.15,
+  "previewGradient": ["#0891B2", "#0F172A"],
+  "icon": "copy_all"
+}
