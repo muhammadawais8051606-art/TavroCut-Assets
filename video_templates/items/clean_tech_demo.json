@@ -1,0 +1,58 @@
+{
+    "id":  "clean_tech_demo",
+    "title":  "Clean Tech Demo",
+    "name":  "Clean Tech Demo",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Modern cyan-accent tech demo presentation",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  8,
+                            "target_segment_seconds":  3.2,
+                            "targetCutSec":  3.2,
+                            "minSegments":  3,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoom_in",
+                        "slide_left",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "cool_tech",
+                          "intensity":  0.7,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "TECH DEMO",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "TECH DEMO"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "TECH DEMO",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

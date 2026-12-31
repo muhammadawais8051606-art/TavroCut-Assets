@@ -1,0 +1,59 @@
+{
+    "id":  "luxury_gold_highlight",
+    "title":  "Luxury Gold Highlight",
+    "name":  "Luxury Gold Highlight",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Refined high-contrast gold showcase for premium items",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.2,
+                            "targetCutSec":  3.2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "cinema_contrast",
+                          "intensity":  0.82,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette",
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "EDITION",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "EDITION"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FACC15",
+                          "secondaryColor":  "#1E1B18",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "EDITION",
+                          "badgeText":  "Silent • Luxury"
+                      }
+}

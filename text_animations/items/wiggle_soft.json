@@ -1,0 +1,19 @@
+{
+    "id":  "wiggle_soft",
+    "name":  "Wiggle Soft",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  1000,
+    "durationSec":  1,
+    "curve":  "easeInOutSine",
+    "translate_x":  4,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  1,
+    "rotation_deg":  5.5,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  2,
+    "amplitude":  5.5
+}

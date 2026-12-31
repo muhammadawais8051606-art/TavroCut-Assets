@@ -1,0 +1,19 @@
+{
+    "id":  "bounce_out",
+    "name":  "Bounce Out",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  540,
+    "durationSec":  0.54,
+    "curve":  "easeInBack",
+    "translate_x":  0,
+    "translate_y":  36,
+    "scale_from":  1,
+    "scale_to":  0.55,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

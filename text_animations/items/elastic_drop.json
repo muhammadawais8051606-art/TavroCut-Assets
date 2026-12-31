@@ -1,0 +1,19 @@
+{
+    "id":  "elastic_drop",
+    "name":  "Elastic Drop",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  720,
+    "durationSec":  0.72,
+    "curve":  "elasticOut",
+    "translate_x":  0,
+    "translate_y":  -64,
+    "scale_from":  0.82,
+    "scale_to":  1,
+    "rotation_deg":  -4,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

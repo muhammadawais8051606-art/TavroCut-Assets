@@ -1,0 +1,19 @@
+{
+    "id":  "scale_breathe",
+    "name":  "Scale Breathe",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  1600,
+    "durationSec":  1.6,
+    "curve":  "easeInOutSine",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.93,
+    "scale_to":  1.09,
+    "rotation_deg":  0,
+    "opacity_from":  0.95,
+    "opacity_to":  1,
+    "frequency":  0.95,
+    "amplitude":  0.08
+}

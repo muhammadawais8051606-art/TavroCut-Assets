@@ -1,0 +1,374 @@
+{
+    "category":  "sfx",
+    "version":  1,
+    "updatedAt":  "2026-12-31T11:10:00Z",
+    "count":  24,
+    "subCategories":  [
+                          "Transitions \u0026 Whoosh",
+                          "UI \u0026 Pop",
+                          "Impacts \u0026 Hits",
+                          "Camera \u0026 Editing"
+                      ],
+    "items":  [
+                  {
+                      "id":  "whoosh_fast",
+                      "name":  "Whoosh Fast",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  450,
+                      "file":  "sfx/whoosh_fast.wav",
+                      "size_bytes":  19888,
+                      "sizeBytes":  19888,
+                      "preview":  {
+                                      "durationSec":  0.45,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "whoosh_deep",
+                      "name":  "Whoosh Deep",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  850,
+                      "file":  "sfx/whoosh_deep.wav",
+                      "size_bytes":  37528,
+                      "sizeBytes":  37528,
+                      "preview":  {
+                                      "durationSec":  0.85,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "swipe_soft",
+                      "name":  "Swipe Soft",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  350,
+                      "file":  "sfx/swipe_soft.wav",
+                      "size_bytes":  15478,
+                      "sizeBytes":  15478,
+                      "preview":  {
+                                      "durationSec":  0.35,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "air_swoosh",
+                      "name":  "Air Swoosh",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  600,
+                      "file":  "sfx/air_swoosh.wav",
+                      "size_bytes":  26504,
+                      "sizeBytes":  26504,
+                      "preview":  {
+                                      "durationSec":  0.6,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "whip_pan",
+                      "name":  "Whip Pan",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  380,
+                      "file":  "sfx/whip_pan.wav",
+                      "size_bytes":  16802,
+                      "sizeBytes":  16802,
+                      "preview":  {
+                                      "durationSec":  0.38,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "flash_hit",
+                      "name":  "Flash Hit",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  420,
+                      "file":  "sfx/flash_hit.wav",
+                      "size_bytes":  18566,
+                      "sizeBytes":  18566,
+                      "preview":  {
+                                      "durationSec":  0.42,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "pop_crisp",
+                      "name":  "Pop Crisp",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  180,
+                      "file":  "sfx/pop_crisp.wav",
+                      "size_bytes":  7982,
+                      "sizeBytes":  7982,
+                      "preview":  {
+                                      "durationSec":  0.18,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "bubble_pop",
+                      "name":  "Bubble Pop",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  220,
+                      "file":  "sfx/bubble_pop.wav",
+                      "size_bytes":  9746,
+                      "sizeBytes":  9746,
+                      "preview":  {
+                                      "durationSec":  0.22,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "click_soft",
+                      "name":  "Click Soft",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  120,
+                      "file":  "sfx/click_soft.wav",
+                      "size_bytes":  5336,
+                      "sizeBytes":  5336,
+                      "preview":  {
+                                      "durationSec":  0.12,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "tap_tick",
+                      "name":  "Tap Tick",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  110,
+                      "file":  "sfx/tap_tick.wav",
+                      "size_bytes":  4896,
+                      "sizeBytes":  4896,
+                      "preview":  {
+                                      "durationSec":  0.11,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "ding_clean",
+                      "name":  "Ding Clean",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  750,
+                      "file":  "sfx/ding_clean.wav",
+                      "size_bytes":  33120,
+                      "sizeBytes":  33120,
+                      "preview":  {
+                                      "durationSec":  0.75,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "check_success",
+                      "name":  "Check Success",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  520,
+                      "file":  "sfx/check_success.wav",
+                      "size_bytes":  22976,
+                      "sizeBytes":  22976,
+                      "preview":  {
+                                      "durationSec":  0.52,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "bass_boom",
+                      "name":  "Bass Boom",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  950,
+                      "file":  "sfx/bass_boom.wav",
+                      "size_bytes":  41940,
+                      "sizeBytes":  41940,
+                      "preview":  {
+                                      "durationSec":  0.95,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "sub_drop",
+                      "name":  "Sub Drop",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  1150,
+                      "file":  "sfx/sub_drop.wav",
+                      "size_bytes":  50758,
+                      "sizeBytes":  50758,
+                      "preview":  {
+                                      "durationSec":  1.15,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "punch_hit",
+                      "name":  "Punch Hit",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  360,
+                      "file":  "sfx/punch_hit.wav",
+                      "size_bytes":  15920,
+                      "sizeBytes":  15920,
+                      "preview":  {
+                                      "durationSec":  0.36,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "cinematic_thud",
+                      "name":  "Cinematic Thud",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  820,
+                      "file":  "sfx/cinematic_thud.wav",
+                      "size_bytes":  36206,
+                      "sizeBytes":  36206,
+                      "preview":  {
+                                      "durationSec":  0.82,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "glitch_burst",
+                      "name":  "Glitch Burst",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  420,
+                      "file":  "sfx/glitch_burst.wav",
+                      "size_bytes":  18566,
+                      "sizeBytes":  18566,
+                      "preview":  {
+                                      "durationSec":  0.42,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "riser_short",
+                      "name":  "Riser Short",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  1350,
+                      "file":  "sfx/riser_short.wav",
+                      "size_bytes":  59580,
+                      "sizeBytes":  59580,
+                      "preview":  {
+                                      "durationSec":  1.35,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "camera_shutter",
+                      "name":  "Camera Shutter",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  280,
+                      "file":  "sfx/camera_shutter.wav",
+                      "size_bytes":  12392,
+                      "sizeBytes":  12392,
+                      "preview":  {
+                                      "durationSec":  0.28,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "film_snap",
+                      "name":  "Film Snap",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  240,
+                      "file":  "sfx/film_snap.wav",
+                      "size_bytes":  10628,
+                      "sizeBytes":  10628,
+                      "preview":  {
+                                      "durationSec":  0.24,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "typewriter_tap",
+                      "name":  "Typewriter Tap",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  130,
+                      "file":  "sfx/typewriter_tap.wav",
+                      "size_bytes":  5776,
+                      "sizeBytes":  5776,
+                      "preview":  {
+                                      "durationSec":  0.13,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "paper_flip",
+                      "name":  "Paper Flip",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  380,
+                      "file":  "sfx/paper_flip.wav",
+                      "size_bytes":  16802,
+                      "sizeBytes":  16802,
+                      "preview":  {
+                                      "durationSec":  0.38,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "zoom_in",
+                      "name":  "Zoom In",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  420,
+                      "file":  "sfx/zoom_in.wav",
+                      "size_bytes":  18566,
+                      "sizeBytes":  18566,
+                      "preview":  {
+                                      "durationSec":  0.42,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "zoom_out",
+                      "name":  "Zoom Out",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  420,
+                      "file":  "sfx/zoom_out.wav",
+                      "size_bytes":  18566,
+                      "sizeBytes":  18566,
+                      "preview":  {
+                                      "durationSec":  0.42,
+                                      "sampleRate":  22050
+                                  },
+                      "version":  1
+                  }
+              ]
+}

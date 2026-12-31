@@ -1,0 +1,19 @@
+{
+    "id":  "neon_breathe",
+    "name":  "Neon Breathe",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  1500,
+    "durationSec":  1.5,
+    "curve":  "easeInOutSine",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.99,
+    "scale_to":  1.03,
+    "rotation_deg":  0,
+    "opacity_from":  0.68,
+    "opacity_to":  1,
+    "frequency":  1,
+    "amplitude":  0.32
+}

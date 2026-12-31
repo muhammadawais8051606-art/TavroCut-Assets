@@ -1,0 +1,58 @@
+{
+    "id":  "postcard_memory_frame",
+    "title":  "Postcard Memory Frame",
+    "name":  "Postcard Memory Frame",
+    "category":  "travel_nature",
+    "category_label":  "Travel \u0026 Nature",
+    "subCategory":  "Travel \u0026 Nature",
+    "description":  "Soft matte travel memory look with subtle film grain",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_film",
+                          "intensity":  0.76,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "film_grain",
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "MEMORIES",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "MEMORIES"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F472B6",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "MEMORIES",
+                          "badgeText":  "Silent • Film Grade"
+                      }
+}

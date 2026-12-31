@@ -1,0 +1,58 @@
+{
+    "id":  "quick_how_to_cuts",
+    "title":  "Quick How-To Cuts",
+    "name":  "Quick How-To Cuts",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Crisp fast-paced how-to sequence covering full video",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  4,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2.5,
+                            "targetCutSec":  2.5,
+                            "minSegments":  4,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slide_left",
+                        "wipe_right",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "vivid_reels",
+                          "intensity":  0.66,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "HOW TO",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "HOW TO"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#0E7490",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "HOW TO",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

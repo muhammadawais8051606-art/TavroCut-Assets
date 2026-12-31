@@ -1,0 +1,58 @@
+{
+    "id":  "clean_studio_spotlight",
+    "title":  "Clean Studio Spotlight",
+    "name":  "Clean Studio Spotlight",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Crisp HD product showcase with clean studio contrast",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2.5,
+                            "targetCutSec":  2.5,
+                            "minSegments":  3,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "white_flash",
+                        "wipe_right",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.8,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "SPOTLIGHT",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "SPOTLIGHT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "SPOTLIGHT",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

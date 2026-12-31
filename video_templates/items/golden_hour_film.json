@@ -1,0 +1,58 @@
+{
+    "id":  "golden_hour_film",
+    "title":  "Golden Hour Film",
+    "name":  "Golden Hour Film",
+    "category":  "travel_nature",
+    "category_label":  "Travel \u0026 Nature",
+    "subCategory":  "Travel \u0026 Nature",
+    "description":  "Warm sunlit film tones with nostalgic mist glow",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_glow",
+                          "intensity":  0.8,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "mist",
+                     "film_grain"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "GOLDEN HOUR",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "GOLDEN HOUR"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FB923C",
+                          "secondaryColor":  "#B45309",
+                          "motionType":  "glow",
+                          "sampleHeadline":  "GOLDEN HOUR",
+                          "badgeText":  "Silent • Film Grade"
+                      }
+}

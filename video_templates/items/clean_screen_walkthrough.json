@@ -1,0 +1,57 @@
+{
+    "id":  "clean_screen_walkthrough",
+    "title":  "Clean Screen Walkthrough",
+    "name":  "Clean Screen Walkthrough",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Sharp text-friendly clarity for app and software demos",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  8,
+                            "target_segment_seconds":  4,
+                            "targetCutSec":  4,
+                            "minSegments":  3,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.65,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "WALKTHROUGH",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "WALKTHROUGH"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#0EA5E9",
+                          "secondaryColor":  "#111827",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "WALKTHROUGH",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

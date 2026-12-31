@@ -1,0 +1,19 @@
+{
+    "id":  "glow_flicker",
+    "name":  "Glow Flicker",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  850,
+    "durationSec":  0.85,
+    "curve":  "easeInOutQuad",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  1.02,
+    "rotation_deg":  0,
+    "opacity_from":  0.55,
+    "opacity_to":  1,
+    "frequency":  4.2,
+    "amplitude":  0.45
+}

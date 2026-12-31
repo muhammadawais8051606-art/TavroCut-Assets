@@ -1,0 +1,19 @@
+{
+    "id":  "slide_left",
+    "name":  "Slide Left",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  460,
+    "durationSec":  0.46,
+    "curve":  "easeOutCubic",
+    "translate_x":  72,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

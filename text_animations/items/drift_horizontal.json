@@ -1,0 +1,19 @@
+{
+    "id":  "drift_horizontal",
+    "name":  "Drift Horizontal",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  2000,
+    "durationSec":  2,
+    "curve":  "easeInOutSine",
+    "translate_x":  14,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  0.8,
+    "amplitude":  14
+}

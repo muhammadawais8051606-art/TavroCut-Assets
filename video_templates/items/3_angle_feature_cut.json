@@ -1,0 +1,58 @@
+{
+    "id":  "3_angle_feature_cut",
+    "title":  "3-Angle Feature Cut",
+    "name":  "3-Angle Feature Cut",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Clean 3-angle rhythmic product feature reveal",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.6,
+                            "targetCutSec":  2.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipe_right",
+                        "slide_left",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.76,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "360 DETAIL",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "360 DETAIL"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "360 DETAIL",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

@@ -1,0 +1,19 @@
+{
+    "id":  "pop_out",
+    "name":  "Pop Out",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  380,
+    "durationSec":  0.38,
+    "curve":  "easeInBack",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  0.2,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

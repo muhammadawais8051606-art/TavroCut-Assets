@@ -1,0 +1,57 @@
+{
+    "id":  "minimal_quote_pullout",
+    "title":  "Minimal Quote Pullout",
+    "name":  "Minimal Quote Pullout",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "Clean floating highlight quote for memorable lines",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "cinema_contrast",
+                          "intensity":  0.68,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "HIGHLIGHT",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "HIGHLIGHT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#22D3EE",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "HIGHLIGHT",
+                          "badgeText":  "Silent • Captions"
+                      }
+}

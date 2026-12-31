@@ -1,0 +1,58 @@
+{
+    "id":  "warm_sunset_status",
+    "title":  "Warm Sunset Status",
+    "name":  "Warm Sunset Status",
+    "category":  "quotes_status",
+    "category_label":  "Quotes \u0026 Status",
+    "subCategory":  "Quotes \u0026 Status",
+    "description":  "Golden amber sunset wash for peaceful status edits",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_glow",
+                          "intensity":  0.75,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "mist",
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "NEW HORIZON",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "NEW HORIZON"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FB923C",
+                          "secondaryColor":  "#EC4899",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "NEW HORIZON",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

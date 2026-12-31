@@ -1,0 +1,58 @@
+{
+    "id":  "bold_kinetic_reminder",
+    "title":  "Bold Kinetic Reminder",
+    "name":  "Bold Kinetic Reminder",
+    "category":  "quotes_status",
+    "category_label":  "Quotes \u0026 Status",
+    "subCategory":  "Quotes \u0026 Status",
+    "description":  "Snappy bold typography cuts for high-impact reminders",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  4,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2.4,
+                            "targetCutSec":  2.4,
+                            "minSegments":  4,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slide_left",
+                        "white_flash",
+                        "zoom_in"
+                    ],
+    "filter_preset":  {
+                          "id":  "vivid_reels",
+                          "intensity":  0.75,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "DO IT TODAY",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "DO IT TODAY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#22D3EE",
+                          "secondaryColor":  "#0284C7",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "DO IT TODAY",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

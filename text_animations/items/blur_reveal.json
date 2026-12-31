@@ -1,0 +1,19 @@
+{
+    "id":  "blur_reveal",
+    "name":  "Blur Reveal",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  550,
+    "durationSec":  0.55,
+    "curve":  "easeOutQuad",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  1.14,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  10
+}

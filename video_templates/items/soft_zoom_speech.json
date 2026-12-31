@@ -1,0 +1,57 @@
+{
+    "id":  "soft_zoom_speech",
+    "title":  "Soft Zoom Speech",
+    "name":  "Soft Zoom Speech",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "Gentle zoom-in cuts keeping viewer focus on speech",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoom_in",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.62,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "subtle_zoom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "INSIGHT",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "INSIGHT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "INSIGHT",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

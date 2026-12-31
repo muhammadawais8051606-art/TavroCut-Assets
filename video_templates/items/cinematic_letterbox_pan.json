@@ -1,0 +1,59 @@
+{
+    "id":  "cinematic_letterbox_pan",
+    "title":  "Cinematic Letterbox Pan",
+    "name":  "Cinematic Letterbox Pan",
+    "category":  "travel_nature",
+    "category_label":  "Travel \u0026 Nature",
+    "subCategory":  "Travel \u0026 Nature",
+    "description":  "Widescreen cinema letterbox with smooth dissolves",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fadeblack",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "cinema_contrast",
+                          "intensity":  0.82,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette",
+                     "film_grain"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "JOURNEY",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "JOURNEY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F59E0B",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "JOURNEY",
+                          "badgeText":  "Silent • Letterbox"
+                      }
+}

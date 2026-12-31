@@ -1,0 +1,58 @@
+{
+    "id":  "nature_diary_clean",
+    "title":  "Nature Diary Clean",
+    "name":  "Nature Diary Clean",
+    "category":  "travel_nature",
+    "category_label":  "Travel \u0026 Nature",
+    "subCategory":  "Travel \u0026 Nature",
+    "description":  "Fresh daylight color balance for peaceful nature diaries",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.68,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "mist",
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "NATURE DIARY",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "NATURE DIARY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#06B6D4",
+                          "motionType":  "float",
+                          "sampleHeadline":  "NATURE DIARY",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

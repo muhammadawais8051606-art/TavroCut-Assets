@@ -1,0 +1,19 @@
+{
+    "id":  "excited_jump",
+    "name":  "Excited Jump",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  750,
+    "durationSec":  0.75,
+    "curve":  "easeInOutQuad",
+    "translate_x":  0,
+    "translate_y":  -14,
+    "scale_from":  0.96,
+    "scale_to":  1.06,
+    "rotation_deg":  2,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  2.2,
+    "amplitude":  14
+}

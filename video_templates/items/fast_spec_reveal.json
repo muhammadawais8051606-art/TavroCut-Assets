@@ -1,0 +1,59 @@
+{
+    "id":  "fast_spec_reveal",
+    "title":  "Fast Spec Reveal",
+    "name":  "Fast Spec Reveal",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Quick visual cuts highlighting key product specs",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  4,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2.2,
+                            "targetCutSec":  2.2,
+                            "minSegments":  4,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slide_left",
+                        "white_flash",
+                        "zoom_in"
+                    ],
+    "filter_preset":  {
+                          "id":  "cool_tech",
+                          "intensity":  0.75,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr",
+                     "subtle_zoom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "PRO SPECS",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "PRO SPECS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#22D3EE",
+                          "secondaryColor":  "#0284C7",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "PRO SPECS",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

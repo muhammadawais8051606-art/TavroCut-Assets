@@ -1,0 +1,58 @@
+{
+    "id":  "step_by_step_guide",
+    "title":  "Step-by-Step Guide",
+    "name":  "Step-by-Step Guide",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Clear numbered step pacing with clean transitions",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  8,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "slide_left",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.6,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "STEP 01",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "STEP 01"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#1E293B",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "STEP 01",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

@@ -1,125 +1,814 @@
 {
     "category":  "video_templates",
-    "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  8,
+    "version":  3,
+    "updatedAt":  "2026-12-31T06:30:00Z",
+    "count":  50,
     "subCategories":  [
-                          "Reels \u0026 TikTok",
-                          "Vlog",
-                          "Promo",
-                          "Cinematic"
+                          "Quotes \u0026 Status",
+                          "Product Showcase",
+                          "Tutorial \u0026 Explainer",
+                          "Podcast \u0026 Speech",
+                          "Travel \u0026 Nature"
                       ],
     "items":  [
                   {
-                      "id":  "reels_beat_sync",
-                      "name":  "Reels Beat Sync",
+                      "id":  "minimal_white_quote",
+                      "name":  "Minimal White Quote",
                       "category":  "video_templates",
-                      "subCategory":  "Reels \u0026 TikTok",
-                      "file":  "video_templates/items/reels_beat_sync.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/minimal_white_quote.json",
                       "preview":  {
-                                      "slots":  5,
-                                      "accent":  "#06B6D4",
-                                      "durationSec":  12
+                                      "accent":  "#F8FAFC",
+                                      "secondary":  "#38BDF8",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "STAY FOCUSED",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1592,
+                      "sizeBytes":  2216,
                       "version":  1
                   },
                   {
-                      "id":  "cinematic_travel",
-                      "name":  "Cinematic Travel",
+                      "id":  "golden_calligraphy_frame",
+                      "name":  "Golden Calligraphy Frame",
                       "category":  "video_templates",
-                      "subCategory":  "Vlog",
-                      "file":  "video_templates/items/cinematic_travel.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/golden_calligraphy_frame.json",
                       "preview":  {
-                                      "slots":  4,
+                                      "accent":  "#FACC15",
+                                      "secondary":  "#B45309",
+                                      "badge":  "Silent • Gold Frame",
+                                      "headline":  "GOLDEN WORDS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2259,
+                      "version":  1
+                  },
+                  {
+                      "id":  "night_sky_reflection",
+                      "name":  "Night Sky Reflection",
+                      "category":  "video_templates",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/night_sky_reflection.json",
+                      "preview":  {
+                                      "accent":  "#0EA5E9",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Visual FX",
+                                      "headline":  "QUIET NIGHTS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2243,
+                      "version":  1
+                  },
+                  {
+                      "id":  "soft_parchment_note",
+                      "name":  "Soft Parchment Note",
+                      "category":  "video_templates",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/soft_parchment_note.json",
+                      "preview":  {
                                       "accent":  "#F59E0B",
-                                      "durationSec":  14
+                                      "secondary":  "#78350F",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "DAILY NOTE",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1373,
+                      "sizeBytes":  2210,
                       "version":  1
                   },
                   {
-                      "id":  "product_flash",
-                      "name":  "Product Flash",
+                      "id":  "cinematic_verse_card",
+                      "name":  "Cinematic Verse Card",
                       "category":  "video_templates",
-                      "subCategory":  "Promo",
-                      "file":  "video_templates/items/product_flash.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/cinematic_verse_card.json",
                       "preview":  {
-                                      "slots":  4,
-                                      "accent":  "#EF4444",
-                                      "durationSec":  8
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Letterbox",
+                                      "headline":  "VERSE",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1354,
+                      "sizeBytes":  2203,
                       "version":  1
                   },
                   {
-                      "id":  "gym_hype_edit",
-                      "name":  "Gym Hype Edit",
+                      "id":  "bold_kinetic_reminder",
+                      "name":  "Bold Kinetic Reminder",
                       "category":  "video_templates",
-                      "subCategory":  "Reels \u0026 TikTok",
-                      "file":  "video_templates/items/gym_hype_edit.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/bold_kinetic_reminder.json",
                       "preview":  {
-                                      "slots":  6,
-                                      "accent":  "#22C55E",
-                                      "durationSec":  10
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "DO IT TODAY",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1815,
+                      "sizeBytes":  2259,
                       "version":  1
                   },
                   {
-                      "id":  "vlog_aesthetic",
-                      "name":  "Vlog Aesthetic",
+                      "id":  "emerald_glass_quote",
+                      "name":  "Emerald Glass Quote",
                       "category":  "video_templates",
-                      "subCategory":  "Vlog",
-                      "file":  "video_templates/items/vlog_aesthetic.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/emerald_glass_quote.json",
                       "preview":  {
-                                      "slots":  4,
-                                      "accent":  "#EC4899",
-                                      "durationSec":  12
+                                      "accent":  "#10B981",
+                                      "secondary":  "#06B6D4",
+                                      "badge":  "Silent • Visual FX",
+                                      "headline":  "MINDSET",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1373,
+                      "sizeBytes":  2189,
                       "version":  1
                   },
                   {
-                      "id":  "podcast_shorts",
-                      "name":  "Podcast Shorts",
+                      "id":  "warm_sunset_status",
+                      "name":  "Warm Sunset Status",
                       "category":  "video_templates",
-                      "subCategory":  "Reels \u0026 TikTok",
-                      "file":  "video_templates/items/podcast_shorts.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/warm_sunset_status.json",
                       "preview":  {
-                                      "slots":  3,
+                                      "accent":  "#FB923C",
+                                      "secondary":  "#EC4899",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "NEW HORIZON",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2232,
+                      "version":  1
+                  },
+                  {
+                      "id":  "split_line_wisdom",
+                      "name":  "Split Line Wisdom",
+                      "category":  "video_templates",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/split_line_wisdom.json",
+                      "preview":  {
                                       "accent":  "#38BDF8",
-                                      "durationSec":  15
+                                      "secondary":  "#334155",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "LESS NOISE",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1139,
+                      "sizeBytes":  2195,
                       "version":  1
                   },
                   {
-                      "id":  "retro_90s_recap",
-                      "name":  "Retro 90s Recap",
+                      "id":  "clean_center_title",
+                      "name":  "Clean Center Title",
                       "category":  "video_templates",
-                      "subCategory":  "Reels \u0026 TikTok",
-                      "file":  "video_templates/items/retro_90s_recap.json",
+                      "subCategory":  "Quotes \u0026 Status",
+                      "file":  "video_templates/items/clean_center_title.json",
                       "preview":  {
-                                      "slots":  5,
-                                      "accent":  "#A855F7",
-                                      "durationSec":  12.5
+                                      "accent":  "#E2E8F0",
+                                      "secondary":  "#06B6D4",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "YOUR STORY",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1599,
+                      "sizeBytes":  2197,
                       "version":  1
                   },
                   {
-                      "id":  "luxury_showcase",
-                      "name":  "Luxury Showcase",
+                      "id":  "clean_studio_spotlight",
+                      "name":  "Clean Studio Spotlight",
                       "category":  "video_templates",
-                      "subCategory":  "Reels \u0026 TikTok",
-                      "file":  "video_templates/items/luxury_showcase.json",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/clean_studio_spotlight.json",
                       "preview":  {
-                                      "slots":  4,
-                                      "accent":  "#EAB308",
-                                      "durationSec":  10
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "SPOTLIGHT",
+                                      "isSilent":  true
                                   },
-                      "sizeBytes":  1376,
+                      "sizeBytes":  2247,
+                      "version":  1
+                  },
+                  {
+                      "id":  "fast_spec_reveal",
+                      "name":  "Fast Spec Reveal",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/fast_spec_reveal.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "PRO SPECS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2260,
+                      "version":  1
+                  },
+                  {
+                      "id":  "luxury_gold_highlight",
+                      "name":  "Luxury Gold Highlight",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/luxury_gold_highlight.json",
+                      "preview":  {
+                                      "accent":  "#FACC15",
+                                      "secondary":  "#1E1B18",
+                                      "badge":  "Silent • Luxury",
+                                      "headline":  "EDITION",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2269,
+                      "version":  1
+                  },
+                  {
+                      "id":  "price_drop_flash",
+                      "name":  "Price Drop Flash",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/price_drop_flash.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "secondary":  "#EF4444",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "NEW OFFER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2232,
+                      "version":  1
+                  },
+                  {
+                      "id":  "3_angle_feature_cut",
+                      "name":  "3-Angle Feature Cut",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/3_angle_feature_cut.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "360 DETAIL",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2234,
+                      "version":  1
+                  },
+                  {
+                      "id":  "minimal_unboxing_card",
+                      "name":  "Minimal Unboxing Card",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/minimal_unboxing_card.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8",
+                                      "secondary":  "#06B6D4",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "UNBOXING",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2197,
+                      "version":  1
+                  },
+                  {
+                      "id":  "tech_cyan_glow",
+                      "name":  "Tech Cyan Glow",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/tech_cyan_glow.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#6366F1",
+                                      "badge":  "Silent • Visual FX",
+                                      "headline":  "NEXT GEN",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2259,
+                      "version":  1
+                  },
+                  {
+                      "id":  "before_after_compare",
+                      "name":  "Before \u0026 After Compare",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/before_after_compare.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "BEFORE / AFTER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2223,
+                      "version":  1
+                  },
+                  {
+                      "id":  "boutique_minimal_slide",
+                      "name":  "Boutique Minimal Slide",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/boutique_minimal_slide.json",
+                      "preview":  {
+                                      "accent":  "#F472B6",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Editorial",
+                                      "headline":  "COLLECTION",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2244,
+                      "version":  1
+                  },
+                  {
+                      "id":  "e_commerce_quick_promo",
+                      "name":  "E-Commerce Quick Promo",
+                      "category":  "video_templates",
+                      "subCategory":  "Product Showcase",
+                      "file":  "video_templates/items/e_commerce_quick_promo.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#0EA5E9",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "SHOP NOW",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2236,
+                      "version":  1
+                  },
+                  {
+                      "id":  "step_by_step_guide",
+                      "name":  "Step-by-Step Guide",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/step_by_step_guide.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "STEP 01",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2244,
+                      "version":  1
+                  },
+                  {
+                      "id":  "3_point_breakdown",
+                      "name":  "3-Point Breakdown",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/3_point_breakdown.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "3 KEY TIPS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2212,
+                      "version":  1
+                  },
+                  {
+                      "id":  "highlight_zoom_explainer",
+                      "name":  "Highlight Zoom Explainer",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/highlight_zoom_explainer.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Silent • Visual FX",
+                                      "headline":  "PRO TIP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2249,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clean_screen_walkthrough",
+                      "name":  "Clean Screen Walkthrough",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/clean_screen_walkthrough.json",
+                      "preview":  {
+                                      "accent":  "#0EA5E9",
+                                      "secondary":  "#111827",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "WALKTHROUGH",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2228,
+                      "version":  1
+                  },
+                  {
+                      "id":  "pro_tip_callout",
+                      "name":  "Pro Tip Callout",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/pro_tip_callout.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#064E3B",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "QUICK TIP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2193,
+                      "version":  1
+                  },
+                  {
+                      "id":  "quick_how_to_cuts",
+                      "name":  "Quick How-To Cuts",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/quick_how_to_cuts.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#0E7490",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "HOW TO",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2239,
+                      "version":  1
+                  },
+                  {
+                      "id":  "chapter_title_cards",
+                      "name":  "Chapter Title Cards",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/chapter_title_cards.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "PART 01",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2212,
+                      "version":  1
+                  },
+                  {
+                      "id":  "checklist_summary",
+                      "name":  "Checklist Summary",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/checklist_summary.json",
+                      "preview":  {
+                                      "accent":  "#22C55E",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "CHECKLIST",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2211,
+                      "version":  1
+                  },
+                  {
+                      "id":  "side_by_side_comparison",
+                      "name":  "Side-by-Side Comparison",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/side_by_side_comparison.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "COMPARE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2215,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clean_tech_demo",
+                      "name":  "Clean Tech Demo",
+                      "category":  "video_templates",
+                      "subCategory":  "Tutorial \u0026 Explainer",
+                      "file":  "video_templates/items/clean_tech_demo.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "TECH DEMO",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2229,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clean_bold_captions",
+                      "name":  "Clean Bold Captions",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/clean_bold_captions.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Captions",
+                                      "headline":  "KEY POINT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2207,
+                      "version":  1
+                  },
+                  {
+                      "id":  "highlighted_word_subs",
+                      "name":  "Highlighted Word Subs",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/highlighted_word_subs.json",
+                      "preview":  {
+                                      "accent":  "#FACC15",
+                                      "secondary":  "#111827",
+                                      "badge":  "Silent • Captions",
+                                      "headline":  "LISTEN CLOSELY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2219,
+                      "version":  1
+                  },
+                  {
+                      "id":  "studio_dark_frame",
+                      "name":  "Studio Dark Frame",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/studio_dark_frame.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#090D14",
+                                      "badge":  "Silent • Studio",
+                                      "headline":  "STUDIO CLIP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2201,
+                      "version":  1
+                  },
+                  {
+                      "id":  "speaker_title_lower_third",
+                      "name":  "Speaker Title Lower-Third",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/speaker_title_lower_third.json",
+                      "preview":  {
+                                      "accent":  "#0284C7",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Lower-Third",
+                                      "headline":  "SPEAKER NAME",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2228,
+                      "version":  1
+                  },
+                  {
+                      "id":  "minimal_quote_pullout",
+                      "name":  "Minimal Quote Pullout",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/minimal_quote_pullout.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Captions",
+                                      "headline":  "HIGHLIGHT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2213,
+                      "version":  1
+                  },
+                  {
+                      "id":  "key_takeaway_banner",
+                      "name":  "Key Takeaway Banner",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/key_takeaway_banner.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Captions",
+                                      "headline":  "KEY TAKEAWAY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2201,
+                      "version":  1
+                  },
+                  {
+                      "id":  "split_topic_header",
+                      "name":  "Split Topic Header",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/split_topic_header.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#1D4ED8",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "TOPIC",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2183,
+                      "version":  1
+                  },
+                  {
+                      "id":  "soft_zoom_speech",
+                      "name":  "Soft Zoom Speech",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/soft_zoom_speech.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "INSIGHT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2194,
+                      "version":  1
+                  },
+                  {
+                      "id":  "clean_lecture_clips",
+                      "name":  "Clean Lecture Clips",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/clean_lecture_clips.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Clean",
+                                      "headline":  "LESSON",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2187,
+                      "version":  1
+                  },
+                  {
+                      "id":  "focus_frame_subtitles",
+                      "name":  "Focus Frame Subtitles",
+                      "category":  "video_templates",
+                      "subCategory":  "Podcast \u0026 Speech",
+                      "file":  "video_templates/items/focus_frame_subtitles.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Captions",
+                                      "headline":  "MAIN IDEA",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2198,
+                      "version":  1
+                  },
+                  {
+                      "id":  "cinematic_letterbox_pan",
+                      "name":  "Cinematic Letterbox Pan",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/cinematic_letterbox_pan.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Letterbox",
+                                      "headline":  "JOURNEY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2283,
+                      "version":  1
+                  },
+                  {
+                      "id":  "golden_hour_film",
+                      "name":  "Golden Hour Film",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/golden_hour_film.json",
+                      "preview":  {
+                                      "accent":  "#FB923C",
+                                      "secondary":  "#B45309",
+                                      "badge":  "Silent • Film Grade",
+                                      "headline":  "GOLDEN HOUR",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2225,
+                      "version":  1
+                  },
+                  {
+                      "id":  "mountain_mist_slow_cut",
+                      "name":  "Mountain Mist Slow Cut",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/mountain_mist_slow_cut.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Visual FX",
+                                      "headline":  "HIGHLANDS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2242,
+                      "version":  1
+                  },
+                  {
+                      "id":  "desert_warm_tone",
+                      "name":  "Desert Warm Tone",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/desert_warm_tone.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B",
+                                      "secondary":  "#7C2D12",
+                                      "badge":  "Silent • Warm Tone",
+                                      "headline":  "DUNES",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2184,
+                      "version":  1
+                  },
+                  {
+                      "id":  "ocean_teal_grade",
+                      "name":  "Ocean Teal Grade",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/ocean_teal_grade.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#0284C7",
+                                      "badge":  "Silent • Teal Grade",
+                                      "headline":  "COASTLINE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2266,
+                      "version":  1
+                  },
+                  {
+                      "id":  "minimal_location_stamp",
+                      "name":  "Minimal Location Stamp",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/minimal_location_stamp.json",
+                      "preview":  {
+                                      "accent":  "#E2E8F0",
+                                      "secondary":  "#06B6D4",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "LOCATION • 2026",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2238,
+                      "version":  1
+                  },
+                  {
+                      "id":  "postcard_memory_frame",
+                      "name":  "Postcard Memory Frame",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/postcard_memory_frame.json",
+                      "preview":  {
+                                      "accent":  "#F472B6",
+                                      "secondary":  "#1E293B",
+                                      "badge":  "Silent • Film Grade",
+                                      "headline":  "MEMORIES",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2242,
+                      "version":  1
+                  },
+                  {
+                      "id":  "scenic_smooth_dissolve",
+                      "name":  "Scenic Smooth Dissolve",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/scenic_smooth_dissolve.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#10B981",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "WANDER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2204,
+                      "version":  1
+                  },
+                  {
+                      "id":  "documentary_horizon",
+                      "name":  "Documentary Horizon",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/documentary_horizon.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Silent • Letterbox",
+                                      "headline":  "HORIZON",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2200,
+                      "version":  1
+                  },
+                  {
+                      "id":  "nature_diary_clean",
+                      "name":  "Nature Diary Clean",
+                      "category":  "video_templates",
+                      "subCategory":  "Travel \u0026 Nature",
+                      "file":  "video_templates/items/nature_diary_clean.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#06B6D4",
+                                      "badge":  "Auto Cuts • Silent",
+                                      "headline":  "NATURE DIARY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2245,
                       "version":  1
                   }
               ]

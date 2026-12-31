@@ -1,0 +1,19 @@
+{
+    "id":  "flip_in",
+    "name":  "Flip In",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  520,
+    "durationSec":  0.52,
+    "curve":  "easeOutBack",
+    "translate_x":  0,
+    "translate_y":  12,
+    "scale_from":  0.75,
+    "scale_to":  1,
+    "rotation_deg":  -28,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

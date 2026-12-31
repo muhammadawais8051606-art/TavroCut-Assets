@@ -1,0 +1,19 @@
+{
+    "id":  "bounce_loop",
+    "name":  "Bounce Loop",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  900,
+    "durationSec":  0.9,
+    "curve":  "bounceOut",
+    "translate_x":  0,
+    "translate_y":  -12,
+    "scale_from":  0.95,
+    "scale_to":  1.05,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  1.6,
+    "amplitude":  12
+}

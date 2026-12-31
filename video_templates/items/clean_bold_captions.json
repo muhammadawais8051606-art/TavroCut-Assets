@@ -1,0 +1,57 @@
+{
+    "id":  "clean_bold_captions",
+    "title":  "Clean Bold Captions",
+    "name":  "Clean Bold Captions",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "High-readability lower-third caption bar preserving speech",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  4,
+                            "targetCutSec":  4,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.58,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "KEY POINT",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "KEY POINT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "KEY POINT",
+                          "badgeText":  "Silent • Captions"
+                      }
+}

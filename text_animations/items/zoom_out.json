@@ -1,0 +1,19 @@
+{
+    "id":  "zoom_out",
+    "name":  "Zoom Out",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  400,
+    "durationSec":  0.4,
+    "curve":  "easeInExpo",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  2.1,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

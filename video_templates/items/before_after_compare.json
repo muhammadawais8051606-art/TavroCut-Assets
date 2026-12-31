@@ -1,0 +1,57 @@
+{
+    "id":  "before_after_compare",
+    "title":  "Before \u0026 After Compare",
+    "name":  "Before \u0026 After Compare",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Clean wipe transitions built for visual comparisons",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3,
+                            "targetCutSec":  3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipe_right",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.78,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "BEFORE / AFTER",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "BEFORE / AFTER"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#0284C7",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "BEFORE / AFTER",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

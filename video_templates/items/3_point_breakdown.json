@@ -1,0 +1,57 @@
+{
+    "id":  "3_point_breakdown",
+    "title":  "3-Point Breakdown",
+    "name":  "3-Point Breakdown",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Structured 3-section explainer layout for tips",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipe_right",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.62,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "3 KEY TIPS",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "3 KEY TIPS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "3 KEY TIPS",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

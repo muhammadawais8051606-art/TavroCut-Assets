@@ -1,0 +1,59 @@
+{
+    "id":  "ocean_teal_grade",
+    "title":  "Ocean Teal Grade",
+    "name":  "Ocean Teal Grade",
+    "category":  "travel_nature",
+    "category_label":  "Travel \u0026 Nature",
+    "subCategory":  "Travel \u0026 Nature",
+    "description":  "Deep Aqua Cyan \u0026 ocean teal grade for coastal footage",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "wipe_right",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "cool_tech",
+                          "intensity":  0.8,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr",
+                     "mist"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "COASTLINE",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "COASTLINE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#0284C7",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "COASTLINE",
+                          "badgeText":  "Silent • Teal Grade"
+                      }
+}

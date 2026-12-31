@@ -1,0 +1,19 @@
+{
+    "id":  "shake_jitter",
+    "name":  "Shake Jitter",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  500,
+    "durationSec":  0.5,
+    "curve":  "linear",
+    "translate_x":  6,
+    "translate_y":  4,
+    "scale_from":  1,
+    "scale_to":  1.02,
+    "rotation_deg":  3.5,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  6.5,
+    "amplitude":  6
+}

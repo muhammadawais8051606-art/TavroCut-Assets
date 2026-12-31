@@ -1,0 +1,59 @@
+{
+    "id":  "tech_cyan_glow",
+    "title":  "Tech Cyan Glow",
+    "name":  "Tech Cyan Glow",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Futuristic Aqua Cyan grade for gadgets and electronics",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  4,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2.3,
+                            "targetCutSec":  2.3,
+                            "minSegments":  4,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoom_in",
+                        "white_flash",
+                        "slide_left"
+                    ],
+    "filter_preset":  {
+                          "id":  "cool_tech",
+                          "intensity":  0.85,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr",
+                     "subtle_zoom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "NEXT GEN",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "NEXT GEN"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#6366F1",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "NEXT GEN",
+                          "badgeText":  "Silent • Visual FX"
+                      }
+}

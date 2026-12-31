@@ -1,0 +1,19 @@
+{
+    "id":  "swing_pendulum",
+    "name":  "Swing Pendulum",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  1400,
+    "durationSec":  1.4,
+    "curve":  "easeInOutSine",
+    "translate_x":  6,
+    "translate_y":  2,
+    "scale_from":  1,
+    "scale_to":  1,
+    "rotation_deg":  9,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  1.1,
+    "amplitude":  9
+}

@@ -1,8 +1,8 @@
 {
     "category":  "text_animations",
-    "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  12,
+    "version":  3,
+    "updatedAt":  "2026-12-31T13:10:00Z",
+    "count":  36,
     "subCategories":  [
                           "In",
                           "Out",
@@ -10,148 +10,796 @@
                       ],
     "items":  [
                   {
-                      "id":  "typewriter",
-                      "name":  "Typewriter",
+                      "id":  "pop_in",
+                      "name":  "Pop In",
                       "category":  "text_animations",
                       "subCategory":  "In",
-                      "file":  "text_animations/items/typewriter.json",
+                      "phase":  "in",
+                      "duration_ms":  420,
+                      "file":  "text_animations/items/pop_in.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutBack",
+                                      "duration_ms":  420,
+                                      "scale_from":  0.25,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  132,
-                      "version":  1
+                      "size_bytes":  413,
+                      "sizeBytes":  413,
+                      "version":  2
                   },
                   {
-                      "id":  "pop_bounce",
-                      "name":  "Pop Bounce",
+                      "id":  "zoom_punch",
+                      "name":  "Zoom Punch",
                       "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/pop_bounce.json",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  360,
+                      "file":  "text_animations/items/zoom_punch.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutExpo",
+                                      "duration_ms":  360,
+                                      "scale_from":  2.2,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  159,
-                      "version":  1
+                      "size_bytes":  420,
+                      "sizeBytes":  420,
+                      "version":  2
                   },
                   {
                       "id":  "slide_up",
                       "name":  "Slide Up",
                       "category":  "text_animations",
                       "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  480,
                       "file":  "text_animations/items/slide_up.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutCubic",
+                                      "duration_ms":  480,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  48,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  152,
-                      "version":  1
+                      "size_bytes":  416,
+                      "sizeBytes":  416,
+                      "version":  2
                   },
                   {
-                      "id":  "wave_loop",
-                      "name":  "Wave Loop",
-                      "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/wave_loop.json",
-                      "preview":  {
-                                      "mode":  "loop"
-                                  },
-                      "sizeBytes":  120,
-                      "version":  1
-                  },
-                  {
-                      "id":  "glitch_reveal",
-                      "name":  "Glitch Reveal",
-                      "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/glitch_reveal.json",
-                      "preview":  {
-                                      "mode":  "in"
-                                  },
-                      "sizeBytes":  134,
-                      "version":  1
-                  },
-                  {
-                      "id":  "neon_flicker",
-                      "name":  "Neon Flicker",
-                      "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/neon_flicker.json",
-                      "preview":  {
-                                      "mode":  "loop"
-                                  },
-                      "sizeBytes":  129,
-                      "version":  1
-                  },
-                  {
-                      "id":  "scale_elastic",
-                      "name":  "Scale Elastic",
+                      "id":  "slide_down",
+                      "name":  "Slide Down",
                       "category":  "text_animations",
                       "subCategory":  "In",
-                      "file":  "text_animations/items/scale_elastic.json",
+                      "phase":  "in",
+                      "duration_ms":  480,
+                      "file":  "text_animations/items/slide_down.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutCubic",
+                                      "duration_ms":  480,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  -48,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  162,
-                      "version":  1
+                      "size_bytes":  421,
+                      "sizeBytes":  421,
+                      "version":  2
                   },
                   {
-                      "id":  "blur_in",
-                      "name":  "Blur In",
+                      "id":  "slide_left",
+                      "name":  "Slide Left",
                       "category":  "text_animations",
                       "subCategory":  "In",
-                      "file":  "text_animations/items/blur_in.json",
+                      "phase":  "in",
+                      "duration_ms":  460,
+                      "file":  "text_animations/items/slide_left.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutCubic",
+                                      "duration_ms":  460,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  72,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  145,
-                      "version":  1
+                      "size_bytes":  420,
+                      "sizeBytes":  420,
+                      "version":  2
                   },
                   {
-                      "id":  "drop_shadow_bounce",
-                      "name":  "Drop Shadow Bounce",
+                      "id":  "slide_right",
+                      "name":  "Slide Right",
                       "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/drop_shadow_bounce.json",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  460,
+                      "file":  "text_animations/items/slide_right.json",
                       "preview":  {
-                                      "mode":  "in"
+                                      "mode":  "in",
+                                      "curve":  "easeOutCubic",
+                                      "duration_ms":  460,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  -72,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  179,
-                      "version":  1
+                      "size_bytes":  423,
+                      "sizeBytes":  423,
+                      "version":  2
                   },
                   {
-                      "id":  "fade_out",
-                      "name":  "Fade Out",
+                      "id":  "bounce_in",
+                      "name":  "Bounce In",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  620,
+                      "file":  "text_animations/items/bounce_in.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "bounceOut",
+                                      "duration_ms":  620,
+                                      "scale_from":  0.6,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  -42,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  418,
+                      "sizeBytes":  418,
+                      "version":  2
+                  },
+                  {
+                      "id":  "elastic_drop",
+                      "name":  "Elastic Drop",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  720,
+                      "file":  "text_animations/items/elastic_drop.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "elasticOut",
+                                      "duration_ms":  720,
+                                      "scale_from":  0.82,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  -64,
+                                      "rotation_deg":  -4
+                                  },
+                      "size_bytes":  427,
+                      "sizeBytes":  427,
+                      "version":  2
+                  },
+                  {
+                      "id":  "fade_rise",
+                      "name":  "Fade Rise",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  580,
+                      "file":  "text_animations/items/fade_rise.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "easeOutQuart",
+                                      "duration_ms":  580,
+                                      "scale_from":  0.96,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  24,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  421,
+                      "sizeBytes":  421,
+                      "version":  2
+                  },
+                  {
+                      "id":  "flip_in",
+                      "name":  "Flip In",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  520,
+                      "file":  "text_animations/items/flip_in.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "easeOutBack",
+                                      "duration_ms":  520,
+                                      "scale_from":  0.75,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  12,
+                                      "rotation_deg":  -28
+                                  },
+                      "size_bytes":  418,
+                      "sizeBytes":  418,
+                      "version":  2
+                  },
+                  {
+                      "id":  "blur_reveal",
+                      "name":  "Blur Reveal",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  550,
+                      "file":  "text_animations/items/blur_reveal.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "easeOutQuad",
+                                      "duration_ms":  550,
+                                      "scale_from":  1.14,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  424,
+                      "sizeBytes":  424,
+                      "version":  2
+                  },
+                  {
+                      "id":  "spin_in",
+                      "name":  "Spin In",
+                      "category":  "text_animations",
+                      "subCategory":  "In",
+                      "phase":  "in",
+                      "duration_ms":  540,
+                      "file":  "text_animations/items/spin_in.json",
+                      "preview":  {
+                                      "mode":  "in",
+                                      "curve":  "easeOutBack",
+                                      "duration_ms":  540,
+                                      "scale_from":  0.2,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  -180
+                                  },
+                      "size_bytes":  417,
+                      "sizeBytes":  417,
+                      "version":  2
+                  },
+                  {
+                      "id":  "pop_out",
+                      "name":  "Pop Out",
                       "category":  "text_animations",
                       "subCategory":  "Out",
-                      "file":  "text_animations/items/fade_out.json",
+                      "phase":  "out",
+                      "duration_ms":  380,
+                      "file":  "text_animations/items/pop_out.json",
                       "preview":  {
-                                      "mode":  "out"
+                                      "mode":  "out",
+                                      "curve":  "easeInBack",
+                                      "duration_ms":  380,
+                                      "scale_from":  1,
+                                      "scale_to":  0.2,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  124,
-                      "version":  1
+                      "size_bytes":  416,
+                      "sizeBytes":  416,
+                      "version":  2
                   },
                   {
-                      "id":  "pulse_loop",
-                      "name":  "Pulse Loop",
-                      "category":  "text_animations",
-                      "subCategory":  "Loop",
-                      "file":  "text_animations/items/pulse_loop.json",
-                      "preview":  {
-                                      "mode":  "loop"
-                                  },
-                      "sizeBytes":  124,
-                      "version":  1
-                  },
-                  {
-                      "id":  "kinetic_zoom",
-                      "name":  "Kinetic Zoom",
+                      "id":  "zoom_out",
+                      "name":  "Zoom Out",
                       "category":  "text_animations",
                       "subCategory":  "Out",
-                      "file":  "text_animations/items/kinetic_zoom.json",
+                      "phase":  "out",
+                      "duration_ms":  400,
+                      "file":  "text_animations/items/zoom_out.json",
                       "preview":  {
-                                      "mode":  "out"
+                                      "mode":  "out",
+                                      "curve":  "easeInExpo",
+                                      "duration_ms":  400,
+                                      "scale_from":  1,
+                                      "scale_to":  2.1,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
                                   },
-                      "sizeBytes":  153,
-                      "version":  1
+                      "size_bytes":  417,
+                      "sizeBytes":  417,
+                      "version":  2
+                  },
+                  {
+                      "id":  "slide_out_up",
+                      "name":  "Slide Out Up",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  440,
+                      "file":  "text_animations/items/slide_out_up.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInCubic",
+                                      "duration_ms":  440,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  -48,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  427,
+                      "sizeBytes":  427,
+                      "version":  2
+                  },
+                  {
+                      "id":  "slide_out_down",
+                      "name":  "Slide Out Down",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  440,
+                      "file":  "text_animations/items/slide_out_down.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInCubic",
+                                      "duration_ms":  440,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  48,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  430,
+                      "sizeBytes":  430,
+                      "version":  2
+                  },
+                  {
+                      "id":  "slide_out_left",
+                      "name":  "Slide Out Left",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  440,
+                      "file":  "text_animations/items/slide_out_left.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInCubic",
+                                      "duration_ms":  440,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  -72,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  431,
+                      "sizeBytes":  431,
+                      "version":  2
+                  },
+                  {
+                      "id":  "slide_out_right",
+                      "name":  "Slide Out Right",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  440,
+                      "file":  "text_animations/items/slide_out_right.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInCubic",
+                                      "duration_ms":  440,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  72,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  432,
+                      "sizeBytes":  432,
+                      "version":  2
+                  },
+                  {
+                      "id":  "fade_drop",
+                      "name":  "Fade Drop",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  500,
+                      "file":  "text_animations/items/fade_drop.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInQuad",
+                                      "duration_ms":  500,
+                                      "scale_from":  1,
+                                      "scale_to":  0.92,
+                                      "translate_x":  0,
+                                      "translate_y":  26,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  421,
+                      "sizeBytes":  421,
+                      "version":  2
+                  },
+                  {
+                      "id":  "shrink_spin",
+                      "name":  "Shrink Spin",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  480,
+                      "file":  "text_animations/items/shrink_spin.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInBack",
+                                      "duration_ms":  480,
+                                      "scale_from":  1,
+                                      "scale_to":  0.15,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  180
+                                  },
+                      "size_bytes":  427,
+                      "sizeBytes":  427,
+                      "version":  2
+                  },
+                  {
+                      "id":  "blur_out",
+                      "name":  "Blur Out",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  520,
+                      "file":  "text_animations/items/blur_out.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInQuad",
+                                      "duration_ms":  520,
+                                      "scale_from":  1,
+                                      "scale_to":  1.15,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  420,
+                      "sizeBytes":  420,
+                      "version":  2
+                  },
+                  {
+                      "id":  "wipe_out",
+                      "name":  "Wipe Out",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  420,
+                      "file":  "text_animations/items/wipe_out.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInOutCubic",
+                                      "duration_ms":  420,
+                                      "scale_from":  1,
+                                      "scale_to":  0.88,
+                                      "translate_x":  36,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  424,
+                      "sizeBytes":  424,
+                      "version":  2
+                  },
+                  {
+                      "id":  "flip_out",
+                      "name":  "Flip Out",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  480,
+                      "file":  "text_animations/items/flip_out.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInBack",
+                                      "duration_ms":  480,
+                                      "scale_from":  1,
+                                      "scale_to":  0.72,
+                                      "translate_x":  0,
+                                      "translate_y":  10,
+                                      "rotation_deg":  28
+                                  },
+                      "size_bytes":  421,
+                      "sizeBytes":  421,
+                      "version":  2
+                  },
+                  {
+                      "id":  "bounce_out",
+                      "name":  "Bounce Out",
+                      "category":  "text_animations",
+                      "subCategory":  "Out",
+                      "phase":  "out",
+                      "duration_ms":  540,
+                      "file":  "text_animations/items/bounce_out.json",
+                      "preview":  {
+                                      "mode":  "out",
+                                      "curve":  "easeInBack",
+                                      "duration_ms":  540,
+                                      "scale_from":  1,
+                                      "scale_to":  0.55,
+                                      "translate_x":  0,
+                                      "translate_y":  36,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  424,
+                      "sizeBytes":  424,
+                      "version":  2
+                  },
+                  {
+                      "id":  "pulse_soft",
+                      "name":  "Pulse Soft",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1200,
+                      "file":  "text_animations/items/pulse_soft.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1200,
+                                      "scale_from":  0.96,
+                                      "scale_to":  1.08,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  440,
+                      "sizeBytes":  440,
+                      "version":  2
+                  },
+                  {
+                      "id":  "excited_jump",
+                      "name":  "Excited Jump",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  750,
+                      "file":  "text_animations/items/excited_jump.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutQuad",
+                                      "duration_ms":  750,
+                                      "scale_from":  0.96,
+                                      "scale_to":  1.06,
+                                      "translate_x":  0,
+                                      "translate_y":  -14,
+                                      "rotation_deg":  2
+                                  },
+                      "size_bytes":  441,
+                      "sizeBytes":  441,
+                      "version":  2
+                  },
+                  {
+                      "id":  "float_wave",
+                      "name":  "Float Wave",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1800,
+                      "file":  "text_animations/items/float_wave.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1800,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  0,
+                                      "translate_y":  -10,
+                                      "rotation_deg":  1.5
+                                  },
+                      "size_bytes":  433,
+                      "sizeBytes":  433,
+                      "version":  2
+                  },
+                  {
+                      "id":  "bounce_loop",
+                      "name":  "Bounce Loop",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  900,
+                      "file":  "text_animations/items/bounce_loop.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "bounceOut",
+                                      "duration_ms":  900,
+                                      "scale_from":  0.95,
+                                      "scale_to":  1.05,
+                                      "translate_x":  0,
+                                      "translate_y":  -12,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  434,
+                      "sizeBytes":  434,
+                      "version":  2
+                  },
+                  {
+                      "id":  "wiggle_soft",
+                      "name":  "Wiggle Soft",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1000,
+                      "file":  "text_animations/items/wiggle_soft.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1000,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  4,
+                                      "translate_y":  0,
+                                      "rotation_deg":  5.5
+                                  },
+                      "size_bytes":  430,
+                      "sizeBytes":  430,
+                      "version":  2
+                  },
+                  {
+                      "id":  "heartbeat",
+                      "name":  "Heartbeat",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1050,
+                      "file":  "text_animations/items/heartbeat.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutCubic",
+                                      "duration_ms":  1050,
+                                      "scale_from":  1,
+                                      "scale_to":  1.14,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  434,
+                      "sizeBytes":  434,
+                      "version":  2
+                  },
+                  {
+                      "id":  "shake_jitter",
+                      "name":  "Shake Jitter",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  500,
+                      "file":  "text_animations/items/shake_jitter.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "linear",
+                                      "duration_ms":  500,
+                                      "scale_from":  1,
+                                      "scale_to":  1.02,
+                                      "translate_x":  6,
+                                      "translate_y":  4,
+                                      "rotation_deg":  3.5
+                                  },
+                      "size_bytes":  429,
+                      "sizeBytes":  429,
+                      "version":  2
+                  },
+                  {
+                      "id":  "neon_breathe",
+                      "name":  "Neon Breathe",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1500,
+                      "file":  "text_animations/items/neon_breathe.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1500,
+                                      "scale_from":  0.99,
+                                      "scale_to":  1.03,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  442,
+                      "sizeBytes":  442,
+                      "version":  2
+                  },
+                  {
+                      "id":  "swing_pendulum",
+                      "name":  "Swing Pendulum",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1400,
+                      "file":  "text_animations/items/swing_pendulum.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1400,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  6,
+                                      "translate_y":  2,
+                                      "rotation_deg":  9
+                                  },
+                      "size_bytes":  436,
+                      "sizeBytes":  436,
+                      "version":  2
+                  },
+                  {
+                      "id":  "glow_flicker",
+                      "name":  "Glow Flicker",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  850,
+                      "file":  "text_animations/items/glow_flicker.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutQuad",
+                                      "duration_ms":  850,
+                                      "scale_from":  1,
+                                      "scale_to":  1.02,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  441,
+                      "sizeBytes":  441,
+                      "version":  2
+                  },
+                  {
+                      "id":  "drift_horizontal",
+                      "name":  "Drift Horizontal",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  2000,
+                      "file":  "text_animations/items/drift_horizontal.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  2000,
+                                      "scale_from":  1,
+                                      "scale_to":  1,
+                                      "translate_x":  14,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  440,
+                      "sizeBytes":  440,
+                      "version":  2
+                  },
+                  {
+                      "id":  "scale_breathe",
+                      "name":  "Scale Breathe",
+                      "category":  "text_animations",
+                      "subCategory":  "Loop",
+                      "phase":  "loop",
+                      "duration_ms":  1600,
+                      "file":  "text_animations/items/scale_breathe.json",
+                      "preview":  {
+                                      "mode":  "loop",
+                                      "curve":  "easeInOutSine",
+                                      "duration_ms":  1600,
+                                      "scale_from":  0.93,
+                                      "scale_to":  1.09,
+                                      "translate_x":  0,
+                                      "translate_y":  0,
+                                      "rotation_deg":  0
+                                  },
+                      "size_bytes":  447,
+                      "sizeBytes":  447,
+                      "version":  2
                   }
               ]
 }

@@ -1,0 +1,19 @@
+{
+    "id":  "fade_drop",
+    "name":  "Fade Drop",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  500,
+    "durationSec":  0.5,
+    "curve":  "easeInQuad",
+    "translate_x":  0,
+    "translate_y":  26,
+    "scale_from":  1,
+    "scale_to":  0.92,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

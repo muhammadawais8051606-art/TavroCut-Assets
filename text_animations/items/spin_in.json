@@ -1,0 +1,19 @@
+{
+    "id":  "spin_in",
+    "name":  "Spin In",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  540,
+    "durationSec":  0.54,
+    "curve":  "easeOutBack",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.2,
+    "scale_to":  1,
+    "rotation_deg":  -180,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

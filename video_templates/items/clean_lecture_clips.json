@@ -1,0 +1,57 @@
+{
+    "id":  "clean_lecture_clips",
+    "title":  "Clean Lecture Clips",
+    "name":  "Clean Lecture Clips",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "Educational speech layout with crisp readability",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  8,
+                            "target_segment_seconds":  4.2,
+                            "targetCutSec":  4.2,
+                            "minSegments":  3,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.58,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "LESSON",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "LESSON"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#94A3B8",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "LESSON",
+                          "badgeText":  "Silent • Clean"
+                      }
+}

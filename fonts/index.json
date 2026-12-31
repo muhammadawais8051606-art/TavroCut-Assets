@@ -1,16 +1,357 @@
 {
     "category":  "fonts",
-    "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  0,
+    "version":  3,
+    "updatedAt":  "2026-12-31T13:15:00Z",
+    "count":  19,
     "subCategories":  [
-                          "Bold",
-                          "Modern",
+                          "Display",
                           "Cinema",
-                          "Handwritten",
-                          "Urdu \u0026 Arabic"
+                          "Script",
+                          "Mono",
+                          "Urdu/Hindi"
                       ],
     "items":  [
-
+                  {
+                      "id":  "montserrat_bold",
+                      "name":  "Montserrat Bold",
+                      "family":  "Montserrat",
+                      "fontFamily":  "Montserrat",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/montserrat_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  181028,
+                      "sizeBytes":  181028,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "MODERN BOLD",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "poppins_extrabold",
+                      "name":  "Poppins ExtraBold",
+                      "family":  "Poppins",
+                      "fontFamily":  "Poppins",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/poppins_extrabold.ttf",
+                      "weight":  800,
+                      "size_bytes":  149072,
+                      "sizeBytes":  149072,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "POPPINS PRO",
+                                      "weight":  800
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "bebas_neue",
+                      "name":  "Bebas Neue",
+                      "family":  "Bebas Neue",
+                      "fontFamily":  "Bebas Neue",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/bebas_neue.ttf",
+                      "weight":  400,
+                      "size_bytes":  56136,
+                      "sizeBytes":  56136,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "HEADLINE",
+                                      "weight":  400
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "oswald_bold",
+                      "name":  "Oswald Bold",
+                      "family":  "Oswald",
+                      "fontFamily":  "Oswald",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/oswald_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  86416,
+                      "sizeBytes":  86416,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "IMPACT",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "anton",
+                      "name":  "Anton",
+                      "family":  "Anton",
+                      "fontFamily":  "Anton",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/anton.ttf",
+                      "weight":  400,
+                      "size_bytes":  130324,
+                      "sizeBytes":  130324,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "REELS TITLE",
+                                      "weight":  400
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "inter_bold",
+                      "name":  "Inter Bold",
+                      "family":  "Inter",
+                      "fontFamily":  "Inter",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/inter_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  326468,
+                      "sizeBytes":  326468,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Clean UI",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "righteous",
+                      "name":  "Righteous",
+                      "family":  "Righteous",
+                      "fontFamily":  "Righteous",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/righteous.ttf",
+                      "weight":  400,
+                      "size_bytes":  40364,
+                      "sizeBytes":  40364,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "RETRO FUN",
+                                      "weight":  400
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "bangers",
+                      "name":  "Bangers",
+                      "family":  "Bangers",
+                      "fontFamily":  "Bangers",
+                      "category":  "Display",
+                      "subCategory":  "Display",
+                      "file":  "fonts/files/bangers.ttf",
+                      "weight":  400,
+                      "size_bytes":  91216,
+                      "sizeBytes":  91216,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "BOOM!",
+                                      "weight":  400
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "playfair_display_bold",
+                      "name":  "Playfair Display Bold",
+                      "family":  "Playfair Display",
+                      "fontFamily":  "Playfair Display",
+                      "category":  "Cinema",
+                      "subCategory":  "Cinema",
+                      "file":  "fonts/files/playfair_display_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  123536,
+                      "sizeBytes":  123536,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Editorial",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "cinzel_bold",
+                      "name":  "Cinzel Bold",
+                      "family":  "Cinzel",
+                      "fontFamily":  "Cinzel",
+                      "category":  "Cinema",
+                      "subCategory":  "Cinema",
+                      "file":  "fonts/files/cinzel_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  46124,
+                      "sizeBytes":  46124,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "CINEMA",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "merriweather_bold",
+                      "name":  "Merriweather Bold",
+                      "family":  "Merriweather",
+                      "fontFamily":  "Merriweather",
+                      "category":  "Cinema",
+                      "subCategory":  "Cinema",
+                      "file":  "fonts/files/merriweather_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  586052,
+                      "sizeBytes":  586052,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Storyline",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "pacifico",
+                      "name":  "Pacifico",
+                      "family":  "Pacifico",
+                      "fontFamily":  "Pacifico",
+                      "category":  "Script",
+                      "subCategory":  "Script",
+                      "file":  "fonts/files/pacifico.ttf",
+                      "weight":  400,
+                      "size_bytes":  251232,
+                      "sizeBytes":  251232,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Vibes",
+                                      "weight":  400
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "dancing_script_bold",
+                      "name":  "Dancing Script Bold",
+                      "family":  "Dancing Script",
+                      "fontFamily":  "Dancing Script",
+                      "category":  "Script",
+                      "subCategory":  "Script",
+                      "file":  "fonts/files/dancing_script_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  76596,
+                      "sizeBytes":  76596,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Handwritten",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "caveat_bold",
+                      "name":  "Caveat Bold",
+                      "family":  "Caveat",
+                      "fontFamily":  "Caveat",
+                      "category":  "Script",
+                      "subCategory":  "Script",
+                      "file":  "fonts/files/caveat_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  251256,
+                      "sizeBytes":  251256,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "Casual Note",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "jetbrains_mono_bold",
+                      "name":  "JetBrains Mono Bold",
+                      "family":  "JetBrains Mono",
+                      "fontFamily":  "JetBrains Mono",
+                      "category":  "Mono",
+                      "subCategory":  "Mono",
+                      "file":  "fonts/files/jetbrains_mono_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  112092,
+                      "sizeBytes":  112092,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "01:24.08",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "space_mono_bold",
+                      "name":  "Space Mono Bold",
+                      "family":  "Space Mono",
+                      "fontFamily":  "Space Mono",
+                      "category":  "Mono",
+                      "subCategory":  "Mono",
+                      "file":  "fonts/files/space_mono_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  79904,
+                      "sizeBytes":  79904,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "TECH 4K",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "noto_naskh_arabic_bold",
+                      "name":  "Noto Naskh Arabic Bold",
+                      "family":  "Noto Naskh Arabic",
+                      "fontFamily":  "Noto Naskh Arabic",
+                      "category":  "Urdu/Hindi",
+                      "subCategory":  "Urdu/Hindi",
+                      "file":  "fonts/files/noto_naskh_arabic_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  197532,
+                      "sizeBytes":  197532,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "خوش آمدید",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "noto_nastaliq_urdu_bold",
+                      "name":  "Noto Nastaliq Urdu Bold",
+                      "family":  "Noto Nastaliq Urdu",
+                      "fontFamily":  "Noto Nastaliq Urdu",
+                      "category":  "Urdu/Hindi",
+                      "subCategory":  "Urdu/Hindi",
+                      "file":  "fonts/files/noto_nastaliq_urdu_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  528488,
+                      "sizeBytes":  528488,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "اردو شاعری",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  },
+                  {
+                      "id":  "noto_sans_devanagari_bold",
+                      "name":  "Noto Sans Devanagari Bold",
+                      "family":  "Noto Sans Devanagari",
+                      "fontFamily":  "Noto Sans Devanagari",
+                      "category":  "Urdu/Hindi",
+                      "subCategory":  "Urdu/Hindi",
+                      "file":  "fonts/files/noto_sans_devanagari_bold.ttf",
+                      "weight":  700,
+                      "size_bytes":  215596,
+                      "sizeBytes":  215596,
+                      "license":  "OFL-1.1",
+                      "preview":  {
+                                      "sample":  "नमस्ते",
+                                      "weight":  700
+                                  },
+                      "version":  1
+                  }
               ]
 }

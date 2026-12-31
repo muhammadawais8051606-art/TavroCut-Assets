@@ -1,0 +1,57 @@
+{
+    "id":  "clean_center_title",
+    "title":  "Clean Center Title",
+    "name":  "Clean Center Title",
+    "category":  "quotes_status",
+    "category_label":  "Quotes \u0026 Status",
+    "subCategory":  "Quotes \u0026 Status",
+    "description":  "Modern centered bold title with balanced pacing",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.2,
+                            "targetCutSec":  3.2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.6,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "YOUR STORY",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "YOUR STORY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#E2E8F0",
+                          "secondaryColor":  "#06B6D4",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "YOUR STORY",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "soft_parchment_note",
+    "title":  "Soft Parchment Note",
+    "name":  "Soft Parchment Note",
+    "category":  "quotes_status",
+    "category_label":  "Quotes \u0026 Status",
+    "subCategory":  "Quotes \u0026 Status",
+    "description":  "Warm vintage note aesthetic with subtle film grain",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_film",
+                          "intensity":  0.7,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "film_grain"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "DAILY NOTE",
+                              "animation":  "typewriter",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "DAILY NOTE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F59E0B",
+                          "secondaryColor":  "#78350F",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "DAILY NOTE",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

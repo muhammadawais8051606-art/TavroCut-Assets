@@ -1,0 +1,57 @@
+{
+    "id":  "minimal_unboxing_card",
+    "title":  "Minimal Unboxing Card",
+    "name":  "Minimal Unboxing Card",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Clean modern card pacing for unboxing clips",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  2.8,
+                            "targetCutSec":  2.8,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "slide_left"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.65,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "UNBOXING",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "UNBOXING"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#94A3B8",
+                          "secondaryColor":  "#06B6D4",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "UNBOXING",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

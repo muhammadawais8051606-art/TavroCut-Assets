@@ -1,0 +1,19 @@
+{
+    "id":  "slide_down",
+    "name":  "Slide Down",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  480,
+    "durationSec":  0.48,
+    "curve":  "easeOutCubic",
+    "translate_x":  0,
+    "translate_y":  -48,
+    "scale_from":  1,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

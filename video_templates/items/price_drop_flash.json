@@ -1,0 +1,58 @@
+{
+    "id":  "price_drop_flash",
+    "title":  "Price Drop Flash",
+    "name":  "Price Drop Flash",
+    "category":  "product_showcase",
+    "category_label":  "Product Showcase",
+    "subCategory":  "Product Showcase",
+    "description":  "Energetic white-flash promo cuts for offers and drops",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  4,
+                            "max_segments":  8,
+                            "target_segment_seconds":  2,
+                            "targetCutSec":  2,
+                            "minSegments":  4,
+                            "maxSegments":  8,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "white_flash",
+                        "slide_left",
+                        "wipe_right"
+                    ],
+    "filter_preset":  {
+                          "id":  "vivid_reels",
+                          "intensity":  0.82,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "NEW OFFER",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "NEW OFFER"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F97316",
+                          "secondaryColor":  "#EF4444",
+                          "motionType":  "flash",
+                          "sampleHeadline":  "NEW OFFER",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

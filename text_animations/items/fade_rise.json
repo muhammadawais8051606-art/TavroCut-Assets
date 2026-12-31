@@ -1,0 +1,19 @@
+{
+    "id":  "fade_rise",
+    "name":  "Fade Rise",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  580,
+    "durationSec":  0.58,
+    "curve":  "easeOutQuart",
+    "translate_x":  0,
+    "translate_y":  24,
+    "scale_from":  0.96,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

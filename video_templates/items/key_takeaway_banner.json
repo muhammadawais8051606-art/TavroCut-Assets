@@ -1,0 +1,57 @@
+{
+    "id":  "key_takeaway_banner",
+    "title":  "Key Takeaway Banner",
+    "name":  "Key Takeaway Banner",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "Top topic header with calm visual pacing",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.6,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "KEY TAKEAWAY",
+                              "animation":  "slide",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "KEY TAKEAWAY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#0F172A",
+                          "motionType":  "slide",
+                          "sampleHeadline":  "KEY TAKEAWAY",
+                          "badgeText":  "Silent • Captions"
+                      }
+}

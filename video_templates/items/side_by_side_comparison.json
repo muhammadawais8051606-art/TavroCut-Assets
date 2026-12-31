@@ -1,0 +1,57 @@
+{
+    "id":  "side_by_side_comparison",
+    "title":  "Side-by-Side Comparison",
+    "name":  "Side-by-Side Comparison",
+    "category":  "tutorial_explainer",
+    "category_label":  "Tutorial \u0026 Explainer",
+    "subCategory":  "Tutorial \u0026 Explainer",
+    "description":  "Wipe-driven visual comparison for reviews and tests",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3,
+                            "targetCutSec":  3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipe_right",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "top",
+                              "style":  "bold_clean",
+                              "default_text":  "COMPARE",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "COMPARE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F59E0B",
+                          "secondaryColor":  "#0284C7",
+                          "motionType":  "wipe",
+                          "sampleHeadline":  "COMPARE",
+                          "badgeText":  "Auto Cuts • Silent"
+                      }
+}

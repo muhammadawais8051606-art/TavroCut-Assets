@@ -1,0 +1,58 @@
+{
+    "id":  "golden_calligraphy_frame",
+    "title":  "Golden Calligraphy Frame",
+    "name":  "Golden Calligraphy Frame",
+    "category":  "quotes_status",
+    "category_label":  "Quotes \u0026 Status",
+    "subCategory":  "Quotes \u0026 Status",
+    "description":  "Warm gold border quote card with gentle fade transitions",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_glow",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette",
+                     "mist"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "GOLDEN WORDS",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "GOLDEN WORDS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FACC15",
+                          "secondaryColor":  "#B45309",
+                          "motionType":  "glow",
+                          "sampleHeadline":  "GOLDEN WORDS",
+                          "badgeText":  "Silent • Gold Frame"
+                      }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "highlighted_word_subs",
+    "title":  "Highlighted Word Subs",
+    "name":  "Highlighted Word Subs",
+    "category":  "podcast_speech",
+    "category_label":  "Podcast \u0026 Speech",
+    "subCategory":  "Podcast \u0026 Speech",
+    "description":  "Punchy subtitle bar ideal for spoken clips and shorts",
+    "version":  1,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  7,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  7,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "zoom_in"
+                    ],
+    "filter_preset":  {
+                          "id":  "hdr_pop",
+                          "intensity":  0.62,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "4k_hdr"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "bottom",
+                              "style":  "bold_clean",
+                              "default_text":  "LISTEN CLOSELY",
+                              "animation":  "pop",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.32
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "LISTEN CLOSELY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FACC15",
+                          "secondaryColor":  "#111827",
+                          "motionType":  "zoom",
+                          "sampleHeadline":  "LISTEN CLOSELY",
+                          "badgeText":  "Silent • Captions"
+                      }
+}
