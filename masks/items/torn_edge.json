@@ -4,5 +4,6 @@
     "shape":  "jaggedBand",
     "jaggedAmp":  0.03,
     "jaggedFreq":  16,
-    "defaultFeather":  0.03
+    "defaultFeather":  0.03,
+    "subCategory":  "Creative"
 }

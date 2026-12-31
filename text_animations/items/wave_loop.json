@@ -3,5 +3,6 @@
     "name":  "Wave Loop",
     "mode":  "loop",
     "speed":  1,
-    "amplitudePx":  8
+    "amplitudePx":  8,
+    "subCategory":  "Loop"
 }

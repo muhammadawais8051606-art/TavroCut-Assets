@@ -3,5 +3,6 @@
     "name":  "Glitch Split",
     "ffmpegXfade":  "horzopen",
     "defaultDurationSec":  0.4,
-    "rgbShift":  6
+    "rgbShift":  6,
+    "subCategory":  "Curtain"
 }

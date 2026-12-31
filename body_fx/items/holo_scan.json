@@ -1,17 +1,21 @@
 {
-  "id": "holo_scan",
-  "name": "Holo Scan",
-  "category": "body_fx",
-  "effectType": "scanline_silhouette",
-  "baseEffect": "bfx_cyber_silhouette",
-  "primaryColor": "#22D3EE",
-  "secondaryColor": "#0284C7",
-  "edgeWidth": 2.5,
-  "glowRadius": 10.0,
-  "offsetX": 0.0,
-  "opacity": 0.88,
-  "intensity": 78,
-  "speed": 1.1,
-  "previewGradient": ["#22D3EE", "#0284C7"],
-  "icon": "qr_code_scanner"
+    "id":  "holo_scan",
+    "name":  "Holo Scan",
+    "category":  "body_fx",
+    "effectType":  "scanline_silhouette",
+    "baseEffect":  "bfx_cyber_silhouette",
+    "primaryColor":  "#22D3EE",
+    "secondaryColor":  "#0284C7",
+    "edgeWidth":  2.5,
+    "glowRadius":  10.0,
+    "offsetX":  0.0,
+    "opacity":  0.88,
+    "intensity":  78,
+    "speed":  1.1,
+    "previewGradient":  [
+                            "#22D3EE",
+                            "#0284C7"
+                        ],
+    "icon":  "qr_code_scanner",
+    "subCategory":  "Glitch \u0026 Cyber"
 }

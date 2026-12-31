@@ -4,5 +4,6 @@
     "contrast":  -0.05,
     "saturation":  -0.1,
     "fade":  0.14,
-    "grain":  0.25
+    "grain":  0.25,
+    "subCategory":  "Vintage"
 }

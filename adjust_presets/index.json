@@ -1,14 +1,20 @@
 {
     "category":  "adjust_presets",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  8,
+    "subCategories":  [
+                          "Cinematic",
+                          "Portrait",
+                          "Vivid",
+                          "HD Sharp"
+                      ],
     "items":  [
                   {
                       "id":  "hdr_pop",
                       "name":  "HDR Pop",
                       "category":  "adjust_presets",
-                      "subCategory":  "Trending",
+                      "subCategory":  "Vivid",
                       "file":  "adjust_presets/items/hdr_pop.json",
                       "preview":  {
                                       "accent":  "#06B6D4"
@@ -20,7 +26,7 @@
                       "id":  "cinema_contrast",
                       "name":  "Cinema Contrast",
                       "category":  "adjust_presets",
-                      "subCategory":  "Cinema",
+                      "subCategory":  "Cinematic",
                       "file":  "adjust_presets/items/cinema_contrast.json",
                       "preview":  {
                                       "accent":  "#F59E0B"
@@ -32,7 +38,7 @@
                       "id":  "warm_glow",
                       "name":  "Warm Glow",
                       "category":  "adjust_presets",
-                      "subCategory":  "Warm",
+                      "subCategory":  "Portrait",
                       "file":  "adjust_presets/items/warm_glow.json",
                       "preview":  {
                                       "accent":  "#FB923C"
@@ -44,7 +50,7 @@
                       "id":  "cool_tech",
                       "name":  "Cool Tech",
                       "category":  "adjust_presets",
-                      "subCategory":  "Cool",
+                      "subCategory":  "Cinematic",
                       "file":  "adjust_presets/items/cool_tech.json",
                       "preview":  {
                                       "accent":  "#38BDF8"
@@ -56,7 +62,7 @@
                       "id":  "clean_daylight",
                       "name":  "Clean Daylight",
                       "category":  "adjust_presets",
-                      "subCategory":  "Clean",
+                      "subCategory":  "Cinematic",
                       "file":  "adjust_presets/items/clean_daylight.json",
                       "preview":  {
                                       "accent":  "#E2E8F0"
@@ -68,7 +74,7 @@
                       "id":  "deep_dark",
                       "name":  "Deep Dark",
                       "category":  "adjust_presets",
-                      "subCategory":  "Mood",
+                      "subCategory":  "Cinematic",
                       "file":  "adjust_presets/items/deep_dark.json",
                       "preview":  {
                                       "accent":  "#475569"
@@ -80,7 +86,7 @@
                       "id":  "matte_film",
                       "name":  "Matte Film",
                       "category":  "adjust_presets",
-                      "subCategory":  "Retro",
+                      "subCategory":  "Cinematic",
                       "file":  "adjust_presets/items/matte_film.json",
                       "preview":  {
                                       "accent":  "#A855F7"
@@ -92,7 +98,7 @@
                       "id":  "vivid_reels",
                       "name":  "Vivid Reels",
                       "category":  "adjust_presets",
-                      "subCategory":  "Trending",
+                      "subCategory":  "Vivid",
                       "file":  "adjust_presets/items/vivid_reels.json",
                       "preview":  {
                                       "accent":  "#22C55E"

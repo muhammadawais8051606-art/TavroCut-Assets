@@ -4,5 +4,6 @@
     "contrast":  0.16,
     "saturation":  0.14,
     "shadowsTint":  "#06B6D4",
-    "highlightsTint":  "#F97316"
+    "highlightsTint":  "#F97316",
+    "subCategory":  "Cinematic"
 }

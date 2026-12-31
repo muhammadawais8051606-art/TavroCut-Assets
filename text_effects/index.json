@@ -1,14 +1,20 @@
 {
     "category":  "text_effects",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  10,
+    "subCategories":  [
+                          "Glow",
+                          "Outline",
+                          "Neon",
+                          "3D \u0026 Retro"
+                      ],
     "items":  [
                   {
                       "id":  "golden_aura",
                       "name":  "Golden Aura",
                       "category":  "text_effects",
-                      "subCategory":  "Glow",
+                      "subCategory":  "3D \u0026 Retro",
                       "file":  "text_effects/items/golden_aura.json",
                       "preview":  {
                                       "color":  "#FACC15"
@@ -20,7 +26,7 @@
                       "id":  "chrome_hollow",
                       "name":  "Chrome Hollow",
                       "category":  "text_effects",
-                      "subCategory":  "Metallic",
+                      "subCategory":  "3D \u0026 Retro",
                       "file":  "text_effects/items/chrome_hollow.json",
                       "preview":  {
                                       "color":  "#E2E8F0"
@@ -32,7 +38,7 @@
                       "id":  "graffiti_drip",
                       "name":  "Graffiti Drip",
                       "category":  "text_effects",
-                      "subCategory":  "Urban",
+                      "subCategory":  "Glow",
                       "file":  "text_effects/items/graffiti_drip.json",
                       "preview":  {
                                       "color":  "#EC4899"
@@ -68,7 +74,7 @@
                       "id":  "sunset_metal",
                       "name":  "Sunset Metal",
                       "category":  "text_effects",
-                      "subCategory":  "Metallic",
+                      "subCategory":  "Glow",
                       "file":  "text_effects/items/sunset_metal.json",
                       "preview":  {
                                       "color":  "#F97316"
@@ -80,7 +86,7 @@
                       "id":  "arcade_3d",
                       "name":  "Arcade 3D",
                       "category":  "text_effects",
-                      "subCategory":  "Retro",
+                      "subCategory":  "3D \u0026 Retro",
                       "file":  "text_effects/items/arcade_3d.json",
                       "preview":  {
                                       "color":  "#A855F7"
@@ -104,7 +110,7 @@
                       "id":  "flame_fire",
                       "name":  "Flame Fire",
                       "category":  "text_effects",
-                      "subCategory":  "Hot",
+                      "subCategory":  "Glow",
                       "file":  "text_effects/items/flame_fire.json",
                       "preview":  {
                                       "color":  "#EF4444"
@@ -116,7 +122,7 @@
                       "id":  "red_lightning",
                       "name":  "Red Lightning",
                       "category":  "text_effects",
-                      "subCategory":  "Hot",
+                      "subCategory":  "Glow",
                       "file":  "text_effects/items/red_lightning.json",
                       "preview":  {
                                       "color":  "#F43F5E"

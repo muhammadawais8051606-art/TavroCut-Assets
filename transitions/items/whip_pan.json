@@ -3,5 +3,6 @@
     "name":  "Whip Pan",
     "ffmpegXfade":  "smoothleft",
     "defaultDurationSec":  0.45,
-    "motionBlur":  0.6
+    "motionBlur":  0.6,
+    "subCategory":  "Slide"
 }

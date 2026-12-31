@@ -3,5 +3,6 @@
     "name":  "Neon Outline",
     "primaryHex":  "#06B6D4",
     "thickness":  4,
-    "glow":  0.8
+    "glow":  0.8,
+    "subCategory":  "Outline"
 }

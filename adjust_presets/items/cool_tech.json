@@ -4,5 +4,6 @@
     "contrast":  12,
     "temp":  -14,
     "clarity":  18,
-    "sharpen":  14
+    "sharpen":  14,
+    "subCategory":  "Cinematic"
 }

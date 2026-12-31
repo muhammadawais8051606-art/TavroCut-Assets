@@ -4,5 +4,6 @@
     "gradientStart":  "#06B6D4",
     "gradientEnd":  "#EC4899",
     "strokeColor":  "#0B0E14",
-    "strokeWidth":  3
+    "strokeWidth":  3,
+    "subCategory":  "Neon"
 }

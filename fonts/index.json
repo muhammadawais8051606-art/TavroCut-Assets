@@ -1,18 +1,15 @@
 {
     "category":  "fonts",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
-    "supportedExtensions":  [
-                                ".ttf",
-                                ".otf"
-                            ],
-    "supportedSubCategories":  [
-                                   "Display",
-                                   "Reels",
-                                   "Cinema",
-                                   "Urdu/Arabic"
-                               ],
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  0,
+    "subCategories":  [
+                          "Bold",
+                          "Modern",
+                          "Cinema",
+                          "Handwritten",
+                          "Urdu \u0026 Arabic"
+                      ],
     "items":  [
 
               ]

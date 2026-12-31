@@ -4,5 +4,6 @@
     "textColor":  "#FFFFFF",
     "fontId":  "cinema_serif",
     "letterSpacing":  4,
-    "isAllCaps":  true
+    "isAllCaps":  true,
+    "subCategory":  "Cinematic"
 }

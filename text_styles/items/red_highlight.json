@@ -4,5 +4,6 @@
     "textColor":  "#FFFFFF",
     "backgroundColor":  "#EF4444",
     "backgroundStyle":  "hugged_pill",
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Clean"
 }

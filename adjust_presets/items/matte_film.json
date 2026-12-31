@@ -4,5 +4,6 @@
     "contrast":  -6,
     "saturation":  -8,
     "fade":  22,
-    "grain":  14
+    "grain":  14,
+    "subCategory":  "Cinematic"
 }

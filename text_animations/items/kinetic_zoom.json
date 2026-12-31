@@ -4,5 +4,6 @@
     "mode":  "out",
     "durationSec":  0.4,
     "scaleTo":  1.6,
-    "opacityTo":  0
+    "opacityTo":  0,
+    "subCategory":  "Out"
 }

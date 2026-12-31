@@ -3,5 +3,6 @@
     "name":  "Pulse Loop",
     "mode":  "loop",
     "speed":  1,
-    "scaleRange":  0.08
+    "scaleRange":  0.08,
+    "subCategory":  "Loop"
 }

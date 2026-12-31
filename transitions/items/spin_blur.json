@@ -2,5 +2,6 @@
     "id":  "spin_blur",
     "name":  "Spin Blur",
     "ffmpegXfade":  "radial",
-    "defaultDurationSec":  0.55
+    "defaultDurationSec":  0.55,
+    "subCategory":  "Zoom"
 }

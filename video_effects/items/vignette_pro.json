@@ -4,5 +4,6 @@
     "params":  {
                    "strength":  0.55,
                    "softness":  0.7
-               }
+               },
+    "subCategory":  "Motion"
 }

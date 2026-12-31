@@ -3,5 +3,6 @@
     "name":  "Fire Glow",
     "primaryHex":  "#F97316",
     "secondaryHex":  "#FACC15",
-    "intensity":  0.75
+    "intensity":  0.75,
+    "subCategory":  "Glow \u0026 Aura"
 }

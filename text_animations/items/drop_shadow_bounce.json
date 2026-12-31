@@ -4,5 +4,6 @@
     "mode":  "in",
     "durationSec":  0.55,
     "translateYFrom":  -42,
-    "easing":  "bounceOut"
+    "easing":  "bounceOut",
+    "subCategory":  "Loop"
 }

@@ -3,5 +3,6 @@
     "name":  "Clone Trail",
     "clones":  3,
     "offsetPx":  18,
-    "opacityDecay":  0.6
+    "opacityDecay":  0.6,
+    "subCategory":  "Clone \u0026 Ghost"
 }

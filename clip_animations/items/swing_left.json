@@ -5,5 +5,6 @@
     "durationSec":  0.5,
     "easing":  "easeOutBack",
     "translateXFrom":  -0.18,
-    "rotateFromDeg":  -8
+    "rotateFromDeg":  -8,
+    "subCategory":  "Combo"
 }

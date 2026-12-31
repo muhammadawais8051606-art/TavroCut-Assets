@@ -1,14 +1,20 @@
 {
     "category":  "sound_fx",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  8,
+    "subCategories":  [
+                          "Whoosh",
+                          "Pop \u0026 UI",
+                          "Impact",
+                          "Riser"
+                      ],
     "items":  [
                   {
                       "id":  "whoosh",
                       "name":  "Whoosh",
                       "category":  "sound_fx",
-                      "subCategory":  "Transition",
+                      "subCategory":  "Whoosh",
                       "file":  "sound_fx/files/whoosh.wav",
                       "preview":  {
                                       "durationSec":  0.75,
@@ -21,7 +27,7 @@
                       "id":  "pop",
                       "name":  "Pop",
                       "category":  "sound_fx",
-                      "subCategory":  "UI",
+                      "subCategory":  "Pop \u0026 UI",
                       "file":  "sound_fx/files/pop.wav",
                       "preview":  {
                                       "durationSec":  0.22,
@@ -34,7 +40,7 @@
                       "id":  "glitch",
                       "name":  "Glitch",
                       "category":  "sound_fx",
-                      "subCategory":  "FX",
+                      "subCategory":  "Impact",
                       "file":  "sound_fx/files/glitch.wav",
                       "preview":  {
                                       "durationSec":  0.45,
@@ -60,7 +66,7 @@
                       "id":  "riser",
                       "name":  "Riser",
                       "category":  "sound_fx",
-                      "subCategory":  "Build",
+                      "subCategory":  "Pop \u0026 UI",
                       "file":  "sound_fx/files/riser.wav",
                       "preview":  {
                                       "durationSec":  1.4,
@@ -73,7 +79,7 @@
                       "id":  "click",
                       "name":  "Click",
                       "category":  "sound_fx",
-                      "subCategory":  "UI",
+                      "subCategory":  "Pop \u0026 UI",
                       "file":  "sound_fx/files/click.wav",
                       "preview":  {
                                       "durationSec":  0.14,
@@ -86,7 +92,7 @@
                       "id":  "bell_ding",
                       "name":  "Bell Ding",
                       "category":  "sound_fx",
-                      "subCategory":  "Alert",
+                      "subCategory":  "Pop \u0026 UI",
                       "file":  "sound_fx/files/bell_ding.wav",
                       "preview":  {
                                       "durationSec":  0.95,
@@ -99,7 +105,7 @@
                       "id":  "camera_shutter",
                       "name":  "Camera Shutter",
                       "category":  "sound_fx",
-                      "subCategory":  "Camera",
+                      "subCategory":  "Impact",
                       "file":  "sound_fx/files/camera_shutter.wav",
                       "preview":  {
                                       "durationSec":  0.35,

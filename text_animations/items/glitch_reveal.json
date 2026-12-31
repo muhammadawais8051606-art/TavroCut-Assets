@@ -3,5 +3,6 @@
     "name":  "Glitch Reveal",
     "mode":  "in",
     "durationSec":  0.45,
-    "rgbSplitPx":  6
+    "rgbSplitPx":  6,
+    "subCategory":  "Loop"
 }

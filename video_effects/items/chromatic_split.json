@@ -4,5 +4,6 @@
     "params":  {
                    "offsetPx":  5,
                    "angleDeg":  0
-               }
+               },
+    "subCategory":  "Glitch"
 }

@@ -4,5 +4,6 @@
     "params":  {
                    "scanlines":  0.6,
                    "curvature":  0.25
-               }
+               },
+    "subCategory":  "Retro"
 }

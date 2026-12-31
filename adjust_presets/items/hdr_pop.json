@@ -6,5 +6,6 @@
     "saturation":  12,
     "clarity":  24,
     "highlights":  -8,
-    "shadows":  12
+    "shadows":  12,
+    "subCategory":  "Vivid"
 }

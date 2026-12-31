@@ -6,5 +6,6 @@
     "strokeWidth":  4,
     "glowColor":  "#F97316",
     "glowRadius":  12,
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Trending"
 }

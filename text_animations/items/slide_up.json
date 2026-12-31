@@ -4,5 +4,6 @@
     "mode":  "in",
     "durationSec":  0.5,
     "translateYFrom":  36,
-    "opacityFrom":  0
+    "opacityFrom":  0,
+    "subCategory":  "In"
 }

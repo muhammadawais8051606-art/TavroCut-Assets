@@ -3,5 +3,6 @@
     "name":  "Neon Flicker",
     "mode":  "loop",
     "speed":  1.2,
-    "minOpacity":  0.4
+    "minOpacity":  0.4,
+    "subCategory":  "Loop"
 }

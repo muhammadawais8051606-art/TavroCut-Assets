@@ -3,5 +3,6 @@
     "name":  "Cyber Pulse",
     "primaryHex":  "#22D3EE",
     "secondaryHex":  "#EC4899",
-    "beatHz":  2
+    "beatHz":  2,
+    "subCategory":  "Glitch \u0026 Cyber"
 }

@@ -4,5 +4,6 @@
     "gradientStart":  "#F0F9FF",
     "gradientEnd":  "#38BDF8",
     "glowColor":  "#0EA5E9",
-    "glowRadius":  12
+    "glowRadius":  12,
+    "subCategory":  "Glow"
 }

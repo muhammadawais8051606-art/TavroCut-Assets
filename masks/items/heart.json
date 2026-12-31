@@ -4,5 +4,6 @@
     "shape":  "heart",
     "defaultWidth":  0.65,
     "defaultHeight":  0.65,
-    "defaultFeather":  0.06
+    "defaultFeather":  0.06,
+    "subCategory":  "Creative"
 }

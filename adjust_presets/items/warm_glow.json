@@ -4,5 +4,6 @@
     "brightness":  6,
     "temp":  14,
     "saturation":  8,
-    "highlights":  8
+    "highlights":  8,
+    "subCategory":  "Portrait"
 }

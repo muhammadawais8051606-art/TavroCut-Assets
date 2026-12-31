@@ -3,5 +3,6 @@
     "name":  "Electric Aura",
     "primaryHex":  "#38BDF8",
     "secondaryHex":  "#A855F7",
-    "pulseSpeed":  1.4
+    "pulseSpeed":  1.4,
+    "subCategory":  "Glow \u0026 Aura"
 }

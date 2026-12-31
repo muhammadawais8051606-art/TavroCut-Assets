@@ -7,5 +7,6 @@
     "scaleFrom":  1,
     "scaleTo":  0.82,
     "opacityFrom":  1,
-    "opacityTo":  0
+    "opacityTo":  0,
+    "subCategory":  "Out"
 }

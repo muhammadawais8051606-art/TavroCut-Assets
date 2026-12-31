@@ -2,5 +2,6 @@
     "id":  "mirror_ghost",
     "name":  "Mirror Ghost",
     "mirrorAlpha":  0.45,
-    "horizontalOffset":  0.14
+    "horizontalOffset":  0.14,
+    "subCategory":  "Clone \u0026 Ghost"
 }

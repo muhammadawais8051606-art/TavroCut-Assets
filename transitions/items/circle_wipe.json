@@ -2,5 +2,6 @@
     "id":  "circle_wipe",
     "name":  "Circle Wipe",
     "ffmpegXfade":  "circleopen",
-    "defaultDurationSec":  0.6
+    "defaultDurationSec":  0.6,
+    "subCategory":  "Wipe"
 }

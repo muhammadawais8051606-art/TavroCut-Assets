@@ -3,5 +3,6 @@
     "name":  "Heart Reveal",
     "ffmpegXfade":  "circlecrop",
     "defaultDurationSec":  0.65,
-    "shape":  "heart"
+    "shape":  "heart",
+    "subCategory":  "Basic"
 }

@@ -5,5 +5,6 @@
     "contrast":  12,
     "saturation":  18,
     "brilliance":  12,
-    "sharpen":  16
+    "sharpen":  16,
+    "subCategory":  "Vivid"
 }

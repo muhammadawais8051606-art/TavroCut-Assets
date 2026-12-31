@@ -4,5 +4,6 @@
     "shape":  "star",
     "points":  5,
     "innerRadiusRatio":  0.45,
-    "defaultFeather":  0.05
+    "defaultFeather":  0.05,
+    "subCategory":  "Creative"
 }

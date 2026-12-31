@@ -4,5 +4,6 @@
     "contrast":  0.14,
     "saturation":  0.1,
     "clarity":  0.55,
-    "sharpen":  0.45
+    "sharpen":  0.45,
+    "subCategory":  "Quality/HD"
 }

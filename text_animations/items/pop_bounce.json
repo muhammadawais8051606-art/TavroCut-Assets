@@ -4,5 +4,6 @@
     "mode":  "in",
     "durationSec":  0.45,
     "easing":  "elasticOut",
-    "scaleFrom":  0.2
+    "scaleFrom":  0.2,
+    "subCategory":  "Loop"
 }

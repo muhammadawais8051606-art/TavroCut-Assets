@@ -1,8 +1,15 @@
 {
     "category":  "video_effects",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  10,
+    "subCategories":  [
+                          "Trending",
+                          "Light \u0026 Flash",
+                          "Motion",
+                          "Retro",
+                          "Glitch"
+                      ],
     "items":  [
                   {
                       "id":  "vhs_tape",
@@ -68,7 +75,7 @@
                       "id":  "mist_glow",
                       "name":  "Mist Glow",
                       "category":  "video_effects",
-                      "subCategory":  "Light",
+                      "subCategory":  "Light \u0026 Flash",
                       "file":  "video_effects/items/mist_glow.json",
                       "preview":  {
                                       "accent":  "#38BDF8"
@@ -80,7 +87,7 @@
                       "id":  "zoom_lens",
                       "name":  "Zoom Lens",
                       "category":  "video_effects",
-                      "subCategory":  "Lens",
+                      "subCategory":  "Motion",
                       "file":  "video_effects/items/zoom_lens.json",
                       "preview":  {
                                       "accent":  "#22C55E"
@@ -104,7 +111,7 @@
                       "id":  "vignette_pro",
                       "name":  "Vignette Pro",
                       "category":  "video_effects",
-                      "subCategory":  "Lens",
+                      "subCategory":  "Motion",
                       "file":  "video_effects/items/vignette_pro.json",
                       "preview":  {
                                       "accent":  "#64748B"
@@ -116,7 +123,7 @@
                       "id":  "light_flash",
                       "name":  "Light Flash",
                       "category":  "video_effects",
-                      "subCategory":  "Light",
+                      "subCategory":  "Light \u0026 Flash",
                       "file":  "video_effects/items/light_flash.json",
                       "preview":  {
                                       "accent":  "#FACC15"

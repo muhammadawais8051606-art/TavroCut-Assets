@@ -1,14 +1,20 @@
 {
     "category":  "text_bubbles",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  8,
+    "subCategories":  [
+                          "Speech",
+                          "Comic",
+                          "Badge",
+                          "Minimal"
+                      ],
     "items":  [
                   {
                       "id":  "fluffy_cloud",
                       "name":  "Fluffy Cloud",
                       "category":  "text_bubbles",
-                      "subCategory":  "Cute",
+                      "subCategory":  "Speech",
                       "file":  "text_bubbles/items/fluffy_cloud.json",
                       "preview":  {
                                       "fg":  "#0F172A",
@@ -47,7 +53,7 @@
                       "id":  "thought_bubble",
                       "name":  "Thought Bubble",
                       "category":  "text_bubbles",
-                      "subCategory":  "Cute",
+                      "subCategory":  "Speech",
                       "file":  "text_bubbles/items/thought_bubble.json",
                       "preview":  {
                                       "fg":  "#1E293B",
@@ -60,7 +66,7 @@
                       "id":  "dark_badge",
                       "name":  "Dark Badge",
                       "category":  "text_bubbles",
-                      "subCategory":  "Pro",
+                      "subCategory":  "Badge",
                       "file":  "text_bubbles/items/dark_badge.json",
                       "preview":  {
                                       "fg":  "#38BDF8",
@@ -73,7 +79,7 @@
                       "id":  "torn_white",
                       "name":  "Torn White",
                       "category":  "text_bubbles",
-                      "subCategory":  "Paper",
+                      "subCategory":  "Speech",
                       "file":  "text_bubbles/items/torn_white.json",
                       "preview":  {
                                       "fg":  "#0F172A",
@@ -86,7 +92,7 @@
                       "id":  "kraft_note",
                       "name":  "Kraft Note",
                       "category":  "text_bubbles",
-                      "subCategory":  "Paper",
+                      "subCategory":  "Speech",
                       "file":  "text_bubbles/items/kraft_note.json",
                       "preview":  {
                                       "fg":  "#292524",
@@ -99,7 +105,7 @@
                       "id":  "neon_frame",
                       "name":  "Neon Frame",
                       "category":  "text_bubbles",
-                      "subCategory":  "Neon",
+                      "subCategory":  "Speech",
                       "file":  "text_bubbles/items/neon_frame.json",
                       "preview":  {
                                       "fg":  "#06B6D4",

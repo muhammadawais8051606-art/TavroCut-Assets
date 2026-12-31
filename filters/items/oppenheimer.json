@@ -5,5 +5,6 @@
     "saturation":  -0.12,
     "temp":  0.18,
     "gainR":  1.1,
-    "gainB":  0.88
+    "gainB":  0.88,
+    "subCategory":  "Cinematic"
 }

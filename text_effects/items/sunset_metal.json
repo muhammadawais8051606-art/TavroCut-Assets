@@ -4,5 +4,6 @@
     "gradientStart":  "#FDE047",
     "gradientEnd":  "#EA580C",
     "strokeColor":  "#431407",
-    "strokeWidth":  3
+    "strokeWidth":  3,
+    "subCategory":  "Glow"
 }

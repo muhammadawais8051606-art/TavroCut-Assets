@@ -4,5 +4,6 @@
     "shape":  "roundedRect",
     "aspectRatio":  2.35,
     "cornerRadius":  0.04,
-    "defaultFeather":  0.02
+    "defaultFeather":  0.02,
+    "subCategory":  "Creative"
 }

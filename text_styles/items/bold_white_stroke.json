@@ -4,5 +4,6 @@
     "textColor":  "#FFFFFF",
     "strokeColor":  "#000000",
     "strokeWidth":  4,
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Bold"
 }

@@ -1,14 +1,20 @@
 {
     "category":  "text_styles",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  8,
+    "subCategories":  [
+                          "Bold",
+                          "Clean",
+                          "Neon",
+                          "Badge"
+                      ],
     "items":  [
                   {
                       "id":  "bold_white_stroke",
                       "name":  "Bold White Stroke",
                       "category":  "text_styles",
-                      "subCategory":  "Captions",
+                      "subCategory":  "Bold",
                       "file":  "text_styles/items/bold_white_stroke.json",
                       "preview":  {
                                       "stroke":  "#000000",
@@ -21,7 +27,7 @@
                       "id":  "yellow_reels_box",
                       "name":  "Yellow Reels Box",
                       "category":  "text_styles",
-                      "subCategory":  "Reels",
+                      "subCategory":  "Badge",
                       "file":  "text_styles/items/yellow_reels_box.json",
                       "preview":  {
                                       "bg":  "#FACC15",
@@ -47,7 +53,7 @@
                       "id":  "dark_glass_pill",
                       "name":  "Dark Glass Pill",
                       "category":  "text_styles",
-                      "subCategory":  "Minimal",
+                      "subCategory":  "Badge",
                       "file":  "text_styles/items/dark_glass_pill.json",
                       "preview":  {
                                       "bg":  "#141923",
@@ -60,7 +66,7 @@
                       "id":  "red_highlight",
                       "name":  "Red Highlight",
                       "category":  "text_styles",
-                      "subCategory":  "Trending",
+                      "subCategory":  "Clean",
                       "file":  "text_styles/items/red_highlight.json",
                       "preview":  {
                                       "bg":  "#EF4444",
@@ -73,7 +79,7 @@
                       "id":  "minimal_shadow",
                       "name":  "Minimal Shadow",
                       "category":  "text_styles",
-                      "subCategory":  "Minimal",
+                      "subCategory":  "Clean",
                       "file":  "text_styles/items/minimal_shadow.json",
                       "preview":  {
                                       "shadow":  "#000000",
@@ -86,7 +92,7 @@
                       "id":  "gradient_sunset",
                       "name":  "Gradient Sunset",
                       "category":  "text_styles",
-                      "subCategory":  "Color",
+                      "subCategory":  "Bold",
                       "file":  "text_styles/items/gradient_sunset.json",
                       "preview":  {
                                       "end":  "#EC4899",
@@ -99,7 +105,7 @@
                       "id":  "outline_hollow",
                       "name":  "Outline Hollow",
                       "category":  "text_styles",
-                      "subCategory":  "Outline",
+                      "subCategory":  "Bold",
                       "file":  "text_styles/items/outline_hollow.json",
                       "preview":  {
                                       "stroke":  "#FFFFFF",

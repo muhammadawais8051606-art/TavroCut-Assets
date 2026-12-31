@@ -5,5 +5,6 @@
     "backgroundColor":  "#DC2626",
     "backgroundStyle":  "pill",
     "isBold":  true,
-    "inAnimationId":  "pop_bounce"
+    "inAnimationId":  "pop_bounce",
+    "subCategory":  "Trending"
 }

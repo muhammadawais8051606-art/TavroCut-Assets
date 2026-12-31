@@ -4,5 +4,6 @@
     "textColor":  "#E0F2FE",
     "glowColor":  "#06B6D4",
     "glowRadius":  16,
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Neon"
 }

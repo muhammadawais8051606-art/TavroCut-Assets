@@ -1,8 +1,13 @@
 {
     "category":  "clip_animations",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  12,
+    "subCategories":  [
+                          "In",
+                          "Out",
+                          "Combo"
+                      ],
     "items":  [
                   {
                       "id":  "zoom_in",
@@ -49,7 +54,7 @@
                       "id":  "shake_beat",
                       "name":  "Shake Beat",
                       "category":  "clip_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Combo",
                       "file":  "clip_animations/items/shake_beat.json",
                       "preview":  {
                                       "curve":  "spring",
@@ -62,7 +67,7 @@
                       "id":  "swing_left",
                       "name":  "Swing Left",
                       "category":  "clip_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Combo",
                       "file":  "clip_animations/items/swing_left.json",
                       "preview":  {
                                       "curve":  "easeOut",
@@ -75,7 +80,7 @@
                       "id":  "bounce_drop",
                       "name":  "Bounce Drop",
                       "category":  "clip_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Combo",
                       "file":  "clip_animations/items/bounce_drop.json",
                       "preview":  {
                                       "curve":  "bounce",

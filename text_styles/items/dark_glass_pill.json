@@ -4,5 +4,6 @@
     "textColor":  "#FFFFFF",
     "backgroundColor":  "#141923",
     "backgroundOpacity":  0.78,
-    "backgroundStyle":  "pill"
+    "backgroundStyle":  "pill",
+    "subCategory":  "Badge"
 }

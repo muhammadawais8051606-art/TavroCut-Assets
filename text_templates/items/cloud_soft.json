@@ -3,5 +3,6 @@
     "name":  "Cloud Soft",
     "textColor":  "#1E293B",
     "bubbleId":  "fluffy_cloud",
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Trending"
 }

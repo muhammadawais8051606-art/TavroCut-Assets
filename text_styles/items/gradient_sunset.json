@@ -3,5 +3,6 @@
     "name":  "Gradient Sunset",
     "gradientStart":  "#F97316",
     "gradientEnd":  "#EC4899",
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Bold"
 }

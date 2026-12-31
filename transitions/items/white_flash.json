@@ -2,5 +2,6 @@
     "id":  "white_flash",
     "name":  "White Flash",
     "ffmpegXfade":  "fadewhite",
-    "defaultDurationSec":  0.35
+    "defaultDurationSec":  0.35,
+    "subCategory":  "Glitch"
 }

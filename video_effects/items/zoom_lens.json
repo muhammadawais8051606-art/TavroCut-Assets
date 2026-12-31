@@ -4,5 +4,6 @@
     "params":  {
                    "zoom":  1.18,
                    "speed":  0.45
-               }
+               },
+    "subCategory":  "Motion"
 }

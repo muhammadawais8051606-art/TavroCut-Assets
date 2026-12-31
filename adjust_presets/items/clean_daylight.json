@@ -4,5 +4,6 @@
     "brightness":  8,
     "contrast":  8,
     "saturation":  6,
-    "shadows":  10
+    "shadows":  10,
+    "subCategory":  "Cinematic"
 }

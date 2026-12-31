@@ -3,5 +3,6 @@
     "name":  "Noir B\u0026W",
     "saturation":  -1,
     "contrast":  0.28,
-    "blacks":  -0.12
+    "blacks":  -0.12,
+    "subCategory":  "Cinematic"
 }

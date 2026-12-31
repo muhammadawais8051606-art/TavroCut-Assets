@@ -4,5 +4,6 @@
     "textColor":  "#FFFFFF",
     "shadowColor":  "#000000",
     "shadowBlur":  8,
-    "shadowDistance":  3
+    "shadowDistance":  3,
+    "subCategory":  "Clean"
 }

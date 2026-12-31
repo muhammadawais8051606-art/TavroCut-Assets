@@ -1,8 +1,13 @@
 {
     "category":  "text_animations",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  12,
+    "subCategories":  [
+                          "In",
+                          "Out",
+                          "Loop"
+                      ],
     "items":  [
                   {
                       "id":  "typewriter",
@@ -20,7 +25,7 @@
                       "id":  "pop_bounce",
                       "name":  "Pop Bounce",
                       "category":  "text_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Loop",
                       "file":  "text_animations/items/pop_bounce.json",
                       "preview":  {
                                       "mode":  "in"
@@ -56,7 +61,7 @@
                       "id":  "glitch_reveal",
                       "name":  "Glitch Reveal",
                       "category":  "text_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Loop",
                       "file":  "text_animations/items/glitch_reveal.json",
                       "preview":  {
                                       "mode":  "in"
@@ -104,7 +109,7 @@
                       "id":  "drop_shadow_bounce",
                       "name":  "Drop Shadow Bounce",
                       "category":  "text_animations",
-                      "subCategory":  "In",
+                      "subCategory":  "Loop",
                       "file":  "text_animations/items/drop_shadow_bounce.json",
                       "preview":  {
                                       "mode":  "in"

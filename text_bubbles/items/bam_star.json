@@ -4,5 +4,6 @@
     "shape":  "burst",
     "fillColor":  "#FACC15",
     "strokeColor":  "#DC2626",
-    "textColor":  "#0B0E14"
+    "textColor":  "#0B0E14",
+    "subCategory":  "Comic"
 }

@@ -4,5 +4,6 @@
     "shape":  "thought",
     "fillColor":  "#F8FAFC",
     "strokeColor":  "#64748B",
-    "textColor":  "#1E293B"
+    "textColor":  "#1E293B",
+    "subCategory":  "Speech"
 }

@@ -4,5 +4,6 @@
     "shape":  "roundedRect",
     "fillColor":  "#141923",
     "strokeColor":  "#06B6D4",
-    "textColor":  "#FFFFFF"
+    "textColor":  "#FFFFFF",
+    "subCategory":  "Badge"
 }

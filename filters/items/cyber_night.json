@@ -4,5 +4,6 @@
     "contrast":  0.18,
     "saturation":  0.24,
     "temp":  -0.18,
-    "tint":  0.14
+    "tint":  0.14,
+    "subCategory":  "Featured"
 }

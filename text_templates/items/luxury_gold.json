@@ -4,5 +4,6 @@
     "gradientStart":  "#FEF08A",
     "gradientEnd":  "#CA8A04",
     "fontId":  "cinema_serif",
-    "letterSpacing":  3
+    "letterSpacing":  3,
+    "subCategory":  "Trending"
 }

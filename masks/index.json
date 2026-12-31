@@ -1,14 +1,18 @@
 {
     "category":  "masks",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  6,
+    "subCategories":  [
+                          "Basic",
+                          "Creative"
+                      ],
     "items":  [
                   {
                       "id":  "star",
                       "name":  "Star",
                       "category":  "masks",
-                      "subCategory":  "Shape",
+                      "subCategory":  "Creative",
                       "file":  "masks/items/star.json",
                       "preview":  {
                                       "shape":  "star",
@@ -21,7 +25,7 @@
                       "id":  "heart",
                       "name":  "Heart",
                       "category":  "masks",
-                      "subCategory":  "Shape",
+                      "subCategory":  "Creative",
                       "file":  "masks/items/heart.json",
                       "preview":  {
                                       "shape":  "heart"
@@ -33,7 +37,7 @@
                       "id":  "diamond",
                       "name":  "Diamond",
                       "category":  "masks",
-                      "subCategory":  "Geometric",
+                      "subCategory":  "Creative",
                       "file":  "masks/items/diamond.json",
                       "preview":  {
                                       "shape":  "polygon",
@@ -46,7 +50,7 @@
                       "id":  "filmstrip",
                       "name":  "Filmstrip",
                       "category":  "masks",
-                      "subCategory":  "Cinema",
+                      "subCategory":  "Creative",
                       "file":  "masks/items/filmstrip.json",
                       "preview":  {
                                       "shape":  "filmstrip"
@@ -70,7 +74,7 @@
                       "id":  "diagonal_split",
                       "name":  "Diagonal Split",
                       "category":  "masks",
-                      "subCategory":  "Split",
+                      "subCategory":  "Basic",
                       "file":  "masks/items/diagonal_split.json",
                       "preview":  {
                                       "shape":  "split",

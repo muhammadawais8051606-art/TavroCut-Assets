@@ -4,5 +4,6 @@
     "params":  {
                    "frequencyHz":  2,
                    "intensity":  0.6
-               }
+               },
+    "subCategory":  "Light \u0026 Flash"
 }

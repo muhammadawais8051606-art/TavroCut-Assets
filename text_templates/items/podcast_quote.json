@@ -5,5 +5,6 @@
     "backgroundColor":  "#141923",
     "backgroundOpacity":  0.82,
     "backgroundStyle":  "pill",
-    "isItalic":  true
+    "isItalic":  true,
+    "subCategory":  "Trending"
 }

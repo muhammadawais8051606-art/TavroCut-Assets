@@ -4,5 +4,6 @@
     "textColor":  "#0B0E14",
     "backgroundColor":  "#FACC15",
     "backgroundStyle":  "pill",
-    "isBold":  true
+    "isBold":  true,
+    "subCategory":  "Badge"
 }

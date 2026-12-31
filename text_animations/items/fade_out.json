@@ -3,5 +3,6 @@
     "name":  "Fade Out",
     "mode":  "out",
     "durationSec":  0.45,
-    "opacityTo":  0
+    "opacityTo":  0,
+    "subCategory":  "Out"
 }

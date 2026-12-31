@@ -4,5 +4,6 @@
     "shape":  "stickyNote",
     "fillColor":  "#D6B98C",
     "strokeColor":  "#A88B60",
-    "textColor":  "#292524"
+    "textColor":  "#292524",
+    "subCategory":  "Speech"
 }

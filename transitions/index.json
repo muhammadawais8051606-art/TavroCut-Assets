@@ -1,14 +1,22 @@
 {
     "category":  "transitions",
-    "version":  1,
-    "updatedAt":  "2026-12-30T15:33:02Z",
+    "version":  2,
+    "updatedAt":  "2026-12-31T06:05:00Z",
     "count":  10,
+    "subCategories":  [
+                          "Basic",
+                          "Slide",
+                          "Wipe",
+                          "Curtain",
+                          "Zoom",
+                          "Glitch"
+                      ],
     "items":  [
                   {
                       "id":  "whip_pan",
                       "name":  "Whip Pan",
                       "category":  "transitions",
-                      "subCategory":  "Camera",
+                      "subCategory":  "Slide",
                       "file":  "transitions/items/whip_pan.json",
                       "preview":  {
                                       "accent":  "#06B6D4",
@@ -21,7 +29,7 @@
                       "id":  "zoom_blur",
                       "name":  "Zoom Blur",
                       "category":  "transitions",
-                      "subCategory":  "Camera",
+                      "subCategory":  "Zoom",
                       "file":  "transitions/items/zoom_blur.json",
                       "preview":  {
                                       "accent":  "#38BDF8",
@@ -34,7 +42,7 @@
                       "id":  "circle_wipe",
                       "name":  "Circle Wipe",
                       "category":  "transitions",
-                      "subCategory":  "Mask",
+                      "subCategory":  "Wipe",
                       "file":  "transitions/items/circle_wipe.json",
                       "preview":  {
                                       "accent":  "#22C55E",
@@ -47,7 +55,7 @@
                       "id":  "glitch_split",
                       "name":  "Glitch Split",
                       "category":  "transitions",
-                      "subCategory":  "Glitch",
+                      "subCategory":  "Curtain",
                       "file":  "transitions/items/glitch_split.json",
                       "preview":  {
                                       "accent":  "#EC4899",
@@ -60,7 +68,7 @@
                       "id":  "white_flash",
                       "name":  "White Flash",
                       "category":  "transitions",
-                      "subCategory":  "Light",
+                      "subCategory":  "Glitch",
                       "file":  "transitions/items/white_flash.json",
                       "preview":  {
                                       "accent":  "#FFFFFF",
@@ -73,7 +81,7 @@
                       "id":  "spin_blur",
                       "name":  "Spin Blur",
                       "category":  "transitions",
-                      "subCategory":  "Camera",
+                      "subCategory":  "Zoom",
                       "file":  "transitions/items/spin_blur.json",
                       "preview":  {
                                       "accent":  "#A855F7",
@@ -112,7 +120,7 @@
                       "id":  "burn_fade",
                       "name":  "Burn Fade",
                       "category":  "transitions",
-                      "subCategory":  "Light",
+                      "subCategory":  "Basic",
                       "file":  "transitions/items/burn_fade.json",
                       "preview":  {
                                       "accent":  "#F97316",
@@ -125,7 +133,7 @@
                       "id":  "heart_reveal",
                       "name":  "Heart Reveal",
                       "category":  "transitions",
-                      "subCategory":  "Mask",
+                      "subCategory":  "Basic",
                       "file":  "transitions/items/heart_reveal.json",
                       "preview":  {
                                       "accent":  "#F43F5E",

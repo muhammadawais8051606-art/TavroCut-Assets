@@ -5,5 +5,6 @@
     "fillColor":  "#0B0E14",
     "strokeColor":  "#06B6D4",
     "glowRadius":  10,
-    "textColor":  "#E0F2FE"
+    "textColor":  "#E0F2FE",
+    "subCategory":  "Speech"
 }
