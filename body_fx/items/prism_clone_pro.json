@@ -1,0 +1,25 @@
+{
+    "id":  "prism_clone_pro",
+    "name":  "Prism Clone",
+    "category":  "body_fx",
+    "effectType":  "prism_clone",
+    "baseEffect":  "bfx_shadow_clones",
+    "primaryColor":  "#EC4899",
+    "secondaryColor":  "#06B6D4",
+    "primaryHex":  "#EC4899",
+    "secondaryHex":  "#06B6D4",
+    "edgeWidth":  2.5,
+    "thickness":  2.5,
+    "glowRadius":  12,
+    "glow":  0.85,
+    "offsetX":  14,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#EC4899",
+                            "#06B6D4"
+                        ],
+    "icon":  "layers",
+    "subCategory":  "Clone \u0026 Ghost"
+}

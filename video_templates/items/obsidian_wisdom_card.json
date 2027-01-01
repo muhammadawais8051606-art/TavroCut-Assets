@@ -1,0 +1,57 @@
+{
+    "id":  "obsidian_wisdom_card",
+    "title":  "Obsidian Wisdom Card",
+    "name":  "Obsidian Wisdom Card",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Ultra-minimal dark card with crisp kinetic center line",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fadeblack",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "moody_obsidian",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "STAY CONSISTENT",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.5,
+                          "text":  "STAY CONSISTENT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#E2E8F0",
+                          "secondaryColor":  "#090D16",
+                          "motionType":  "fadeblack",
+                          "sampleHeadline":  "STAY CONSISTENT",
+                          "badgeText":  "Minimal • Silent"
+                      }
+}

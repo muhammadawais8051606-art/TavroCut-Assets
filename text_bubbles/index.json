@@ -1,8 +1,8 @@
 {
     "category":  "text_bubbles",
     "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  8,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  20,
     "subCategories":  [
                           "Speech",
                           "Comic",
@@ -113,6 +113,174 @@
                                   },
                       "sizeBytes":  200,
                       "version":  1
+                  },
+                  {
+                      "id":  "indigo_caption_pill",
+                      "name":  "Indigo Caption Pill",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Badge",
+                      "file":  "text_bubbles/items/indigo_caption_pill.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/indigo_caption_pill.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "fill":  "#4F46E5"
+                                  },
+                      "sizeBytes":  220,
+                      "version":  2
+                  },
+                  {
+                      "id":  "obsidian_glass_bar",
+                      "name":  "Obsidian Glass Bar",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_bubbles/items/obsidian_glass_bar.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/obsidian_glass_bar.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "fill":  "#0B0E14"
+                                  },
+                      "sizeBytes":  223,
+                      "version":  2
+                  },
+                  {
+                      "id":  "viral_gold_tag",
+                      "name":  "Viral Gold Tag",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Badge",
+                      "file":  "text_bubbles/items/viral_gold_tag.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/viral_gold_tag.json",
+                      "preview":  {
+                                      "fg":  "#0B0E14",
+                                      "fill":  "#FACC15"
+                                  },
+                      "sizeBytes":  213,
+                      "version":  2
+                  },
+                  {
+                      "id":  "neon_violet_frame",
+                      "name":  "Neon Violet Frame",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Badge",
+                      "file":  "text_bubbles/items/neon_violet_frame.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/neon_violet_frame.json",
+                      "preview":  {
+                                      "fg":  "#E0E7FF",
+                                      "fill":  "#131722"
+                                  },
+                      "sizeBytes":  219,
+                      "version":  2
+                  },
+                  {
+                      "id":  "clean_white_speech",
+                      "name":  "Clean White Speech",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Speech",
+                      "file":  "text_bubbles/items/clean_white_speech.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/clean_white_speech.json",
+                      "preview":  {
+                                      "fg":  "#0F172A",
+                                      "fill":  "#FFFFFF"
+                                  },
+                      "sizeBytes":  221,
+                      "version":  2
+                  },
+                  {
+                      "id":  "dark_chat_bubble",
+                      "name":  "Dark Chat Bubble",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Speech",
+                      "file":  "text_bubbles/items/dark_chat_bubble.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/dark_chat_bubble.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "fill":  "#1E293B"
+                                  },
+                      "sizeBytes":  217,
+                      "version":  2
+                  },
+                  {
+                      "id":  "crimson_alert_badge",
+                      "name":  "Crimson Alert Badge",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Badge",
+                      "file":  "text_bubbles/items/crimson_alert_badge.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/crimson_alert_badge.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "fill":  "#DC2626"
+                                  },
+                      "sizeBytes":  220,
+                      "version":  2
+                  },
+                  {
+                      "id":  "emerald_verified_pill",
+                      "name":  "Emerald Verified Pill",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Badge",
+                      "file":  "text_bubbles/items/emerald_verified_pill.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/emerald_verified_pill.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "fill":  "#059669"
+                                  },
+                      "sizeBytes":  224,
+                      "version":  2
+                  },
+                  {
+                      "id":  "comic_pow_burst",
+                      "name":  "Comic Pow Burst",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Comic",
+                      "file":  "text_bubbles/items/comic_pow_burst.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/comic_pow_burst.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "fill":  "#F97316"
+                                  },
+                      "sizeBytes":  213,
+                      "version":  2
+                  },
+                  {
+                      "id":  "cinema_lower_third",
+                      "name":  "Cinema Lower Third",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_bubbles/items/cinema_lower_third.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/cinema_lower_third.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "fill":  "#090D16E6"
+                                  },
+                      "sizeBytes":  221,
+                      "version":  2
+                  },
+                  {
+                      "id":  "soft_parchment_card",
+                      "name":  "Soft Parchment Card",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_bubbles/items/soft_parchment_card.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/soft_parchment_card.json",
+                      "preview":  {
+                                      "fg":  "#292524",
+                                      "fill":  "#FEF3C7"
+                                  },
+                      "sizeBytes":  225,
+                      "version":  2
+                  },
+                  {
+                      "id":  "terminal_code_box",
+                      "name":  "Terminal Code Box",
+                      "category":  "text_bubbles",
+                      "subCategory":  "Minimal",
+                      "file":  "text_bubbles/items/terminal_code_box.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_bubbles/items/terminal_code_box.json",
+                      "preview":  {
+                                      "fg":  "#4ADE80",
+                                      "fill":  "#020617"
+                                  },
+                      "sizeBytes":  221,
+                      "version":  2
                   }
               ]
 }

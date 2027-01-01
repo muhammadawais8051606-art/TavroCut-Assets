@@ -1,0 +1,9 @@
+{
+    "id":  "dark_chat_bubble",
+    "name":  "Dark Chat Bubble",
+    "shape":  "speech",
+    "fillColor":  "#1E293B",
+    "strokeColor":  "#475569",
+    "textColor":  "#F8FAFC",
+    "subCategory":  "Speech"
+}

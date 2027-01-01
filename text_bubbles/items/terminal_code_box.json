@@ -1,0 +1,9 @@
+{
+    "id":  "terminal_code_box",
+    "name":  "Terminal Code Box",
+    "shape":  "rounded",
+    "fillColor":  "#020617",
+    "strokeColor":  "#22C55E",
+    "textColor":  "#4ADE80",
+    "subCategory":  "Minimal"
+}

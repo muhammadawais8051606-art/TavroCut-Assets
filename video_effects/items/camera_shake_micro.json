@@ -1,0 +1,10 @@
+{
+    "id":  "camera_shake_micro",
+    "name":  "Camera Shake Micro",
+    "params":  {
+                   "shakeFreq":  14,
+                   "motionBlur":  0.25,
+                   "shakeAmp":  4.5
+               },
+    "subCategory":  "Motion"
+}

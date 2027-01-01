@@ -1,0 +1,57 @@
+{
+    "id":  "perfume_luxury_drop",
+    "title":  "Perfume Luxury Drop",
+    "name":  "Perfume Luxury Drop",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Soft bloom luxury product drop with gold-white accents",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.1,
+                            "targetCutSec":  3.1,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_golden_film",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "dreamy_bloom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "SIGNATURE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.1,
+                          "text":  "SIGNATURE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FDE68A",
+                          "secondaryColor":  "#1C1917",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "SIGNATURE",
+                          "badgeText":  "Luxury • Silent"
+                      }
+}

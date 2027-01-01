@@ -1,0 +1,12 @@
+{
+    "id":  "viral_yellow_pop",
+    "name":  "Viral Yellow Pop",
+    "textColor":  "#FACC15",
+    "isBold":  true,
+    "fontFamily":  "Anton",
+    "subCategory":  "Caption",
+    "strokeColor":  "#000000",
+    "strokeWidth":  5,
+    "glowColor":  "#000000",
+    "glowRadius":  6
+}

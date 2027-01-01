@@ -1,0 +1,25 @@
+{
+    "id":  "phantom_echo_pro",
+    "name":  "Phantom Echo",
+    "category":  "body_fx",
+    "effectType":  "ghost_clone",
+    "baseEffect":  "bfx_shadow_clones",
+    "primaryColor":  "#94A3B8",
+    "secondaryColor":  "#0F172A",
+    "primaryHex":  "#94A3B8",
+    "secondaryHex":  "#0F172A",
+    "edgeWidth":  2,
+    "thickness":  2,
+    "glowRadius":  14,
+    "glow":  0.85,
+    "offsetX":  20,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#94A3B8",
+                            "#0F172A"
+                        ],
+    "icon":  "motion_photos_on",
+    "subCategory":  "Clone \u0026 Ghost"
+}

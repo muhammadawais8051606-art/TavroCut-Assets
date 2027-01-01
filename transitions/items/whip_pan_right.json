@@ -1,0 +1,8 @@
+{
+    "id":  "whip_pan_right",
+    "name":  "Whip Pan Right",
+    "ffmpegXfade":  "smoothright",
+    "defaultDurationSec":  0.4,
+    "motionBlur":  0.45,
+    "subCategory":  "Slide"
+}

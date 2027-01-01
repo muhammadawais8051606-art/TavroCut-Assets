@@ -1,0 +1,10 @@
+{
+    "id":  "soft_cream_caption",
+    "name":  "Soft Cream Caption",
+    "textColor":  "#FFFBEB",
+    "isBold":  true,
+    "fontFamily":  "Merriweather",
+    "subCategory":  "Caption",
+    "strokeColor":  "#292524",
+    "strokeWidth":  2.5
+}

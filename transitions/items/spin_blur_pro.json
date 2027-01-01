@@ -1,0 +1,8 @@
+{
+    "id":  "spin_blur_pro",
+    "name":  "Spin Blur",
+    "ffmpegXfade":  "radial",
+    "defaultDurationSec":  0.5,
+    "motionBlur":  0.45,
+    "subCategory":  "Zoom"
+}

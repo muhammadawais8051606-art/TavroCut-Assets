@@ -1,0 +1,9 @@
+{
+    "id":  "clean_white_speech",
+    "name":  "Clean White Speech",
+    "shape":  "speech",
+    "fillColor":  "#FFFFFF",
+    "strokeColor":  "#94A3B8",
+    "textColor":  "#0F172A",
+    "subCategory":  "Speech"
+}

@@ -1,0 +1,10 @@
+{
+    "id":  "strobe_cut",
+    "name":  "Strobe Cut",
+    "params":  {
+                   "contrast":  1.1,
+                   "strobeHz":  8,
+                   "flashStrength":  0.6
+               },
+    "subCategory":  "Flash"
+}

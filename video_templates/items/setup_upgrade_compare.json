@@ -1,0 +1,57 @@
+{
+    "id":  "setup_upgrade_compare",
+    "title":  "Setup Upgrade Compare",
+    "name":  "Setup Upgrade Compare",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Side-by-side pacing for workspace or gear upgrades",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "16:9",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.6,
+                            "targetCutSec":  2.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slideleft",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "moody_obsidian",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "UPGRADE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.6,
+                          "text":  "UPGRADE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#8B5CF6",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "slideleft",
+                          "sampleHeadline":  "UPGRADE",
+                          "badgeText":  "Compare • Silent"
+                      }
+}

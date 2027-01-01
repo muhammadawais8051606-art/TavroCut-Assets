@@ -1,0 +1,8 @@
+{
+    "id":  "glitch_cut_pro",
+    "name":  "Glitch Cut",
+    "ffmpegXfade":  "pixelize",
+    "defaultDurationSec":  0.35,
+    "motionBlur":  0.45,
+    "subCategory":  "Glitch"
+}

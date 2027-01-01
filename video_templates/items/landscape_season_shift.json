@@ -1,0 +1,57 @@
+{
+    "id":  "landscape_season_shift",
+    "title":  "Landscape Season Shift",
+    "name":  "Landscape Season Shift",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Calm nature comparison across seasons or weather",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "16:9",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.3,
+                            "targetCutSec":  3.3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "wipeleft"
+                    ],
+    "filter_preset":  {
+                          "id":  "forest_deep",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "SEASON SHIFT",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.3,
+                          "text":  "SEASON SHIFT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#2DD4BF",
+                          "secondaryColor":  "#042F2E",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "SEASON SHIFT",
+                          "badgeText":  "Nature Split • Silent"
+                      }
+}

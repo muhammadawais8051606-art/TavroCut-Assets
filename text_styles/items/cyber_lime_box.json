@@ -1,0 +1,10 @@
+{
+    "id":  "cyber_lime_box",
+    "name":  "Cyber Lime Box",
+    "textColor":  "#090D16",
+    "isBold":  true,
+    "fontFamily":  "Montserrat",
+    "subCategory":  "Caption",
+    "backgroundColor":  "#A3E635",
+    "backgroundStyle":  "rounded"
+}

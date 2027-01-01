@@ -1,0 +1,57 @@
+{
+    "id":  "emerald_forest_walk",
+    "title":  "Emerald Forest Walk",
+    "name":  "Emerald Forest Walk",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Deep misty forest greens with calm cinematic cuts",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.5,
+                            "targetCutSec":  3.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "forest_deep",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "INTO THE WOODS",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.5,
+                          "text":  "INTO THE WOODS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#064E3B",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "INTO THE WOODS",
+                          "badgeText":  "Forest LUT • Silent"
+                      }
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "whip_pan_left",
+    "name":  "Whip Pan Left",
+    "ffmpegXfade":  "smoothleft",
+    "defaultDurationSec":  0.4,
+    "motionBlur":  0.45,
+    "subCategory":  "Slide"
+}

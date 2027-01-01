@@ -1,13 +1,15 @@
 {
     "category":  "text_styles",
     "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  8,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  30,
     "subCategories":  [
                           "Bold",
                           "Clean",
                           "Neon",
-                          "Badge"
+                          "Badge",
+                          "Caption",
+                          "Urdu/Hindi"
                       ],
     "items":  [
                   {
@@ -113,6 +115,332 @@
                                   },
                       "sizeBytes":  176,
                       "version":  1
+                  },
+                  {
+                      "id":  "cinema_serif_pro",
+                      "name":  "Cinema Serif",
+                      "category":  "text_styles",
+                      "subCategory":  "Clean",
+                      "file":  "text_styles/items/cinema_serif_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/cinema_serif_pro.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "stroke":  "#0F172A"
+                                  },
+                      "sizeBytes":  245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "neon_indigo_pro",
+                      "name":  "Neon Indigo",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/neon_indigo_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/neon_indigo_pro.json",
+                      "preview":  {
+                                      "fg":  "#E0E7FF",
+                                      "stroke":  "#4F46E5",
+                                      "glow":  "#6366F1"
+                                  },
+                      "sizeBytes":  290,
+                      "version":  2
+                  },
+                  {
+                      "id":  "electric_violet_pro",
+                      "name":  "Electric Violet",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/electric_violet_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/electric_violet_pro.json",
+                      "preview":  {
+                                      "fg":  "#F3E8FF",
+                                      "stroke":  "#7C3AED",
+                                      "glow":  "#8B5CF6"
+                                  },
+                      "sizeBytes":  298,
+                      "version":  2
+                  },
+                  {
+                      "id":  "metallic_silver_pro",
+                      "name":  "Metallic Silver",
+                      "category":  "text_styles",
+                      "subCategory":  "Bold",
+                      "file":  "text_styles/items/metallic_silver_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/metallic_silver_pro.json",
+                      "preview":  {
+                                      "fg":  "#E2E8F0",
+                                      "stroke":  "#334155",
+                                      "glow":  "#94A3B8"
+                                  },
+                      "sizeBytes":  291,
+                      "version":  2
+                  },
+                  {
+                      "id":  "viral_yellow_pop",
+                      "name":  "Viral Yellow Pop",
+                      "category":  "text_styles",
+                      "subCategory":  "Caption",
+                      "file":  "text_styles/items/viral_yellow_pop.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/viral_yellow_pop.json",
+                      "preview":  {
+                                      "fg":  "#FACC15",
+                                      "stroke":  "#000000",
+                                      "glow":  "#000000"
+                                  },
+                      "sizeBytes":  291,
+                      "version":  2
+                  },
+                  {
+                      "id":  "obsidian_pill_pro",
+                      "name":  "Obsidian Pill",
+                      "category":  "text_styles",
+                      "subCategory":  "Badge",
+                      "file":  "text_styles/items/obsidian_pill_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/obsidian_pill_pro.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "bg":  "#0B0E14"
+                                  },
+                      "sizeBytes":  247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "retro_terminal_pro",
+                      "name":  "Retro Terminal",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/retro_terminal_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/retro_terminal_pro.json",
+                      "preview":  {
+                                      "fg":  "#4ADE80",
+                                      "bg":  "#020617",
+                                      "stroke":  "#052E16",
+                                      "glow":  "#22C55E"
+                                  },
+                      "sizeBytes":  370,
+                      "version":  2
+                  },
+                  {
+                      "id":  "glitch_split_pro",
+                      "name":  "Glitch Split",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/glitch_split_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/glitch_split_pro.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "stroke":  "#EC4899",
+                                      "glow":  "#06B6D4"
+                                  },
+                      "sizeBytes":  290,
+                      "version":  2
+                  },
+                  {
+                      "id":  "urdu_nastaliq_clean",
+                      "name":  "Urdu Nastaliq Clean",
+                      "category":  "text_styles",
+                      "subCategory":  "Urdu/Hindi",
+                      "file":  "text_styles/items/urdu_nastaliq_clean.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/urdu_nastaliq_clean.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "bg":  "#0B0E14AA",
+                                      "stroke":  "#0B0E14"
+                                  },
+                      "sizeBytes":  337,
+                      "version":  2
+                  },
+                  {
+                      "id":  "hindi_bold_stroke",
+                      "name":  "Hindi Bold Stroke",
+                      "category":  "text_styles",
+                      "subCategory":  "Urdu/Hindi",
+                      "file":  "text_styles/items/hindi_bold_stroke.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/hindi_bold_stroke.json",
+                      "preview":  {
+                                      "fg":  "#FFFBEB",
+                                      "stroke":  "#1E1B4B",
+                                      "glow":  "#F59E0B"
+                                  },
+                      "sizeBytes":  313,
+                      "version":  2
+                  },
+                  {
+                      "id":  "glow_outline_pro",
+                      "name":  "Glow Outline",
+                      "category":  "text_styles",
+                      "subCategory":  "Neon",
+                      "file":  "text_styles/items/glow_outline_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/glow_outline_pro.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "stroke":  "#8B5CF6",
+                                      "glow":  "#A78BFA"
+                                  },
+                      "sizeBytes":  289,
+                      "version":  2
+                  },
+                  {
+                      "id":  "minimal_subtitle_pro",
+                      "name":  "Minimal Subtitle",
+                      "category":  "text_styles",
+                      "subCategory":  "Caption",
+                      "file":  "text_styles/items/minimal_subtitle_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/minimal_subtitle_pro.json",
+                      "preview":  {
+                                      "fg":  "#F8FAFC",
+                                      "bg":  "#00000088",
+                                      "stroke":  "#000000"
+                                  },
+                      "sizeBytes":  317,
+                      "version":  2
+                  },
+                  {
+                      "id":  "midnight_frost_tag",
+                      "name":  "Midnight Frost",
+                      "category":  "text_styles",
+                      "subCategory":  "Badge",
+                      "file":  "text_styles/items/midnight_frost_tag.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/midnight_frost_tag.json",
+                      "preview":  {
+                                      "fg":  "#E0E7FF",
+                                      "bg":  "#131722CC",
+                                      "stroke":  "#6366F1"
+                                  },
+                      "sizeBytes":  309,
+                      "version":  2
+                  },
+                  {
+                      "id":  "gold_foil_serif",
+                      "name":  "Gold Foil Serif",
+                      "category":  "text_styles",
+                      "subCategory":  "Clean",
+                      "file":  "text_styles/items/gold_foil_serif.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/gold_foil_serif.json",
+                      "preview":  {
+                                      "fg":  "#FDE68A",
+                                      "stroke":  "#78350F",
+                                      "glow":  "#F59E0B"
+                                  },
+                      "sizeBytes":  291,
+                      "version":  2
+                  },
+                  {
+                      "id":  "crimson_impact_bold",
+                      "name":  "Crimson Impact",
+                      "category":  "text_styles",
+                      "subCategory":  "Bold",
+                      "file":  "text_styles/items/crimson_impact_bold.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/crimson_impact_bold.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "bg":  "#DC2626",
+                                      "stroke":  "#991B1B"
+                                  },
+                      "sizeBytes":  308,
+                      "version":  2
+                  },
+                  {
+                      "id":  "emerald_mint_pill",
+                      "name":  "Emerald Mint Pill",
+                      "category":  "text_styles",
+                      "subCategory":  "Badge",
+                      "file":  "text_styles/items/emerald_mint_pill.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/emerald_mint_pill.json",
+                      "preview":  {
+                                      "fg":  "#022C22",
+                                      "bg":  "#34D399"
+                                  },
+                      "sizeBytes":  253,
+                      "version":  2
+                  },
+                  {
+                      "id":  "cyber_lime_box",
+                      "name":  "Cyber Lime Box",
+                      "category":  "text_styles",
+                      "subCategory":  "Caption",
+                      "file":  "text_styles/items/cyber_lime_box.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/cyber_lime_box.json",
+                      "preview":  {
+                                      "fg":  "#090D16",
+                                      "bg":  "#A3E635"
+                                  },
+                      "sizeBytes":  255,
+                      "version":  2
+                  },
+                  {
+                      "id":  "soft_cream_caption",
+                      "name":  "Soft Cream Caption",
+                      "category":  "text_styles",
+                      "subCategory":  "Caption",
+                      "file":  "text_styles/items/soft_cream_caption.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/soft_cream_caption.json",
+                      "preview":  {
+                                      "fg":  "#FFFBEB",
+                                      "stroke":  "#292524"
+                                  },
+                      "sizeBytes":  251,
+                      "version":  2
+                  },
+                  {
+                      "id":  "shadow_punch_white",
+                      "name":  "Shadow Punch White",
+                      "category":  "text_styles",
+                      "subCategory":  "Bold",
+                      "file":  "text_styles/items/shadow_punch_white.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/shadow_punch_white.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "stroke":  "#090D16",
+                                      "glow":  "#000000"
+                                  },
+                      "sizeBytes":  300,
+                      "version":  2
+                  },
+                  {
+                      "id":  "indigo_glass_tag",
+                      "name":  "Indigo Glass Tag",
+                      "category":  "text_styles",
+                      "subCategory":  "Badge",
+                      "file":  "text_styles/items/indigo_glass_tag.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/indigo_glass_tag.json",
+                      "preview":  {
+                                      "fg":  "#FFFFFF",
+                                      "bg":  "#4F46E5CC",
+                                      "stroke":  "#8B5CF6",
+                                      "glow":  "#6366F1"
+                                  },
+                      "sizeBytes":  365,
+                      "version":  2
+                  },
+                  {
+                      "id":  "warm_amber_bold",
+                      "name":  "Warm Amber Bold",
+                      "category":  "text_styles",
+                      "subCategory":  "Bold",
+                      "file":  "text_styles/items/warm_amber_bold.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/warm_amber_bold.json",
+                      "preview":  {
+                                      "fg":  "#FBBF24",
+                                      "stroke":  "#451A03",
+                                      "glow":  "#F59E0B"
+                                  },
+                      "sizeBytes":  288,
+                      "version":  2
+                  },
+                  {
+                      "id":  "pure_mono_slate",
+                      "name":  "Pure Mono Slate",
+                      "category":  "text_styles",
+                      "subCategory":  "Clean",
+                      "file":  "text_styles/items/pure_mono_slate.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/text_styles/items/pure_mono_slate.json",
+                      "preview":  {
+                                      "fg":  "#E2E8F0",
+                                      "bg":  "#1E293B"
+                                  },
+                      "sizeBytes":  255,
+                      "version":  2
                   }
               ]
 }

@@ -1,0 +1,10 @@
+{
+    "id":  "pure_mono_slate",
+    "name":  "Pure Mono Slate",
+    "textColor":  "#E2E8F0",
+    "isBold":  true,
+    "fontFamily":  "Space Mono",
+    "subCategory":  "Clean",
+    "backgroundColor":  "#1E293B",
+    "backgroundStyle":  "rounded"
+}

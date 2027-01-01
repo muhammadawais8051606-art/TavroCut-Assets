@@ -1,0 +1,25 @@
+{
+    "id":  "violet_spark_edge",
+    "name":  "Violet Spark",
+    "category":  "body_fx",
+    "effectType":  "spark_outline",
+    "baseEffect":  "bfx_electric_aura",
+    "primaryColor":  "#A855F7",
+    "secondaryColor":  "#EC4899",
+    "primaryHex":  "#A855F7",
+    "secondaryHex":  "#EC4899",
+    "edgeWidth":  3.8,
+    "thickness":  3.8,
+    "glowRadius":  14,
+    "glow":  0.85,
+    "offsetX":  0,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#A855F7",
+                            "#EC4899"
+                        ],
+    "icon":  "bolt",
+    "subCategory":  "Outline"
+}

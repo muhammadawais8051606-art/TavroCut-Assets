@@ -1,0 +1,57 @@
+{
+    "id":  "drift_apex_zoom",
+    "title":  "Drift Apex Zoom",
+    "name":  "Drift Apex Zoom",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Punchy zoom cuts synced to cornering highlights",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  1.6,
+                            "targetCutSec":  1.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoomin",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "camera_shake_micro"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "APEX LINE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  1.6,
+                          "text":  "APEX LINE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#22D3EE",
+                          "secondaryColor":  "#0B1120",
+                          "motionType":  "zoomin",
+                          "sampleHeadline":  "APEX LINE",
+                          "badgeText":  "Zoom Cuts • Silent"
+                      }
+}

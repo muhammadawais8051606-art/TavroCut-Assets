@@ -1,0 +1,12 @@
+{
+    "id":  "electric_violet_pro",
+    "name":  "Electric Violet",
+    "textColor":  "#F3E8FF",
+    "isBold":  true,
+    "fontFamily":  "Montserrat",
+    "subCategory":  "Neon",
+    "strokeColor":  "#7C3AED",
+    "strokeWidth":  2.5,
+    "glowColor":  "#8B5CF6",
+    "glowRadius":  18
+}

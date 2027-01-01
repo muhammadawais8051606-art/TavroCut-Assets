@@ -1,0 +1,58 @@
+{
+    "id":  "carbon_fiber_flash",
+    "title":  "Carbon Fiber Flash",
+    "name":  "Carbon Fiber Flash",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Clean carbon-dark contrast with sharp flash transitions",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  1.7,
+                            "targetCutSec":  1.7,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fadewhite",
+                        "zoomin"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_black_car",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "flash_impact",
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "CARBON SPEC",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  1.7,
+                          "text":  "CARBON SPEC"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#94A3B8",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "fadewhite",
+                          "sampleHeadline":  "CARBON SPEC",
+                          "badgeText":  "Flash Cut • Silent"
+                      }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "sunset_postcard_story",
+    "title":  "Sunset Postcard Story",
+    "name":  "Sunset Postcard Story",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Glowing sunset palette with clean editorial title bar",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.3,
+                            "targetCutSec":  3.3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "sunset_glow",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "halation_glow"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "POSTCARD",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.3,
+                          "text":  "POSTCARD"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FB7185",
+                          "secondaryColor":  "#4C0519",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "POSTCARD",
+                          "badgeText":  "Warm Glow • Silent"
+                      }
+}

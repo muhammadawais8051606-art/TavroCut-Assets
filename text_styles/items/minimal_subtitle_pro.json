@@ -1,0 +1,12 @@
+{
+    "id":  "minimal_subtitle_pro",
+    "name":  "Minimal Subtitle",
+    "textColor":  "#F8FAFC",
+    "isBold":  false,
+    "fontFamily":  "Inter",
+    "subCategory":  "Caption",
+    "strokeColor":  "#000000",
+    "strokeWidth":  2,
+    "backgroundColor":  "#00000088",
+    "backgroundStyle":  "rounded"
+}

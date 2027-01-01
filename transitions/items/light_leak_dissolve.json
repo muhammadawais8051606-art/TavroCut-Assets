@@ -1,0 +1,8 @@
+{
+    "id":  "light_leak_dissolve",
+    "name":  "Light Leak Dissolve",
+    "ffmpegXfade":  "fadewhite",
+    "defaultDurationSec":  0.6,
+    "motionBlur":  0.45,
+    "subCategory":  "Basic"
+}

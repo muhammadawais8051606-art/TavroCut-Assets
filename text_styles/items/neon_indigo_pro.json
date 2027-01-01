@@ -1,0 +1,12 @@
+{
+    "id":  "neon_indigo_pro",
+    "name":  "Neon Indigo",
+    "textColor":  "#E0E7FF",
+    "isBold":  true,
+    "fontFamily":  "Montserrat",
+    "subCategory":  "Neon",
+    "strokeColor":  "#4F46E5",
+    "strokeWidth":  2.5,
+    "glowColor":  "#6366F1",
+    "glowRadius":  16
+}

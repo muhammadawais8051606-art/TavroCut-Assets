@@ -1,8 +1,8 @@
 {
     "category":  "video_effects",
     "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  10,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  23,
     "subCategories":  [
                           "Trending",
                           "Light \u0026 Flash",
@@ -130,6 +130,175 @@
                                   },
                       "sizeBytes":  174,
                       "version":  1
+                  },
+                  {
+                      "id":  "film_grain_35mm",
+                      "name":  "Film Grain 35mm",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/film_grain_35mm.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/film_grain_35mm.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B"
+                                  },
+                      "sizeBytes":  245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "halation_glow",
+                      "name":  "Halation Glow",
+                      "category":  "video_effects",
+                      "subCategory":  "Trending",
+                      "file":  "video_effects/items/halation_glow.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/halation_glow.json",
+                      "preview":  {
+                                      "accent":  "#FB7185"
+                                  },
+                      "sizeBytes":  246,
+                      "version":  2
+                  },
+                  {
+                      "id":  "retro_camcorder",
+                      "name":  "Retro Camcorder",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/retro_camcorder.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/retro_camcorder.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8"
+                                  },
+                      "sizeBytes":  247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "crt_scanlines",
+                      "name":  "CRT Scanlines",
+                      "category":  "video_effects",
+                      "subCategory":  "Retro",
+                      "file":  "video_effects/items/crt_scanlines.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/crt_scanlines.json",
+                      "preview":  {
+                                      "accent":  "#22C55E"
+                                  },
+                      "sizeBytes":  247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "dreamy_bloom",
+                      "name":  "Dreamy Bloom",
+                      "category":  "video_effects",
+                      "subCategory":  "Trending",
+                      "file":  "video_effects/items/dreamy_bloom.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/dreamy_bloom.json",
+                      "preview":  {
+                                      "accent":  "#C4B5FD"
+                                  },
+                      "sizeBytes":  244,
+                      "version":  2
+                  },
+                  {
+                      "id":  "prism_shift",
+                      "name":  "Prism Shift",
+                      "category":  "video_effects",
+                      "subCategory":  "Glitch",
+                      "file":  "video_effects/items/prism_shift.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/prism_shift.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6"
+                                  },
+                      "sizeBytes":  244,
+                      "version":  2
+                  },
+                  {
+                      "id":  "camera_shake_micro",
+                      "name":  "Camera Shake Micro",
+                      "category":  "video_effects",
+                      "subCategory":  "Motion",
+                      "file":  "video_effects/items/camera_shake_micro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/camera_shake_micro.json",
+                      "preview":  {
+                                      "accent":  "#F97316"
+                                  },
+                      "sizeBytes":  257,
+                      "version":  2
+                  },
+                  {
+                      "id":  "flash_impact",
+                      "name":  "Flash Impact",
+                      "category":  "video_effects",
+                      "subCategory":  "Flash",
+                      "file":  "video_effects/items/flash_impact.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/flash_impact.json",
+                      "preview":  {
+                                      "accent":  "#F8FAFC"
+                                  },
+                      "sizeBytes":  247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "vignette_cinema",
+                      "name":  "Vignette Cinema",
+                      "category":  "video_effects",
+                      "subCategory":  "Trending",
+                      "file":  "video_effects/items/vignette_cinema.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/vignette_cinema.json",
+                      "preview":  {
+                                      "accent":  "#64748B"
+                                  },
+                      "sizeBytes":  251,
+                      "version":  2
+                  },
+                  {
+                      "id":  "soft_focus_mist",
+                      "name":  "Soft Focus Mist",
+                      "category":  "video_effects",
+                      "subCategory":  "Trending",
+                      "file":  "video_effects/items/soft_focus_mist.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/soft_focus_mist.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA"
+                                  },
+                      "sizeBytes":  243,
+                      "version":  2
+                  },
+                  {
+                      "id":  "anamorphic_flare",
+                      "name":  "Anamorphic Flare",
+                      "category":  "video_effects",
+                      "subCategory":  "Flash",
+                      "file":  "video_effects/items/anamorphic_flare.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/anamorphic_flare.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8"
+                                  },
+                      "sizeBytes":  255,
+                      "version":  2
+                  },
+                  {
+                      "id":  "thermal_pulse",
+                      "name":  "Thermal Pulse",
+                      "category":  "video_effects",
+                      "subCategory":  "Glitch",
+                      "file":  "video_effects/items/thermal_pulse.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/thermal_pulse.json",
+                      "preview":  {
+                                      "accent":  "#EF4444"
+                                  },
+                      "sizeBytes":  247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "strobe_cut",
+                      "name":  "Strobe Cut",
+                      "category":  "video_effects",
+                      "subCategory":  "Flash",
+                      "file":  "video_effects/items/strobe_cut.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_effects/items/strobe_cut.json",
+                      "preview":  {
+                                      "accent":  "#818CF8"
+                                  },
+                      "sizeBytes":  240,
+                      "version":  2
                   }
               ]
 }

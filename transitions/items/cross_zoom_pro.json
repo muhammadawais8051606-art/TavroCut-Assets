@@ -1,0 +1,8 @@
+{
+    "id":  "cross_zoom_pro",
+    "name":  "Cross Zoom",
+    "ffmpegXfade":  "zoomin",
+    "defaultDurationSec":  0.48,
+    "motionBlur":  0.45,
+    "subCategory":  "Zoom"
+}

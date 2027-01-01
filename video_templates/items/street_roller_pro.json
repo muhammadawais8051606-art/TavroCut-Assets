@@ -1,0 +1,57 @@
+{
+    "id":  "street_roller_pro",
+    "title":  "Street Roller Pro",
+    "name":  "Street Roller Pro",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Smooth rolling-shot cadence with subtle motion blur feel",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.1,
+                            "targetCutSec":  2.1,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "smoothleft",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "teal_orange_cinema",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "chromatic_split"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "STREET ROLLER",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.1,
+                          "text":  "STREET ROLLER"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#A78BFA",
+                          "secondaryColor":  "#131722",
+                          "motionType":  "smoothleft",
+                          "sampleHeadline":  "STREET ROLLER",
+                          "badgeText":  "Smooth Cut • Silent"
+                      }
+}

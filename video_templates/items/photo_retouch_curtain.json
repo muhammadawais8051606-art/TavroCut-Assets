@@ -1,0 +1,57 @@
+{
+    "id":  "photo_retouch_curtain",
+    "title":  "Photo Retouch Curtain",
+    "name":  "Photo Retouch Curtain",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Clean vertical curtain swipe for photo editing reveals",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.8,
+                            "targetCutSec":  2.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipeup",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "clean_daylight",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "RETOUCH",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.8,
+                          "text":  "RETOUCH"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#A78BFA",
+                          "secondaryColor":  "#131722",
+                          "motionType":  "wipeup",
+                          "sampleHeadline":  "RETOUCH",
+                          "badgeText":  "Curtain • Silent"
+                      }
+}

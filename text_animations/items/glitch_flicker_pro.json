@@ -1,0 +1,19 @@
+{
+    "id":  "glitch_flicker_pro",
+    "name":  "Glitch Flicker",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  380,
+    "durationSec":  0.38,
+    "curve":  "linear",
+    "translate_x":  8,
+    "translate_y":  0,
+    "scale_from":  1.06,
+    "scale_to":  1,
+    "rotation_deg":  -2,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  14,
+    "amplitude":  6
+}

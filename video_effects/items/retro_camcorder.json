@@ -1,0 +1,10 @@
+{
+    "id":  "retro_camcorder",
+    "name":  "Retro Camcorder",
+    "params":  {
+                   "scanlines":  0.32,
+                   "grain":  0.28,
+                   "vignette":  0.4
+               },
+    "subCategory":  "Retro"
+}

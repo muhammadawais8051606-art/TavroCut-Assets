@@ -1,0 +1,8 @@
+{
+    "id":  "diagonal_slice_pro",
+    "name":  "Diagonal Slice",
+    "ffmpegXfade":  "diagtl",
+    "defaultDurationSec":  0.5,
+    "motionBlur":  0.45,
+    "subCategory":  "Wipe"
+}

@@ -1,0 +1,19 @@
+{
+    "id":  "swipe_up_pro",
+    "name":  "Swipe Up Pro",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  420,
+    "durationSec":  0.42,
+    "curve":  "easeOutQuart",
+    "translate_x":  0,
+    "translate_y":  64,
+    "scale_from":  0.95,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

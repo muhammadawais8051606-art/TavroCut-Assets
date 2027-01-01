@@ -1,0 +1,271 @@
+{
+    "category":  "luts",
+    "version":  2,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  16,
+    "subCategories":  [
+                          "Cinematic",
+                          "Quality/HD",
+                          "Warm",
+                          "B\u0026W",
+                          "Vintage"
+                      ],
+    "items":  [
+                  {
+                      "id":  "lut_teal_orange_cinema",
+                      "name":  "Teal Orange Cinema",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Teal_Orange_Cinema.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Teal_Orange_Cinema.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#06B6D4",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137689,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_moody_obsidian",
+                      "name":  "Moody Obsidian",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Moody_Obsidian.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Moody_Obsidian.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#334155",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137685,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_emerald_noir",
+                      "name":  "Emerald Noir",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Emerald_Noir.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Emerald_Noir.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#10B981",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137683,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_indigo_night",
+                      "name":  "Indigo Night",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Indigo_Night.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Indigo_Night.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#6366F1",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137683,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_warm_golden_film",
+                      "name":  "Warm Golden Film",
+                      "category":  "luts",
+                      "subCategory":  "Warm",
+                      "file":  "luts/Warm_Golden_Film.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Warm_Golden_Film.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#F59E0B",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137687,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_matte_black_car",
+                      "name":  "Matte Black Car",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Matte_Black_Car.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Matte_Black_Car.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#1E293B",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137686,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_clean_daylight",
+                      "name":  "Clean Daylight",
+                      "category":  "luts",
+                      "subCategory":  "Quality/HD",
+                      "file":  "luts/Clean_Daylight.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Clean_Daylight.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#38BDF8",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137685,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_arctic_cold",
+                      "name":  "Arctic Cold",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Arctic_Cold.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Arctic_Cold.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#60A5FA",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_vintage_70s",
+                      "name":  "Vintage 70s",
+                      "category":  "luts",
+                      "subCategory":  "Vintage",
+                      "file":  "luts/Vintage_70s.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Vintage_70s.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#D97706",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_cyberpunk_neon",
+                      "name":  "Cyberpunk Neon",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Cyberpunk_Neon.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Cyberpunk_Neon.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#A855F7",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137685,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_high_contrast_bw",
+                      "name":  "High Contrast BW",
+                      "category":  "luts",
+                      "subCategory":  "B\u0026W",
+                      "file":  "luts/High_Contrast_BW.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/High_Contrast_BW.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#E2E8F0",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137687,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_soft_pastel",
+                      "name":  "Soft Pastel",
+                      "category":  "luts",
+                      "subCategory":  "Vintage",
+                      "file":  "luts/Soft_Pastel.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Soft_Pastel.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#C4B5FD",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_sunset_glow",
+                      "name":  "Sunset Glow",
+                      "category":  "luts",
+                      "subCategory":  "Warm",
+                      "file":  "luts/Sunset_Glow.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Sunset_Glow.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#FB7185",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_desert_sand",
+                      "name":  "Desert Sand",
+                      "category":  "luts",
+                      "subCategory":  "Warm",
+                      "file":  "luts/Desert_Sand.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Desert_Sand.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#FBBF24",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_forest_deep",
+                      "name":  "Forest Deep",
+                      "category":  "luts",
+                      "subCategory":  "Cinematic",
+                      "file":  "luts/Forest_Deep.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Forest_Deep.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#059669",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137682,
+                      "version":  2
+                  },
+                  {
+                      "id":  "lut_studio_crisp",
+                      "name":  "Studio Crisp",
+                      "category":  "luts",
+                      "subCategory":  "Quality/HD",
+                      "file":  "luts/Studio_Crisp.cube",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/luts/Studio_Crisp.cube",
+                      "format":  "cube",
+                      "lutSize":  17,
+                      "preview":  {
+                                      "tint":  "#8B5CF6",
+                                      "format":  "3D LUT"
+                                  },
+                      "sizeBytes":  137683,
+                      "version":  2
+                  }
+              ]
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "night_garage_reveal",
+    "title":  "Night Garage Reveal",
+    "name":  "Night Garage Reveal",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Low-key garage pan with indigo neon highlight flash",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.2,
+                            "targetCutSec":  2.2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fadeblack",
+                        "wipeleft"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "halation_glow"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "NIGHT GARAGE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.2,
+                          "text":  "NIGHT GARAGE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#6366F1",
+                          "secondaryColor":  "#1E1B4B",
+                          "motionType":  "fadeblack",
+                          "sampleHeadline":  "NIGHT GARAGE",
+                          "badgeText":  "Dark Auto • Silent"
+                      }
+}

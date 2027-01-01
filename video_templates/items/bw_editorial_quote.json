@@ -1,0 +1,57 @@
+{
+    "id":  "bw_editorial_quote",
+    "title":  "B\u0026W Editorial Quote",
+    "name":  "B\u0026W Editorial Quote",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "High-contrast monochrome typography frame",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "high_contrast_bw",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "film_grain_35mm"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "LESS IS MORE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.6,
+                          "text":  "LESS IS MORE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F8FAFC",
+                          "secondaryColor":  "#09090B",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "LESS IS MORE",
+                          "badgeText":  "Mono • Silent"
+                      }
+}

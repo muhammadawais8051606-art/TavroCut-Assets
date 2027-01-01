@@ -1,0 +1,8 @@
+{
+    "id":  "slide_push_pro",
+    "name":  "Slide Push",
+    "ffmpegXfade":  "slideleft",
+    "defaultDurationSec":  0.45,
+    "motionBlur":  0.45,
+    "subCategory":  "Slide"
+}

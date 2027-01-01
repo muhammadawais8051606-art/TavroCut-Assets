@@ -1,0 +1,12 @@
+{
+    "id":  "crimson_impact_bold",
+    "name":  "Crimson Impact",
+    "textColor":  "#FFFFFF",
+    "isBold":  true,
+    "fontFamily":  "Anton",
+    "subCategory":  "Bold",
+    "strokeColor":  "#991B1B",
+    "strokeWidth":  4,
+    "backgroundColor":  "#DC2626",
+    "backgroundStyle":  "rounded"
+}

@@ -1,0 +1,14 @@
+{
+    "id":  "retro_terminal_pro",
+    "name":  "Retro Terminal",
+    "textColor":  "#4ADE80",
+    "isBold":  true,
+    "fontFamily":  "JetBrains Mono",
+    "subCategory":  "Neon",
+    "strokeColor":  "#052E16",
+    "strokeWidth":  2,
+    "backgroundColor":  "#020617",
+    "backgroundStyle":  "rounded",
+    "glowColor":  "#22C55E",
+    "glowRadius":  12
+}

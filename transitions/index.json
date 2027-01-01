@@ -1,8 +1,8 @@
 {
     "category":  "transitions",
     "version":  2,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  10,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  26,
     "subCategories":  [
                           "Basic",
                           "Slide",
@@ -141,6 +141,230 @@
                                   },
                       "sizeBytes":  155,
                       "version":  1
+                  },
+                  {
+                      "id":  "whip_pan_left",
+                      "name":  "Whip Pan Left",
+                      "category":  "transitions",
+                      "subCategory":  "Slide",
+                      "file":  "transitions/items/whip_pan_left.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/whip_pan_left.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "ffmpeg":  "smoothleft"
+                                  },
+                      "sizeBytes":  187,
+                      "version":  2
+                  },
+                  {
+                      "id":  "whip_pan_right",
+                      "name":  "Whip Pan Right",
+                      "category":  "transitions",
+                      "subCategory":  "Slide",
+                      "file":  "transitions/items/whip_pan_right.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/whip_pan_right.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "ffmpeg":  "smoothright"
+                                  },
+                      "sizeBytes":  190,
+                      "version":  2
+                  },
+                  {
+                      "id":  "flash_zoom",
+                      "name":  "Flash Zoom",
+                      "category":  "transitions",
+                      "subCategory":  "Zoom",
+                      "file":  "transitions/items/flash_zoom.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/flash_zoom.json",
+                      "preview":  {
+                                      "accent":  "#F8FAFC",
+                                      "ffmpeg":  "zoomin"
+                                  },
+                      "sizeBytes":  177,
+                      "version":  2
+                  },
+                  {
+                      "id":  "glitch_cut_pro",
+                      "name":  "Glitch Cut",
+                      "category":  "transitions",
+                      "subCategory":  "Glitch",
+                      "file":  "transitions/items/glitch_cut_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/glitch_cut_pro.json",
+                      "preview":  {
+                                      "accent":  "#EC4899",
+                                      "ffmpeg":  "pixelize"
+                                  },
+                      "sizeBytes":  185,
+                      "version":  2
+                  },
+                  {
+                      "id":  "spin_blur_pro",
+                      "name":  "Spin Blur",
+                      "category":  "transitions",
+                      "subCategory":  "Zoom",
+                      "file":  "transitions/items/spin_blur_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/spin_blur_pro.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA",
+                                      "ffmpeg":  "radial"
+                                  },
+                      "sizeBytes":  178,
+                      "version":  2
+                  },
+                  {
+                      "id":  "luma_wipe_pro",
+                      "name":  "Luma Wipe",
+                      "category":  "transitions",
+                      "subCategory":  "Wipe",
+                      "file":  "transitions/items/luma_wipe_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/luma_wipe_pro.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "ffmpeg":  "wipeleft"
+                                  },
+                      "sizeBytes":  181,
+                      "version":  2
+                  },
+                  {
+                      "id":  "light_leak_dissolve",
+                      "name":  "Light Leak Dissolve",
+                      "category":  "transitions",
+                      "subCategory":  "Basic",
+                      "file":  "transitions/items/light_leak_dissolve.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/light_leak_dissolve.json",
+                      "preview":  {
+                                      "accent":  "#FACC15",
+                                      "ffmpeg":  "fadewhite"
+                                  },
+                      "sizeBytes":  198,
+                      "version":  2
+                  },
+                  {
+                      "id":  "film_burn_pro",
+                      "name":  "Film Burn",
+                      "category":  "transitions",
+                      "subCategory":  "Basic",
+                      "file":  "transitions/items/film_burn_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/film_burn_pro.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "ffmpeg":  "hblur"
+                                  },
+                      "sizeBytes":  179,
+                      "version":  2
+                  },
+                  {
+                      "id":  "slide_push_pro",
+                      "name":  "Slide Push",
+                      "category":  "transitions",
+                      "subCategory":  "Slide",
+                      "file":  "transitions/items/slide_push_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/slide_push_pro.json",
+                      "preview":  {
+                                      "accent":  "#818CF8",
+                                      "ffmpeg":  "slideleft"
+                                  },
+                      "sizeBytes":  185,
+                      "version":  2
+                  },
+                  {
+                      "id":  "iris_reveal_pro",
+                      "name":  "Iris Reveal",
+                      "category":  "transitions",
+                      "subCategory":  "Wipe",
+                      "file":  "transitions/items/iris_reveal_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/iris_reveal_pro.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "ffmpeg":  "circleopen"
+                                  },
+                      "sizeBytes":  187,
+                      "version":  2
+                  },
+                  {
+                      "id":  "rgb_split_cut",
+                      "name":  "RGB Split Cut",
+                      "category":  "transitions",
+                      "subCategory":  "Glitch",
+                      "file":  "transitions/items/rgb_split_cut.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/rgb_split_cut.json",
+                      "preview":  {
+                                      "accent":  "#F43F5E",
+                                      "ffmpeg":  "hlslice"
+                                  },
+                      "sizeBytes":  186,
+                      "version":  2
+                  },
+                  {
+                      "id":  "cross_zoom_pro",
+                      "name":  "Cross Zoom",
+                      "category":  "transitions",
+                      "subCategory":  "Zoom",
+                      "file":  "transitions/items/cross_zoom_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/cross_zoom_pro.json",
+                      "preview":  {
+                                      "accent":  "#C084FC",
+                                      "ffmpeg":  "zoomin"
+                                  },
+                      "sizeBytes":  181,
+                      "version":  2
+                  },
+                  {
+                      "id":  "radial_sweep_pro",
+                      "name":  "Radial Sweep",
+                      "category":  "transitions",
+                      "subCategory":  "Wipe",
+                      "file":  "transitions/items/radial_sweep_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/radial_sweep_pro.json",
+                      "preview":  {
+                                      "accent":  "#2DD4BF",
+                                      "ffmpeg":  "radial"
+                                  },
+                      "sizeBytes":  185,
+                      "version":  2
+                  },
+                  {
+                      "id":  "vertical_curtain_pro",
+                      "name":  "Vertical Curtain",
+                      "category":  "transitions",
+                      "subCategory":  "Curtain",
+                      "file":  "transitions/items/vertical_curtain_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/vertical_curtain_pro.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "ffmpeg":  "vertopen"
+                                  },
+                      "sizeBytes":  197,
+                      "version":  2
+                  },
+                  {
+                      "id":  "pixel_shatter_pro",
+                      "name":  "Pixel Shatter",
+                      "category":  "transitions",
+                      "subCategory":  "Glitch",
+                      "file":  "transitions/items/pixel_shatter_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/pixel_shatter_pro.json",
+                      "preview":  {
+                                      "accent":  "#A855F7",
+                                      "ffmpeg":  "pixelize"
+                                  },
+                      "sizeBytes":  191,
+                      "version":  2
+                  },
+                  {
+                      "id":  "diagonal_slice_pro",
+                      "name":  "Diagonal Slice",
+                      "category":  "transitions",
+                      "subCategory":  "Wipe",
+                      "file":  "transitions/items/diagonal_slice_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/transitions/items/diagonal_slice_pro.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "ffmpeg":  "diagtl"
+                                  },
+                      "sizeBytes":  188,
+                      "version":  2
                   }
               ]
 }

@@ -1,0 +1,57 @@
+{
+    "id":  "islamic_emerald_reminder",
+    "title":  "Islamic Emerald Reminder",
+    "name":  "Islamic Emerald Reminder",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Calm emerald-noir geometric quote layout for reminders",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  4,
+                            "targetCutSec":  4,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "emerald_noir",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "صبر اور شکر",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  4,
+                          "text":  "صبر اور شکر"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#022C22",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "صبر اور شکر",
+                          "badgeText":  "Reminder • Silent"
+                      }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "desert_dunes_film",
+    "title":  "Desert Dunes Film",
+    "name":  "Desert Dunes Film",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Warm sand-toned cinema look with subtle 35mm grain",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "desert_sand",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "film_grain_35mm"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "DESERT WIND",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.8,
+                          "text":  "DESERT WIND"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#D97706",
+                          "secondaryColor":  "#292524",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "DESERT WIND",
+                          "badgeText":  "35mm Film • Silent"
+                      }
+}

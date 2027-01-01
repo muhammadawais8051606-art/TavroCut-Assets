@@ -1,0 +1,10 @@
+{
+    "id":  "halation_glow",
+    "name":  "Halation Glow",
+    "params":  {
+                   "redShift":  0.22,
+                   "glowRadius":  16,
+                   "bloom":  0.55
+               },
+    "subCategory":  "Trending"
+}

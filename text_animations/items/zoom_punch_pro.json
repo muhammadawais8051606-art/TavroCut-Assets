@@ -1,0 +1,19 @@
+{
+    "id":  "zoom_punch_pro",
+    "name":  "Zoom Punch Pro",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  340,
+    "durationSec":  0.34,
+    "curve":  "easeOutExpo",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  2.4,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

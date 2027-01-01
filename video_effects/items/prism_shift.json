@@ -1,0 +1,10 @@
+{
+    "id":  "prism_shift",
+    "name":  "Prism Shift",
+    "params":  {
+                   "intensity":  0.58,
+                   "chromaShift":  8,
+                   "splitAngle":  30
+               },
+    "subCategory":  "Glitch"
+}

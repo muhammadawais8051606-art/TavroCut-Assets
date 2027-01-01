@@ -1,14 +1,19 @@
 {
     "category":  "video_templates",
-    "version":  3,
-    "updatedAt":  "2026-12-31T06:30:00Z",
-    "count":  50,
+    "version":  2,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  105,
     "subCategories":  [
                           "Quotes \u0026 Status",
                           "Product Showcase",
                           "Tutorial \u0026 Explainer",
                           "Podcast \u0026 Speech",
-                          "Travel \u0026 Nature"
+                          "Travel \u0026 Nature",
+                          "Car \u0026 Velocity Edits",
+                          "Cinematic Travel \u0026 Reels",
+                          "Tech \u0026 Product Reveal",
+                          "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                          "Before / After \u0026 Showcase"
                       ],
     "items":  [
                   {
@@ -810,6 +815,941 @@
                                   },
                       "sizeBytes":  2245,
                       "version":  1
+                  },
+                  {
+                      "id":  "velocity_obsidian_drift",
+                      "name":  "Velocity Obsidian Drift",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/velocity_obsidian_drift.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/velocity_obsidian_drift.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Speed Ramp • Silent",
+                                      "headline":  "VELOCITY DRIFT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2298,
+                      "version":  2
+                  },
+                  {
+                      "id":  "night_garage_reveal",
+                      "name":  "Night Garage Reveal",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/night_garage_reveal.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/night_garage_reveal.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "secondary":  "#1E1B4B",
+                                      "badge":  "Dark Auto • Silent",
+                                      "headline":  "NIGHT GARAGE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2237,
+                      "version":  2
+                  },
+                  {
+                      "id":  "turbo_speed_ramp",
+                      "name":  "Turbo Speed Ramp",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/turbo_speed_ramp.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/turbo_speed_ramp.json",
+                      "preview":  {
+                                      "accent":  "#F43F5E",
+                                      "secondary":  "#111827",
+                                      "badge":  "Fast Cuts • Silent",
+                                      "headline":  "TURBO RAMP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2226,
+                      "version":  2
+                  },
+                  {
+                      "id":  "midnight_asphalt_cut",
+                      "name":  "Midnight Asphalt Cut",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/midnight_asphalt_cut.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/midnight_asphalt_cut.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#090D16",
+                                      "badge":  "Whip Cuts • Silent",
+                                      "headline":  "MIDNIGHT RUN",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2235,
+                      "version":  2
+                  },
+                  {
+                      "id":  "carbon_fiber_flash",
+                      "name":  "Carbon Fiber Flash",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/carbon_fiber_flash.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/carbon_fiber_flash.json",
+                      "preview":  {
+                                      "accent":  "#94A3B8",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Flash Cut • Silent",
+                                      "headline":  "CARBON SPEC",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2269,
+                      "version":  2
+                  },
+                  {
+                      "id":  "street_roller_pro",
+                      "name":  "Street Roller Pro",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/street_roller_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/street_roller_pro.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA",
+                                      "secondary":  "#131722",
+                                      "badge":  "Smooth Cut • Silent",
+                                      "headline":  "STREET ROLLER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2246,
+                      "version":  2
+                  },
+                  {
+                      "id":  "headlight_glow_intro",
+                      "name":  "Headlight Glow Intro",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/headlight_glow_intro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/headlight_glow_intro.json",
+                      "preview":  {
+                                      "accent":  "#FACC15",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Glow Intro • Silent",
+                                      "headline":  "IGNITION",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2239,
+                      "version":  2
+                  },
+                  {
+                      "id":  "supercar_spec_reel",
+                      "name":  "Supercar Spec Reel",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/supercar_spec_reel.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/supercar_spec_reel.json",
+                      "preview":  {
+                                      "accent":  "#EF4444",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Spec Card • Silent",
+                                      "headline":  "0 TO 100",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2221,
+                      "version":  2
+                  },
+                  {
+                      "id":  "drift_apex_zoom",
+                      "name":  "Drift Apex Zoom",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/drift_apex_zoom.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/drift_apex_zoom.json",
+                      "preview":  {
+                                      "accent":  "#22D3EE",
+                                      "secondary":  "#0B1120",
+                                      "badge":  "Zoom Cuts • Silent",
+                                      "headline":  "APEX LINE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2212,
+                      "version":  2
+                  },
+                  {
+                      "id":  "matte_stealth_edit",
+                      "name":  "Matte Stealth Edit",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/matte_stealth_edit.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/matte_stealth_edit.json",
+                      "preview":  {
+                                      "accent":  "#64748B",
+                                      "secondary":  "#020617",
+                                      "badge":  "Letterbox • Silent",
+                                      "headline":  "STEALTH MODE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2239,
+                      "version":  2
+                  },
+                  {
+                      "id":  "track_day_highlight",
+                      "name":  "Track Day Highlight",
+                      "category":  "video_templates",
+                      "subCategory":  "Car \u0026 Velocity Edits",
+                      "file":  "video_templates/items/track_day_highlight.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/track_day_highlight.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "secondary":  "#18181B",
+                                      "badge":  "Montage • Silent",
+                                      "headline":  "TRACK DAY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2227,
+                      "version":  2
+                  },
+                  {
+                      "id":  "golden_hour_cinema",
+                      "name":  "Golden Hour Cinema",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/golden_hour_cinema.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/golden_hour_cinema.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B",
+                                      "secondary":  "#451A03",
+                                      "badge":  "Film 2.35 • Silent",
+                                      "headline":  "GOLDEN HOUR",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2242,
+                      "version":  2
+                  },
+                  {
+                      "id":  "alpine_horizon_pan",
+                      "name":  "Alpine Horizon Pan",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/alpine_horizon_pan.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/alpine_horizon_pan.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#0C4A6E",
+                                      "badge":  "Smooth Pan • Silent",
+                                      "headline":  "HIGH ALTITUDE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "desert_dunes_film",
+                      "name":  "Desert Dunes Film",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/desert_dunes_film.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/desert_dunes_film.json",
+                      "preview":  {
+                                      "accent":  "#D97706",
+                                      "secondary":  "#292524",
+                                      "badge":  "35mm Film • Silent",
+                                      "headline":  "DESERT WIND",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2229,
+                      "version":  2
+                  },
+                  {
+                      "id":  "coastal_breeze_reel",
+                      "name":  "Coastal Breeze Reel",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/coastal_breeze_reel.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/coastal_breeze_reel.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#164E63",
+                                      "badge":  "Teal Grade • Silent",
+                                      "headline":  "OCEAN AIR",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "emerald_forest_walk",
+                      "name":  "Emerald Forest Walk",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/emerald_forest_walk.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/emerald_forest_walk.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#064E3B",
+                                      "badge":  "Forest LUT • Silent",
+                                      "headline":  "INTO THE WOODS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2237,
+                      "version":  2
+                  },
+                  {
+                      "id":  "sunset_postcard_story",
+                      "name":  "Sunset Postcard Story",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/sunset_postcard_story.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/sunset_postcard_story.json",
+                      "preview":  {
+                                      "accent":  "#FB7185",
+                                      "secondary":  "#4C0519",
+                                      "badge":  "Warm Glow • Silent",
+                                      "headline":  "POSTCARD",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2237,
+                      "version":  2
+                  },
+                  {
+                      "id":  "city_skyline_twilight",
+                      "name":  "City Skyline Twilight",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/city_skyline_twilight.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/city_skyline_twilight.json",
+                      "preview":  {
+                                      "accent":  "#818CF8",
+                                      "secondary":  "#1E1B4B",
+                                      "badge":  "Twilight • Silent",
+                                      "headline":  "SKYLINE DUSK",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "vintage_passport_diary",
+                      "name":  "Vintage Passport Diary",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/vintage_passport_diary.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/vintage_passport_diary.json",
+                      "preview":  {
+                                      "accent":  "#FBBF24",
+                                      "secondary":  "#3F2E1E",
+                                      "badge":  "70s Film • Silent",
+                                      "headline":  "TRAVEL DIARY",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2247,
+                      "version":  2
+                  },
+                  {
+                      "id":  "monsoon_rain_mood",
+                      "name":  "Monsoon Rain Mood",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/monsoon_rain_mood.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/monsoon_rain_mood.json",
+                      "preview":  {
+                                      "accent":  "#2DD4BF",
+                                      "secondary":  "#042F2E",
+                                      "badge":  "Moody Cut • Silent",
+                                      "headline":  "RAINY DAYS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2235,
+                      "version":  2
+                  },
+                  {
+                      "id":  "roadtrip_chapter_reel",
+                      "name":  "Roadtrip Chapter Reel",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/roadtrip_chapter_reel.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/roadtrip_chapter_reel.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "secondary":  "#1C1917",
+                                      "badge":  "Chapters • Silent",
+                                      "headline":  "CHAPTER 01",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2243,
+                      "version":  2
+                  },
+                  {
+                      "id":  "minimal_widescreen_vlog",
+                      "name":  "Minimal Widescreen Vlog",
+                      "category":  "video_templates",
+                      "subCategory":  "Cinematic Travel \u0026 Reels",
+                      "file":  "video_templates/items/minimal_widescreen_vlog.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/minimal_widescreen_vlog.json",
+                      "preview":  {
+                                      "accent":  "#E2E8F0",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "16:9 Film • Silent",
+                                      "headline":  "WIDESCREEN",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2246,
+                      "version":  2
+                  },
+                  {
+                      "id":  "obsidian_device_launch",
+                      "name":  "Obsidian Device Launch",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/obsidian_device_launch.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/obsidian_device_launch.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Flagship • Silent",
+                                      "headline":  "NEXT GEN",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2235,
+                      "version":  2
+                  },
+                  {
+                      "id":  "indigo_violet_unbox",
+                      "name":  "Indigo Violet Unbox",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/indigo_violet_unbox.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/indigo_violet_unbox.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "secondary":  "#131722",
+                                      "badge":  "Clean UI • Silent",
+                                      "headline":  "UNBOXING",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2227,
+                      "version":  2
+                  },
+                  {
+                      "id":  "minimal_spec_sheet",
+                      "name":  "Minimal Spec Sheet",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/minimal_spec_sheet.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/minimal_spec_sheet.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Specs • Silent",
+                                      "headline":  "KEY SPECS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2215,
+                      "version":  2
+                  },
+                  {
+                      "id":  "neon_cyber_gadget",
+                      "name":  "Neon Cyber Gadget",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/neon_cyber_gadget.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/neon_cyber_gadget.json",
+                      "preview":  {
+                                      "accent":  "#C084FC",
+                                      "secondary":  "#090D16",
+                                      "badge":  "Cyber Glow • Silent",
+                                      "headline":  "PRO GEAR",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2233,
+                      "version":  2
+                  },
+                  {
+                      "id":  "studio_watch_macro",
+                      "name":  "Studio Watch Macro",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/studio_watch_macro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/studio_watch_macro.json",
+                      "preview":  {
+                                      "accent":  "#E2E8F0",
+                                      "secondary":  "#020617",
+                                      "badge":  "Macro • Silent",
+                                      "headline":  "PRECISION",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2218,
+                      "version":  2
+                  },
+                  {
+                      "id":  "app_ui_showcase",
+                      "name":  "App UI Showcase",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/app_ui_showcase.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/app_ui_showcase.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "App Demo • Silent",
+                                      "headline":  "NEW UPDATE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2215,
+                      "version":  2
+                  },
+                  {
+                      "id":  "desk_setup_tour",
+                      "name":  "Desk Setup Tour",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/desk_setup_tour.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/desk_setup_tour.json",
+                      "preview":  {
+                                      "accent":  "#818CF8",
+                                      "secondary":  "#111827",
+                                      "badge":  "Workspace • Silent",
+                                      "headline":  "DESK SETUP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2227,
+                      "version":  2
+                  },
+                  {
+                      "id":  "perfume_luxury_drop",
+                      "name":  "Perfume Luxury Drop",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/perfume_luxury_drop.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/perfume_luxury_drop.json",
+                      "preview":  {
+                                      "accent":  "#FDE68A",
+                                      "secondary":  "#1C1917",
+                                      "badge":  "Luxury • Silent",
+                                      "headline":  "SIGNATURE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2227,
+                      "version":  2
+                  },
+                  {
+                      "id":  "sneaker_drop_zoom",
+                      "name":  "Sneaker Drop Zoom",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/sneaker_drop_zoom.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/sneaker_drop_zoom.json",
+                      "preview":  {
+                                      "accent":  "#F43F5E",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Zoom Drop • Silent",
+                                      "headline":  "LIMITED DROP",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2233,
+                      "version":  2
+                  },
+                  {
+                      "id":  "minimal_white_ecommerce",
+                      "name":  "Minimal White Ecommerce",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/minimal_white_ecommerce.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/minimal_white_ecommerce.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Clean Ad • Silent",
+                                      "headline":  "SHOP NOW",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2236,
+                      "version":  2
+                  },
+                  {
+                      "id":  "dark_hardware_teaser",
+                      "name":  "Dark Hardware Teaser",
+                      "category":  "video_templates",
+                      "subCategory":  "Tech \u0026 Product Reveal",
+                      "file":  "video_templates/items/dark_hardware_teaser.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/dark_hardware_teaser.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#030712",
+                                      "badge":  "Teaser • Silent",
+                                      "headline":  "COMING SOON",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2233,
+                      "version":  2
+                  },
+                  {
+                      "id":  "urdu_nastaliq_midnight",
+                      "name":  "Urdu Nastaliq Midnight",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/urdu_nastaliq_midnight.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/urdu_nastaliq_midnight.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Urdu RTL • Silent",
+                                      "headline":  "خاموشی میں سکون",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2319,
+                      "version":  2
+                  },
+                  {
+                      "id":  "urdu_gold_shayari",
+                      "name":  "Urdu Gold Shayari",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/urdu_gold_shayari.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/urdu_gold_shayari.json",
+                      "preview":  {
+                                      "accent":  "#FACC15",
+                                      "secondary":  "#1C1917",
+                                      "badge":  "Shayari • Silent",
+                                      "headline":  "سنہری الفاظ",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2275,
+                      "version":  2
+                  },
+                  {
+                      "id":  "hindi_devanagari_bold",
+                      "name":  "Hindi Devanagari Bold",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/hindi_devanagari_bold.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/hindi_devanagari_bold.json",
+                      "preview":  {
+                                      "accent":  "#F97316",
+                                      "secondary":  "#18181B",
+                                      "badge":  "Hindi • Silent",
+                                      "headline":  "आगे बढ़ते रहो",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2336,
+                      "version":  2
+                  },
+                  {
+                      "id":  "hindi_minimal_suvichar",
+                      "name":  "Hindi Minimal Suvichar",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/hindi_minimal_suvichar.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/hindi_minimal_suvichar.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Suvichar • Silent",
+                                      "headline":  "सुविचार",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2288,
+                      "version":  2
+                  },
+                  {
+                      "id":  "islamic_emerald_reminder",
+                      "name":  "Islamic Emerald Reminder",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/islamic_emerald_reminder.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/islamic_emerald_reminder.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#022C22",
+                                      "badge":  "Reminder • Silent",
+                                      "headline":  "صبر اور شکر",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2292,
+                      "version":  2
+                  },
+                  {
+                      "id":  "obsidian_wisdom_card",
+                      "name":  "Obsidian Wisdom Card",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/obsidian_wisdom_card.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/obsidian_wisdom_card.json",
+                      "preview":  {
+                                      "accent":  "#E2E8F0",
+                                      "secondary":  "#090D16",
+                                      "badge":  "Minimal • Silent",
+                                      "headline":  "STAY CONSISTENT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2278,
+                      "version":  2
+                  },
+                  {
+                      "id":  "parchment_poetry_scroll",
+                      "name":  "Parchment Poetry Scroll",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/parchment_poetry_scroll.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/parchment_poetry_scroll.json",
+                      "preview":  {
+                                      "accent":  "#FDE68A",
+                                      "secondary":  "#292524",
+                                      "badge":  "Poetry • Silent",
+                                      "headline":  "QUIET MIND",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2262,
+                      "version":  2
+                  },
+                  {
+                      "id":  "indigo_focus_mantra",
+                      "name":  "Indigo Focus Mantra",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/indigo_focus_mantra.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/indigo_focus_mantra.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#131722",
+                                      "badge":  "Status • Silent",
+                                      "headline":  "DEEP WORK",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2251,
+                      "version":  2
+                  },
+                  {
+                      "id":  "bw_editorial_quote",
+                      "name":  "B\u0026W Editorial Quote",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/bw_editorial_quote.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/bw_editorial_quote.json",
+                      "preview":  {
+                                      "accent":  "#F8FAFC",
+                                      "secondary":  "#09090B",
+                                      "badge":  "Mono • Silent",
+                                      "headline":  "LESS IS MORE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2258,
+                      "version":  2
+                  },
+                  {
+                      "id":  "urdu_minimal_status",
+                      "name":  "Urdu Minimal Status",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/urdu_minimal_status.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/urdu_minimal_status.json",
+                      "preview":  {
+                                      "accent":  "#C4B5FD",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Urdu Status • Silent",
+                                      "headline":  "وقت بدل جاتا ہے",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2309,
+                      "version":  2
+                  },
+                  {
+                      "id":  "hindi_calm_reflection",
+                      "name":  "Hindi Calm Reflection",
+                      "category":  "video_templates",
+                      "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+                      "file":  "video_templates/items/hindi_calm_reflection.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/hindi_calm_reflection.json",
+                      "preview":  {
+                                      "accent":  "#818CF8",
+                                      "secondary":  "#1E1B4B",
+                                      "badge":  "Calm • Silent",
+                                      "headline":  "शांति और धैर्य",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2331,
+                      "version":  2
+                  },
+                  {
+                      "id":  "split_wipe_compare",
+                      "name":  "Split Wipe Compare",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/split_wipe_compare.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/split_wipe_compare.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Wipe Reveal • Silent",
+                                      "headline":  "BEFORE / AFTER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2251,
+                      "version":  2
+                  },
+                  {
+                      "id":  "color_grade_reveal",
+                      "name":  "Color Grade Reveal",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/color_grade_reveal.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/color_grade_reveal.json",
+                      "preview":  {
+                                      "accent":  "#06B6D4",
+                                      "secondary":  "#0F172A",
+                                      "badge":  "Grade Split • Silent",
+                                      "headline":  "RAW TO PRO",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2238,
+                      "version":  2
+                  },
+                  {
+                      "id":  "room_makeover_flip",
+                      "name":  "Room Makeover Flip",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/room_makeover_flip.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/room_makeover_flip.json",
+                      "preview":  {
+                                      "accent":  "#F59E0B",
+                                      "secondary":  "#1C1917",
+                                      "badge":  "Transform • Silent",
+                                      "headline":  "MAKEOVER",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2241,
+                      "version":  2
+                  },
+                  {
+                      "id":  "car_detailing_shine",
+                      "name":  "Car Detailing Shine",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/car_detailing_shine.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/car_detailing_shine.json",
+                      "preview":  {
+                                      "accent":  "#6366F1",
+                                      "secondary":  "#090D16",
+                                      "badge":  "Gloss Wipe • Silent",
+                                      "headline":  "DETAILING PRO",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2245,
+                      "version":  2
+                  },
+                  {
+                      "id":  "photo_retouch_curtain",
+                      "name":  "Photo Retouch Curtain",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/photo_retouch_curtain.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/photo_retouch_curtain.json",
+                      "preview":  {
+                                      "accent":  "#A78BFA",
+                                      "secondary":  "#131722",
+                                      "badge":  "Curtain • Silent",
+                                      "headline":  "RETOUCH",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2230,
+                      "version":  2
+                  },
+                  {
+                      "id":  "sketch_to_final_art",
+                      "name":  "Sketch To Final Art",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/sketch_to_final_art.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/sketch_to_final_art.json",
+                      "preview":  {
+                                      "accent":  "#EC4899",
+                                      "secondary":  "#1E1B4B",
+                                      "badge":  "Art Reveal • Silent",
+                                      "headline":  "PROCESS",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2230,
+                      "version":  2
+                  },
+                  {
+                      "id":  "day_to_night_transition",
+                      "name":  "Day To Night Transition",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/day_to_night_transition.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/day_to_night_transition.json",
+                      "preview":  {
+                                      "accent":  "#38BDF8",
+                                      "secondary":  "#020617",
+                                      "badge":  "Light Shift • Silent",
+                                      "headline":  "DAY TO NIGHT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2267,
+                      "version":  2
+                  },
+                  {
+                      "id":  "recipe_prep_to_plate",
+                      "name":  "Recipe Prep To Plate",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/recipe_prep_to_plate.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/recipe_prep_to_plate.json",
+                      "preview":  {
+                                      "accent":  "#FB923C",
+                                      "secondary":  "#292524",
+                                      "badge":  "Food Split • Silent",
+                                      "headline":  "READY TO SERVE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2262,
+                      "version":  2
+                  },
+                  {
+                      "id":  "restoration_clean_wipe",
+                      "name":  "Restoration Clean Wipe",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/restoration_clean_wipe.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/restoration_clean_wipe.json",
+                      "preview":  {
+                                      "accent":  "#10B981",
+                                      "secondary":  "#064E3B",
+                                      "badge":  "Clean Wipe • Silent",
+                                      "headline":  "RESTORED",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2238,
+                      "version":  2
+                  },
+                  {
+                      "id":  "setup_upgrade_compare",
+                      "name":  "Setup Upgrade Compare",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/setup_upgrade_compare.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/setup_upgrade_compare.json",
+                      "preview":  {
+                                      "accent":  "#8B5CF6",
+                                      "secondary":  "#0B0E14",
+                                      "badge":  "Compare • Silent",
+                                      "headline":  "UPGRADE",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2232,
+                      "version":  2
+                  },
+                  {
+                      "id":  "landscape_season_shift",
+                      "name":  "Landscape Season Shift",
+                      "category":  "video_templates",
+                      "subCategory":  "Before / After \u0026 Showcase",
+                      "file":  "video_templates/items/landscape_season_shift.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/video_templates/items/landscape_season_shift.json",
+                      "preview":  {
+                                      "accent":  "#2DD4BF",
+                                      "secondary":  "#042F2E",
+                                      "badge":  "Nature Split • Silent",
+                                      "headline":  "SEASON SHIFT",
+                                      "isSilent":  true
+                                  },
+                      "sizeBytes":  2248,
+                      "version":  2
                   }
               ]
 }

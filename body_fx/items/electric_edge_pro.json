@@ -1,0 +1,25 @@
+{
+    "id":  "electric_edge_pro",
+    "name":  "Electric Edge",
+    "category":  "body_fx",
+    "effectType":  "electric_outline",
+    "baseEffect":  "bfx_electric_aura",
+    "primaryColor":  "#38BDF8",
+    "secondaryColor":  "#818CF8",
+    "primaryHex":  "#38BDF8",
+    "secondaryHex":  "#818CF8",
+    "edgeWidth":  4,
+    "thickness":  4,
+    "glowRadius":  15,
+    "glow":  0.85,
+    "offsetX":  0,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#38BDF8",
+                            "#818CF8"
+                        ],
+    "icon":  "bolt",
+    "subCategory":  "Outline"
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "film_burn_pro",
+    "name":  "Film Burn",
+    "ffmpegXfade":  "hblur",
+    "defaultDurationSec":  0.55,
+    "motionBlur":  0.45,
+    "subCategory":  "Basic"
+}

@@ -1,0 +1,8 @@
+{
+    "id":  "rgb_split_cut",
+    "name":  "RGB Split Cut",
+    "ffmpegXfade":  "hlslice",
+    "defaultDurationSec":  0.38,
+    "motionBlur":  0.45,
+    "subCategory":  "Glitch"
+}

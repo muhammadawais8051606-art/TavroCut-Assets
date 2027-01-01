@@ -1,0 +1,19 @@
+{
+    "id":  "elastic_pop_out_pro",
+    "name":  "Elastic Pop Out",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  400,
+    "durationSec":  0.4,
+    "curve":  "easeInBack",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  0.25,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

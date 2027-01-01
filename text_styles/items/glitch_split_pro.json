@@ -1,0 +1,12 @@
+{
+    "id":  "glitch_split_pro",
+    "name":  "Glitch Split",
+    "textColor":  "#FFFFFF",
+    "isBold":  true,
+    "fontFamily":  "Bebas Neue",
+    "subCategory":  "Neon",
+    "strokeColor":  "#EC4899",
+    "strokeWidth":  3,
+    "glowColor":  "#06B6D4",
+    "glowRadius":  14
+}

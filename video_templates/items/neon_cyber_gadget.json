@@ -1,0 +1,57 @@
+{
+    "id":  "neon_cyber_gadget",
+    "title":  "Neon Cyber Gadget",
+    "name":  "Neon Cyber Gadget",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Cyberpunk edge glow reveal for gaming gear \u0026 peripherals",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.1,
+                            "targetCutSec":  2.1,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoomin",
+                        "smoothright"
+                    ],
+    "filter_preset":  {
+                          "id":  "cyberpunk_neon",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "chromatic_split"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "PRO GEAR",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.1,
+                          "text":  "PRO GEAR"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#C084FC",
+                          "secondaryColor":  "#090D16",
+                          "motionType":  "zoomin",
+                          "sampleHeadline":  "PRO GEAR",
+                          "badgeText":  "Cyber Glow • Silent"
+                      }
+}

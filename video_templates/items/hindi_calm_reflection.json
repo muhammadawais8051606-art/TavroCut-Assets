@@ -1,0 +1,57 @@
+{
+    "id":  "hindi_calm_reflection",
+    "title":  "Hindi Calm Reflection",
+    "name":  "Hindi Calm Reflection",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Serene twilight tone for Hindi reflection reels",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.9,
+                            "targetCutSec":  3.9,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "soft_pastel",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "dreamy_bloom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "शांति और धैर्य",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.9,
+                          "text":  "शांति और धैर्य"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#818CF8",
+                          "secondaryColor":  "#1E1B4B",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "शांति और धैर्य",
+                          "badgeText":  "Calm • Silent"
+                      }
+}

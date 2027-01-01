@@ -1,0 +1,57 @@
+{
+    "id":  "desk_setup_tour",
+    "title":  "Desk Setup Tour",
+    "name":  "Desk Setup Tour",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Smooth pan-and-cut desk setup showcase with moody tones",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.7,
+                            "targetCutSec":  2.7,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "smoothleft",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "halation_glow"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "DESK SETUP",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.7,
+                          "text":  "DESK SETUP"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#818CF8",
+                          "secondaryColor":  "#111827",
+                          "motionType":  "smoothleft",
+                          "sampleHeadline":  "DESK SETUP",
+                          "badgeText":  "Workspace • Silent"
+                      }
+}

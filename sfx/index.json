@@ -1,8 +1,8 @@
 {
     "category":  "sfx",
-    "version":  1,
-    "updatedAt":  "2026-12-31T11:10:00Z",
-    "count":  24,
+    "version":  2,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  44,
     "subCategories":  [
                           "Transitions \u0026 Whoosh",
                           "UI \u0026 Pop",
@@ -369,6 +369,326 @@
                                       "sampleRate":  22050
                                   },
                       "version":  1
+                  },
+                  {
+                      "id":  "fast_whoosh_pro",
+                      "name":  "Fast Whoosh",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  550,
+                      "file":  "sfx/Fast_Whoosh.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Fast_Whoosh.wav",
+                      "size_bytes":  48554,
+                      "sizeBytes":  48554,
+                      "preview":  {
+                                      "durationSec":  0.55,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "deep_swoosh_pro",
+                      "name":  "Deep Swoosh",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  950,
+                      "file":  "sfx/Deep_Swoosh.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Deep_Swoosh.wav",
+                      "size_bytes":  83834,
+                      "sizeBytes":  83834,
+                      "preview":  {
+                                      "durationSec":  0.95,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "whip_pan_air",
+                      "name":  "Whip Pan Air",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  420,
+                      "file":  "sfx/Whip_Pan_Air.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Whip_Pan_Air.wav",
+                      "size_bytes":  37088,
+                      "sizeBytes":  37088,
+                      "preview":  {
+                                      "durationSec":  0.42,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "reverse_swoosh",
+                      "name":  "Reverse Swoosh",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  850,
+                      "file":  "sfx/Reverse_Swoosh.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Reverse_Swoosh.wav",
+                      "size_bytes":  75014,
+                      "sizeBytes":  75014,
+                      "preview":  {
+                                      "durationSec":  0.85,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "wind_sweep",
+                      "name":  "Wind Sweep",
+                      "category":  "sfx",
+                      "subCategory":  "Transitions \u0026 Whoosh",
+                      "duration_ms":  1200,
+                      "file":  "sfx/Wind_Sweep.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Wind_Sweep.wav",
+                      "size_bytes":  105884,
+                      "sizeBytes":  105884,
+                      "preview":  {
+                                      "durationSec":  1.2,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "sub_bass_drop_pro",
+                      "name":  "Sub Bass Drop",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  1400,
+                      "file":  "sfx/Sub_Bass_Drop.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Sub_Bass_Drop.wav",
+                      "size_bytes":  123522,
+                      "sizeBytes":  123522,
+                      "preview":  {
+                                      "durationSec":  1.4,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "cinema_boom_pro",
+                      "name":  "Cinema Boom",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  1600,
+                      "file":  "sfx/Cinema_Boom.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Cinema_Boom.wav",
+                      "size_bytes":  141164,
+                      "sizeBytes":  141164,
+                      "preview":  {
+                                      "durationSec":  1.6,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "tension_riser_short",
+                      "name":  "Tension Riser Short",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  1500,
+                      "file":  "sfx/Tension_Riser_Short.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Tension_Riser_Short.wav",
+                      "size_bytes":  132344,
+                      "sizeBytes":  132344,
+                      "preview":  {
+                                      "durationSec":  1.5,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "punch_hit_pro",
+                      "name":  "Punch Hit",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  380,
+                      "file":  "sfx/Punch_Hit_Pro.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Punch_Hit_Pro.wav",
+                      "size_bytes":  33560,
+                      "sizeBytes":  33560,
+                      "preview":  {
+                                      "durationSec":  0.38,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "flash_impact_pro",
+                      "name":  "Flash Impact",
+                      "category":  "sfx",
+                      "subCategory":  "Impacts \u0026 Hits",
+                      "duration_ms":  650,
+                      "file":  "sfx/Flash_Impact.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Flash_Impact.wav",
+                      "size_bytes":  57374,
+                      "sizeBytes":  57374,
+                      "preview":  {
+                                      "durationSec":  0.65,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "pop_bubble_pro",
+                      "name":  "Pop Bubble",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  220,
+                      "file":  "sfx/Pop_Bubble.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Pop_Bubble.wav",
+                      "size_bytes":  19448,
+                      "sizeBytes":  19448,
+                      "preview":  {
+                                      "durationSec":  0.22,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "soft_click_pro",
+                      "name":  "Soft Click",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  200,
+                      "file":  "sfx/Soft_Click.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Soft_Click.wav",
+                      "size_bytes":  17684,
+                      "sizeBytes":  17684,
+                      "preview":  {
+                                      "durationSec":  0.2,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "typewriter_key_pro",
+                      "name":  "Typewriter Key",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  200,
+                      "file":  "sfx/Typewriter_Key.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Typewriter_Key.wav",
+                      "size_bytes":  17684,
+                      "sizeBytes":  17684,
+                      "preview":  {
+                                      "durationSec":  0.2,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "mechanical_tick",
+                      "name":  "Mechanical Tick",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  200,
+                      "file":  "sfx/Mechanical_Tick.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Mechanical_Tick.wav",
+                      "size_bytes":  17684,
+                      "sizeBytes":  17684,
+                      "preview":  {
+                                      "durationSec":  0.2,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "swipe_snap",
+                      "name":  "Swipe Snap",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  260,
+                      "file":  "sfx/Swipe_Snap.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Swipe_Snap.wav",
+                      "size_bytes":  22976,
+                      "sizeBytes":  22976,
+                      "preview":  {
+                                      "durationSec":  0.26,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "notification_chime",
+                      "name":  "Notification Chime",
+                      "category":  "sfx",
+                      "subCategory":  "UI \u0026 Pop",
+                      "duration_ms":  650,
+                      "file":  "sfx/Notification_Chime.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Notification_Chime.wav",
+                      "size_bytes":  57374,
+                      "sizeBytes":  57374,
+                      "preview":  {
+                                      "durationSec":  0.65,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "digital_glitch_zap",
+                      "name":  "Digital Glitch Zap",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  520,
+                      "file":  "sfx/Digital_Glitch_Zap.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Digital_Glitch_Zap.wav",
+                      "size_bytes":  45908,
+                      "sizeBytes":  45908,
+                      "preview":  {
+                                      "durationSec":  0.52,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "static_burst",
+                      "name":  "Static Burst",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  450,
+                      "file":  "sfx/Static_Burst.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Static_Burst.wav",
+                      "size_bytes":  39734,
+                      "sizeBytes":  39734,
+                      "preview":  {
+                                      "durationSec":  0.45,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "camera_shutter_pro",
+                      "name":  "Camera Shutter",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  280,
+                      "file":  "sfx/Camera_Shutter_Pro.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Camera_Shutter_Pro.wav",
+                      "size_bytes":  24740,
+                      "sizeBytes":  24740,
+                      "preview":  {
+                                      "durationSec":  0.28,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
+                  },
+                  {
+                      "id":  "film_projector_click",
+                      "name":  "Film Projector Click",
+                      "category":  "sfx",
+                      "subCategory":  "Camera \u0026 Editing",
+                      "duration_ms":  750,
+                      "file":  "sfx/Film_Projector_Click.wav",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/sfx/Film_Projector_Click.wav",
+                      "size_bytes":  66194,
+                      "sizeBytes":  66194,
+                      "preview":  {
+                                      "durationSec":  0.75,
+                                      "sampleRate":  44100
+                                  },
+                      "version":  2
                   }
               ]
 }

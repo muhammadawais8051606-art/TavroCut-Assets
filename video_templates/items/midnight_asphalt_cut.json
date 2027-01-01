@@ -1,0 +1,57 @@
+{
+    "id":  "midnight_asphalt_cut",
+    "title":  "Midnight Asphalt Cut",
+    "name":  "Midnight Asphalt Cut",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Moody dark asphalt look with tight whip transitions",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2,
+                            "targetCutSec":  2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "smoothright",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "moody_obsidian",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "MIDNIGHT RUN",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2,
+                          "text":  "MIDNIGHT RUN"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#090D16",
+                          "motionType":  "smoothright",
+                          "sampleHeadline":  "MIDNIGHT RUN",
+                          "badgeText":  "Whip Cuts • Silent"
+                      }
+}

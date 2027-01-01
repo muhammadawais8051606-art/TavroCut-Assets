@@ -1,0 +1,57 @@
+{
+    "id":  "hindi_devanagari_bold",
+    "title":  "Hindi Devanagari Bold",
+    "name":  "Hindi Devanagari Bold",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Bold Devanagari motivational quote card with clean fades",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "smoothup"
+                    ],
+    "filter_preset":  {
+                          "id":  "sunset_glow",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "आगे बढ़ते रहो",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.6,
+                          "text":  "आगे बढ़ते रहो"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F97316",
+                          "secondaryColor":  "#18181B",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "आगे बढ़ते रहो",
+                          "badgeText":  "Hindi • Silent"
+                      }
+}

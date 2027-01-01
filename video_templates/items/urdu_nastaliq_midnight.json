@@ -1,0 +1,57 @@
+{
+    "id":  "urdu_nastaliq_midnight",
+    "title":  "Urdu Nastaliq Midnight",
+    "name":  "Urdu Nastaliq Midnight",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Elegant midnight navy card tuned for Urdu Nastaliq poetry",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.8,
+                            "targetCutSec":  3.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "خاموشی میں سکون",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.8,
+                          "text":  "خاموشی میں سکون"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#A78BFA",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "خاموشی میں سکون",
+                          "badgeText":  "Urdu RTL • Silent"
+                      }
+}

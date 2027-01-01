@@ -1,0 +1,57 @@
+{
+    "id":  "city_skyline_twilight",
+    "title":  "City Skyline Twilight",
+    "name":  "City Skyline Twilight",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Indigo dusk cityscapes with sleek wipe transitions",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.9,
+                            "targetCutSec":  2.9,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipeleft",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "SKYLINE DUSK",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.9,
+                          "text":  "SKYLINE DUSK"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#818CF8",
+                          "secondaryColor":  "#1E1B4B",
+                          "motionType":  "wipeleft",
+                          "sampleHeadline":  "SKYLINE DUSK",
+                          "badgeText":  "Twilight • Silent"
+                      }
+}

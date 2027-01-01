@@ -1,0 +1,12 @@
+{
+    "id":  "warm_amber_bold",
+    "name":  "Warm Amber Bold",
+    "textColor":  "#FBBF24",
+    "isBold":  true,
+    "fontFamily":  "Oswald",
+    "subCategory":  "Bold",
+    "strokeColor":  "#451A03",
+    "strokeWidth":  4,
+    "glowColor":  "#F59E0B",
+    "glowRadius":  10
+}

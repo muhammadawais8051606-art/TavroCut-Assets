@@ -1,0 +1,10 @@
+{
+    "id":  "film_grain_35mm",
+    "name":  "Film Grain 35mm",
+    "params":  {
+                   "contrast":  1.06,
+                   "grain":  0.42,
+                   "warmth":  0.12
+               },
+    "subCategory":  "Retro"
+}

@@ -1,0 +1,10 @@
+{
+    "id":  "soft_focus_mist",
+    "name":  "Soft Focus Mist",
+    "params":  {
+                   "blur":  0.24,
+                   "warmth":  0.08,
+                   "bloom":  0.4
+               },
+    "subCategory":  "Trending"
+}

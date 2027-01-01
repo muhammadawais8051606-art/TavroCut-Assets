@@ -1,0 +1,8 @@
+{
+    "id":  "radial_sweep_pro",
+    "name":  "Radial Sweep",
+    "ffmpegXfade":  "radial",
+    "defaultDurationSec":  0.55,
+    "motionBlur":  0.45,
+    "subCategory":  "Wipe"
+}

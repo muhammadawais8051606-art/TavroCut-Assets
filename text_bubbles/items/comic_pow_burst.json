@@ -1,0 +1,9 @@
+{
+    "id":  "comic_pow_burst",
+    "name":  "Comic Pow Burst",
+    "shape":  "burst",
+    "fillColor":  "#F97316",
+    "strokeColor":  "#0B0E14",
+    "textColor":  "#FFFFFF",
+    "subCategory":  "Comic"
+}

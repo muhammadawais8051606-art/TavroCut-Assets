@@ -1,0 +1,19 @@
+{
+    "id":  "kinetic_breathe_loop",
+    "name":  "Kinetic Breathe",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  2000,
+    "durationSec":  2,
+    "curve":  "easeInOutSine",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.97,
+    "scale_to":  1.04,
+    "rotation_deg":  1.5,
+    "opacity_from":  1,
+    "opacity_to":  1,
+    "frequency":  1.2,
+    "amplitude":  5
+}

@@ -1,0 +1,25 @@
+{
+    "id":  "neon_aura_pro",
+    "name":  "Neon Aura",
+    "category":  "body_fx",
+    "effectType":  "subject_aura",
+    "baseEffect":  "bfx_electric_aura",
+    "primaryColor":  "#8B5CF6",
+    "secondaryColor":  "#6366F1",
+    "primaryHex":  "#8B5CF6",
+    "secondaryHex":  "#6366F1",
+    "edgeWidth":  3.5,
+    "thickness":  3.5,
+    "glowRadius":  18,
+    "glow":  0.85,
+    "offsetX":  0,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#8B5CF6",
+                            "#6366F1"
+                        ],
+    "icon":  "auto_awesome",
+    "subCategory":  "Glow \u0026 Aura"
+}

@@ -1,0 +1,12 @@
+{
+    "id":  "glow_outline_pro",
+    "name":  "Glow Outline",
+    "textColor":  "#FFFFFF",
+    "isBold":  true,
+    "fontFamily":  "Poppins",
+    "subCategory":  "Neon",
+    "strokeColor":  "#8B5CF6",
+    "strokeWidth":  3.5,
+    "glowColor":  "#A78BFA",
+    "glowRadius":  16
+}

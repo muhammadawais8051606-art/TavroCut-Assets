@@ -1,0 +1,57 @@
+{
+    "id":  "restoration_clean_wipe",
+    "title":  "Restoration Clean Wipe",
+    "name":  "Restoration Clean Wipe",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Satisfying restoration wipe with crisp clarity finish",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.9,
+                            "targetCutSec":  2.9,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wiperight",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "studio_crisp",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "RESTORED",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.9,
+                          "text":  "RESTORED"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#10B981",
+                          "secondaryColor":  "#064E3B",
+                          "motionType":  "wiperight",
+                          "sampleHeadline":  "RESTORED",
+                          "badgeText":  "Clean Wipe • Silent"
+                      }
+}

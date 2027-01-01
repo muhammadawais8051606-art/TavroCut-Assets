@@ -1,0 +1,10 @@
+{
+    "id":  "obsidian_pill_pro",
+    "name":  "Obsidian Pill",
+    "textColor":  "#F8FAFC",
+    "isBold":  true,
+    "fontFamily":  "Inter",
+    "subCategory":  "Badge",
+    "backgroundColor":  "#0B0E14",
+    "backgroundStyle":  "pill"
+}

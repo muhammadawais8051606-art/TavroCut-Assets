@@ -1,0 +1,57 @@
+{
+    "id":  "golden_hour_cinema",
+    "title":  "Golden Hour Cinema",
+    "name":  "Golden Hour Cinema",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Warm golden film letterbox with slow poetic dissolves",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_golden_film",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "halation_glow"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "GOLDEN HOUR",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.6,
+                          "text":  "GOLDEN HOUR"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F59E0B",
+                          "secondaryColor":  "#451A03",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "GOLDEN HOUR",
+                          "badgeText":  "Film 2.35 • Silent"
+                      }
+}

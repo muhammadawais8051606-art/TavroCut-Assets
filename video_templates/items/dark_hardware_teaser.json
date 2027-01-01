@@ -1,0 +1,57 @@
+{
+    "id":  "dark_hardware_teaser",
+    "title":  "Dark Hardware Teaser",
+    "name":  "Dark Hardware Teaser",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Suspenseful dark teaser cuts with sleek fade-to-black",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "16:9",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.3,
+                            "targetCutSec":  2.3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fadeblack",
+                        "zoomin"
+                    ],
+    "filter_preset":  {
+                          "id":  "moody_obsidian",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "COMING SOON",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.3,
+                          "text":  "COMING SOON"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#8B5CF6",
+                          "secondaryColor":  "#030712",
+                          "motionType":  "fadeblack",
+                          "sampleHeadline":  "COMING SOON",
+                          "badgeText":  "Teaser • Silent"
+                      }
+}

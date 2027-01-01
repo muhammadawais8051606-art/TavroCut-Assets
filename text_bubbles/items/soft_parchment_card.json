@@ -1,0 +1,9 @@
+{
+    "id":  "soft_parchment_card",
+    "name":  "Soft Parchment Card",
+    "shape":  "rounded",
+    "fillColor":  "#FEF3C7",
+    "strokeColor":  "#D97706",
+    "textColor":  "#292524",
+    "subCategory":  "Minimal"
+}

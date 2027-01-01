@@ -1,0 +1,57 @@
+{
+    "id":  "parchment_poetry_scroll",
+    "title":  "Parchment Poetry Scroll",
+    "name":  "Parchment Poetry Scroll",
+    "category":  "quotes_urdu_hindi",
+    "category_label":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "subCategory":  "Minimal Quotes \u0026 Urdu/Hindi Cards",
+    "description":  "Warm vintage parchment look for literary quotes",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.9,
+                            "targetCutSec":  3.9,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fade"
+                    ],
+    "filter_preset":  {
+                          "id":  "vintage_70s",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "film_grain_35mm"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "QUIET MIND",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.9,
+                          "text":  "QUIET MIND"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FDE68A",
+                          "secondaryColor":  "#292524",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "QUIET MIND",
+                          "badgeText":  "Poetry • Silent"
+                      }
+}

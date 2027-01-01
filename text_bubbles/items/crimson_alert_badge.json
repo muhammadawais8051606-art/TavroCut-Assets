@@ -1,0 +1,9 @@
+{
+    "id":  "crimson_alert_badge",
+    "name":  "Crimson Alert Badge",
+    "shape":  "pill",
+    "fillColor":  "#DC2626",
+    "strokeColor":  "#FCA5A5",
+    "textColor":  "#FFFFFF",
+    "subCategory":  "Badge"
+}

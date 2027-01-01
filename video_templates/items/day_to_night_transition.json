@@ -1,0 +1,57 @@
+{
+    "id":  "day_to_night_transition",
+    "title":  "Day To Night Transition",
+    "name":  "Day To Night Transition",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Seamless lighting transformation from daylight to twilight",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.2,
+                            "targetCutSec":  3.2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "indigo_night",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "halation_glow"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "DAY TO NIGHT",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.2,
+                          "text":  "DAY TO NIGHT"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#020617",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "DAY TO NIGHT",
+                          "badgeText":  "Light Shift • Silent"
+                      }
+}

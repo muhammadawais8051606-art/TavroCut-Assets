@@ -1,0 +1,57 @@
+{
+    "id":  "coastal_breeze_reel",
+    "title":  "Coastal Breeze Reel",
+    "name":  "Coastal Breeze Reel",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Teal ocean clarity with airy cross-dissolve pacing",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.2,
+                            "targetCutSec":  3.2,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "smoothright"
+                    ],
+    "filter_preset":  {
+                          "id":  "teal_orange_cinema",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "dreamy_bloom"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "OCEAN AIR",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.2,
+                          "text":  "OCEAN AIR"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#06B6D4",
+                          "secondaryColor":  "#164E63",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "OCEAN AIR",
+                          "badgeText":  "Teal Grade • Silent"
+                      }
+}

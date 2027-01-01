@@ -1,0 +1,57 @@
+{
+    "id":  "alpine_horizon_pan",
+    "title":  "Alpine Horizon Pan",
+    "name":  "Alpine Horizon Pan",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Crisp mountain daylight tone with smooth slide pans",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.4,
+                            "targetCutSec":  3.4,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "smoothleft",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "arctic_cold",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "HIGH ALTITUDE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.4,
+                          "text":  "HIGH ALTITUDE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#38BDF8",
+                          "secondaryColor":  "#0C4A6E",
+                          "motionType":  "smoothleft",
+                          "sampleHeadline":  "HIGH ALTITUDE",
+                          "badgeText":  "Smooth Pan • Silent"
+                      }
+}

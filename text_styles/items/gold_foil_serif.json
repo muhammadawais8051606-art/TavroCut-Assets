@@ -1,0 +1,12 @@
+{
+    "id":  "gold_foil_serif",
+    "name":  "Gold Foil Serif",
+    "textColor":  "#FDE68A",
+    "isBold":  true,
+    "fontFamily":  "Cinzel",
+    "subCategory":  "Clean",
+    "strokeColor":  "#78350F",
+    "strokeWidth":  2.5,
+    "glowColor":  "#F59E0B",
+    "glowRadius":  12
+}

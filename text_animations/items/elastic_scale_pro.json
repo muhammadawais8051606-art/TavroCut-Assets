@@ -1,0 +1,19 @@
+{
+    "id":  "elastic_scale_pro",
+    "name":  "Elastic Scale",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  560,
+    "durationSec":  0.56,
+    "curve":  "elasticOut",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.2,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

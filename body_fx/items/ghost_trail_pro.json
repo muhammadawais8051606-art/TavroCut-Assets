@@ -1,0 +1,25 @@
+{
+    "id":  "ghost_trail_pro",
+    "name":  "Ghost Trail",
+    "category":  "body_fx",
+    "effectType":  "ghost_clone",
+    "baseEffect":  "bfx_shadow_clones",
+    "primaryColor":  "#A78BFA",
+    "secondaryColor":  "#312E81",
+    "primaryHex":  "#A78BFA",
+    "secondaryHex":  "#312E81",
+    "edgeWidth":  2,
+    "thickness":  2,
+    "glowRadius":  10,
+    "glow":  0.85,
+    "offsetX":  16,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#A78BFA",
+                            "#312E81"
+                        ],
+    "icon":  "filter_none",
+    "subCategory":  "Clone \u0026 Ghost"
+}

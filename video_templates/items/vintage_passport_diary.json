@@ -1,0 +1,57 @@
+{
+    "id":  "vintage_passport_diary",
+    "title":  "Vintage Passport Diary",
+    "name":  "Vintage Passport Diary",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Warm 70s travelogue look with soft film frame grain",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.4,
+                            "targetCutSec":  3.4,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "fade",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "vintage_70s",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "film_grain_35mm"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "TRAVEL DIARY",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.4,
+                          "text":  "TRAVEL DIARY"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#FBBF24",
+                          "secondaryColor":  "#3F2E1E",
+                          "motionType":  "fade",
+                          "sampleHeadline":  "TRAVEL DIARY",
+                          "badgeText":  "70s Film • Silent"
+                      }
+}

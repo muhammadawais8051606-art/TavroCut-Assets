@@ -1,0 +1,57 @@
+{
+    "id":  "turbo_speed_ramp",
+    "title":  "Turbo Speed Ramp",
+    "name":  "Turbo Speed Ramp",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Crisp multi-cut speed ramp pacing for rolling car shots",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  1.5,
+                            "targetCutSec":  1.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slideleft",
+                        "zoomin"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_black_car",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "flash_impact"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "TURBO RAMP",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  1.5,
+                          "text":  "TURBO RAMP"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F43F5E",
+                          "secondaryColor":  "#111827",
+                          "motionType":  "slideleft",
+                          "sampleHeadline":  "TURBO RAMP",
+                          "badgeText":  "Fast Cuts • Silent"
+                      }
+}

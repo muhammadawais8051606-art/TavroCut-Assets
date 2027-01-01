@@ -1,0 +1,19 @@
+{
+    "id":  "neon_pulse_pro",
+    "name":  "Neon Pulse",
+    "phase":  "loop",
+    "mode":  "loop",
+    "subCategory":  "Loop",
+    "duration_ms":  1200,
+    "durationSec":  1.2,
+    "curve":  "easeInOutSine",
+    "translate_x":  0,
+    "translate_y":  0,
+    "scale_from":  0.96,
+    "scale_to":  1.06,
+    "rotation_deg":  0,
+    "opacity_from":  0.85,
+    "opacity_to":  1,
+    "frequency":  2,
+    "amplitude":  4
+}

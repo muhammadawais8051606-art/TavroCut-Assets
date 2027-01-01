@@ -1,0 +1,10 @@
+{
+    "id":  "cinema_serif_pro",
+    "name":  "Cinema Serif",
+    "textColor":  "#F8FAFC",
+    "isBold":  true,
+    "fontFamily":  "Playfair Display",
+    "subCategory":  "Clean",
+    "strokeColor":  "#0F172A",
+    "strokeWidth":  1.5
+}

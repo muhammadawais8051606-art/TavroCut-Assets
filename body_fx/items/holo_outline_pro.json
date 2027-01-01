@@ -1,0 +1,25 @@
+{
+    "id":  "holo_outline_pro",
+    "name":  "Holo Outline",
+    "category":  "body_fx",
+    "effectType":  "holo_outline",
+    "baseEffect":  "bfx_holo_scan",
+    "primaryColor":  "#22D3EE",
+    "secondaryColor":  "#A78BFA",
+    "primaryHex":  "#22D3EE",
+    "secondaryHex":  "#A78BFA",
+    "edgeWidth":  3,
+    "thickness":  3,
+    "glowRadius":  12,
+    "glow":  0.85,
+    "offsetX":  0,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#22D3EE",
+                            "#A78BFA"
+                        ],
+    "icon":  "blur_on",
+    "subCategory":  "Glitch \u0026 Cyber"
+}

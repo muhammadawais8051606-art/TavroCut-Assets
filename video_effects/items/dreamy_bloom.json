@@ -1,0 +1,10 @@
+{
+    "id":  "dreamy_bloom",
+    "name":  "Dreamy Bloom",
+    "params":  {
+                   "softness":  0.45,
+                   "vibrance":  0.15,
+                   "bloom":  0.62
+               },
+    "subCategory":  "Trending"
+}

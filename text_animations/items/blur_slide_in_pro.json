@@ -1,0 +1,19 @@
+{
+    "id":  "blur_slide_in_pro",
+    "name":  "Blur Slide In",
+    "phase":  "in",
+    "mode":  "in",
+    "subCategory":  "In",
+    "duration_ms":  460,
+    "durationSec":  0.46,
+    "curve":  "easeOutCubic",
+    "translate_x":  -42,
+    "translate_y":  0,
+    "scale_from":  0.92,
+    "scale_to":  1,
+    "rotation_deg":  0,
+    "opacity_from":  0,
+    "opacity_to":  1,
+    "frequency":  0,
+    "amplitude":  0
+}

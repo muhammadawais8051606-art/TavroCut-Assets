@@ -1,0 +1,57 @@
+{
+    "id":  "sketch_to_final_art",
+    "title":  "Sketch To Final Art",
+    "name":  "Sketch To Final Art",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Step-by-step creative process reveal from draft to finish",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.7,
+                            "targetCutSec":  2.7,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "zoomin"
+                    ],
+    "filter_preset":  {
+                          "id":  "studio_crisp",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "PROCESS",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.7,
+                          "text":  "PROCESS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#EC4899",
+                          "secondaryColor":  "#1E1B4B",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "PROCESS",
+                          "badgeText":  "Art Reveal • Silent"
+                      }
+}

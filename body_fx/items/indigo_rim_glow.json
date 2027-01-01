@@ -1,0 +1,25 @@
+{
+    "id":  "indigo_rim_glow",
+    "name":  "Indigo Rim Glow",
+    "category":  "body_fx",
+    "effectType":  "rim_glow",
+    "baseEffect":  "bfx_electric_aura",
+    "primaryColor":  "#6366F1",
+    "secondaryColor":  "#C4B5FD",
+    "primaryHex":  "#6366F1",
+    "secondaryHex":  "#C4B5FD",
+    "edgeWidth":  3.2,
+    "thickness":  3.2,
+    "glowRadius":  16,
+    "glow":  0.85,
+    "offsetX":  0,
+    "opacity":  0.92,
+    "intensity":  80,
+    "speed":  1.2,
+    "previewGradient":  [
+                            "#6366F1",
+                            "#C4B5FD"
+                        ],
+    "icon":  "flare",
+    "subCategory":  "Glow \u0026 Aura"
+}

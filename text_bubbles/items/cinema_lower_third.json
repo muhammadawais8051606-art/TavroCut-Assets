@@ -1,0 +1,9 @@
+{
+    "id":  "cinema_lower_third",
+    "name":  "Cinema Lower Third",
+    "shape":  "bar",
+    "fillColor":  "#090D16E6",
+    "strokeColor":  "#8B5CF6",
+    "textColor":  "#F8FAFC",
+    "subCategory":  "Minimal"
+}

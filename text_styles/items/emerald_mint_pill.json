@@ -1,0 +1,10 @@
+{
+    "id":  "emerald_mint_pill",
+    "name":  "Emerald Mint Pill",
+    "textColor":  "#022C22",
+    "isBold":  true,
+    "fontFamily":  "Poppins",
+    "subCategory":  "Badge",
+    "backgroundColor":  "#34D399",
+    "backgroundStyle":  "pill"
+}

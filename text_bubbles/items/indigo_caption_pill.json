@@ -1,0 +1,9 @@
+{
+    "id":  "indigo_caption_pill",
+    "name":  "Indigo Caption Pill",
+    "shape":  "pill",
+    "fillColor":  "#4F46E5",
+    "strokeColor":  "#A78BFA",
+    "textColor":  "#FFFFFF",
+    "subCategory":  "Badge"
+}

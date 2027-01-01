@@ -1,0 +1,10 @@
+{
+    "id":  "anamorphic_flare",
+    "name":  "Anamorphic Flare",
+    "params":  {
+                   "flareStreak":  0.7,
+                   "tintHex":  "#38BDF8",
+                   "bloom":  0.35
+               },
+    "subCategory":  "Flash"
+}

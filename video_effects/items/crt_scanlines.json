@@ -1,0 +1,10 @@
+{
+    "id":  "crt_scanlines",
+    "name":  "CRT Scanlines",
+    "params":  {
+                   "scanlines":  0.65,
+                   "contrast":  1.12,
+                   "chromaShift":  2
+               },
+    "subCategory":  "Retro"
+}

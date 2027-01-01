@@ -1,0 +1,12 @@
+{
+    "id":  "midnight_frost_tag",
+    "name":  "Midnight Frost",
+    "textColor":  "#E0E7FF",
+    "isBold":  true,
+    "fontFamily":  "Inter",
+    "subCategory":  "Badge",
+    "strokeColor":  "#6366F1",
+    "strokeWidth":  1.5,
+    "backgroundColor":  "#131722CC",
+    "backgroundStyle":  "pill"
+}

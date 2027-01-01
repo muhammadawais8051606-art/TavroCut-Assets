@@ -1,0 +1,57 @@
+{
+    "id":  "studio_watch_macro",
+    "title":  "Studio Watch Macro",
+    "name":  "Studio Watch Macro",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Luxury macro pan with refined high-contrast studio look",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3,
+                            "targetCutSec":  3,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_black_car",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "PRECISION",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3,
+                          "text":  "PRECISION"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#E2E8F0",
+                          "secondaryColor":  "#020617",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "PRECISION",
+                          "badgeText":  "Macro • Silent"
+                      }
+}

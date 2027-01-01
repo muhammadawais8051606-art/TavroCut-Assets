@@ -1,0 +1,10 @@
+{
+    "id":  "flash_impact",
+    "name":  "Flash Impact",
+    "params":  {
+                   "decayMs":  220,
+                   "contrast":  1.15,
+                   "flashStrength":  0.85
+               },
+    "subCategory":  "Flash"
+}

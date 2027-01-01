@@ -1,0 +1,14 @@
+{
+    "id":  "indigo_glass_tag",
+    "name":  "Indigo Glass Tag",
+    "textColor":  "#FFFFFF",
+    "isBold":  true,
+    "fontFamily":  "Poppins",
+    "subCategory":  "Badge",
+    "strokeColor":  "#8B5CF6",
+    "strokeWidth":  1.5,
+    "backgroundColor":  "#4F46E5CC",
+    "backgroundStyle":  "pill",
+    "glowColor":  "#6366F1",
+    "glowRadius":  10
+}

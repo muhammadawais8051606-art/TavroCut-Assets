@@ -1,0 +1,12 @@
+{
+    "id":  "urdu_nastaliq_clean",
+    "name":  "Urdu Nastaliq Clean",
+    "textColor":  "#FFFFFF",
+    "isBold":  false,
+    "fontFamily":  "Noto Nastaliq Urdu",
+    "subCategory":  "Urdu/Hindi",
+    "strokeColor":  "#0B0E14",
+    "strokeWidth":  3.5,
+    "backgroundColor":  "#0B0E14AA",
+    "backgroundStyle":  "rounded"
+}

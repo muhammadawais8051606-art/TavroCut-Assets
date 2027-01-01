@@ -1,0 +1,12 @@
+{
+    "id":  "hindi_bold_stroke",
+    "name":  "Hindi Bold Stroke",
+    "textColor":  "#FFFBEB",
+    "isBold":  true,
+    "fontFamily":  "Noto Sans Devanagari",
+    "subCategory":  "Urdu/Hindi",
+    "strokeColor":  "#1E1B4B",
+    "strokeWidth":  4.5,
+    "glowColor":  "#F59E0B",
+    "glowRadius":  8
+}

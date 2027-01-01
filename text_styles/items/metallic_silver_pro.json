@@ -1,0 +1,12 @@
+{
+    "id":  "metallic_silver_pro",
+    "name":  "Metallic Silver",
+    "textColor":  "#E2E8F0",
+    "isBold":  true,
+    "fontFamily":  "Oswald",
+    "subCategory":  "Bold",
+    "strokeColor":  "#334155",
+    "strokeWidth":  3,
+    "glowColor":  "#94A3B8",
+    "glowRadius":  8
+}

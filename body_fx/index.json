@@ -1,8 +1,8 @@
 {
     "category":  "body_fx",
-    "version":  3,
-    "updatedAt":  "2026-12-31T06:05:00Z",
-    "count":  14,
+    "version":  2,
+    "updatedAt":  "2027-01-01T16:30:00Z",
+    "count":  24,
     "subCategories":  [
                           "Glow \u0026 Aura",
                           "Outline",
@@ -207,6 +207,156 @@
                                   },
                       "sizeBytes":  373,
                       "version":  1
+                  },
+                  {
+                      "id":  "neon_aura_pro",
+                      "name":  "Neon Aura",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow \u0026 Aura",
+                      "file":  "body_fx/items/neon_aura_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/neon_aura_pro.json",
+                      "preview":  {
+                                      "color":  "#8B5CF6",
+                                      "secondary":  "#6366F1",
+                                      "icon":  "auto_awesome"
+                                  },
+                      "sizeBytes":  680,
+                      "version":  2
+                  },
+                  {
+                      "id":  "electric_edge_pro",
+                      "name":  "Electric Edge",
+                      "category":  "body_fx",
+                      "subCategory":  "Outline",
+                      "file":  "body_fx/items/electric_edge_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/electric_edge_pro.json",
+                      "preview":  {
+                                      "color":  "#38BDF8",
+                                      "secondary":  "#818CF8",
+                                      "icon":  "bolt"
+                                  },
+                      "sizeBytes":  671,
+                      "version":  2
+                  },
+                  {
+                      "id":  "holo_outline_pro",
+                      "name":  "Holo Outline",
+                      "category":  "body_fx",
+                      "subCategory":  "Glitch \u0026 Cyber",
+                      "file":  "body_fx/items/holo_outline_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/holo_outline_pro.json",
+                      "preview":  {
+                                      "color":  "#22D3EE",
+                                      "secondary":  "#A78BFA",
+                                      "icon":  "blur_on"
+                                  },
+                      "sizeBytes":  676,
+                      "version":  2
+                  },
+                  {
+                      "id":  "ghost_trail_pro",
+                      "name":  "Ghost Trail",
+                      "category":  "body_fx",
+                      "subCategory":  "Clone \u0026 Ghost",
+                      "file":  "body_fx/items/ghost_trail_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/ghost_trail_pro.json",
+                      "preview":  {
+                                      "color":  "#A78BFA",
+                                      "secondary":  "#312E81",
+                                      "icon":  "filter_none"
+                                  },
+                      "sizeBytes":  681,
+                      "version":  2
+                  },
+                  {
+                      "id":  "indigo_rim_glow",
+                      "name":  "Indigo Rim Glow",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow \u0026 Aura",
+                      "file":  "body_fx/items/indigo_rim_glow.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/indigo_rim_glow.json",
+                      "preview":  {
+                                      "color":  "#6366F1",
+                                      "secondary":  "#C4B5FD",
+                                      "icon":  "flare"
+                                  },
+                      "sizeBytes":  677,
+                      "version":  2
+                  },
+                  {
+                      "id":  "violet_spark_edge",
+                      "name":  "Violet Spark",
+                      "category":  "body_fx",
+                      "subCategory":  "Outline",
+                      "file":  "body_fx/items/violet_spark_edge.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/violet_spark_edge.json",
+                      "preview":  {
+                                      "color":  "#A855F7",
+                                      "secondary":  "#EC4899",
+                                      "icon":  "bolt"
+                                  },
+                      "sizeBytes":  671,
+                      "version":  2
+                  },
+                  {
+                      "id":  "prism_clone_pro",
+                      "name":  "Prism Clone",
+                      "category":  "body_fx",
+                      "subCategory":  "Clone \u0026 Ghost",
+                      "file":  "body_fx/items/prism_clone_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/prism_clone_pro.json",
+                      "preview":  {
+                                      "color":  "#EC4899",
+                                      "secondary":  "#06B6D4",
+                                      "icon":  "layers"
+                                  },
+                      "sizeBytes":  680,
+                      "version":  2
+                  },
+                  {
+                      "id":  "cyber_grid_silhouette",
+                      "name":  "Cyber Grid Silhouette",
+                      "category":  "body_fx",
+                      "subCategory":  "Glitch \u0026 Cyber",
+                      "file":  "body_fx/items/cyber_grid_silhouette.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/cyber_grid_silhouette.json",
+                      "preview":  {
+                                      "color":  "#4ADE80",
+                                      "secondary":  "#06B6D4",
+                                      "icon":  "grid_on"
+                                  },
+                      "sizeBytes":  692,
+                      "version":  2
+                  },
+                  {
+                      "id":  "solar_rim_pro",
+                      "name":  "Solar Rim",
+                      "category":  "body_fx",
+                      "subCategory":  "Glow \u0026 Aura",
+                      "file":  "body_fx/items/solar_rim_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/solar_rim_pro.json",
+                      "preview":  {
+                                      "color":  "#F59E0B",
+                                      "secondary":  "#FEF08A",
+                                      "icon":  "wb_sunny"
+                                  },
+                      "sizeBytes":  668,
+                      "version":  2
+                  },
+                  {
+                      "id":  "phantom_echo_pro",
+                      "name":  "Phantom Echo",
+                      "category":  "body_fx",
+                      "subCategory":  "Clone \u0026 Ghost",
+                      "file":  "body_fx/items/phantom_echo_pro.json",
+                      "url":  "https://cdn.jsdelivr.net/gh/muhammadawais8051606-art/TavroCut-Assets@main/body_fx/items/phantom_echo_pro.json",
+                      "preview":  {
+                                      "color":  "#94A3B8",
+                                      "secondary":  "#0F172A",
+                                      "icon":  "motion_photos_on"
+                                  },
+                      "sizeBytes":  688,
+                      "version":  2
                   }
               ]
 }

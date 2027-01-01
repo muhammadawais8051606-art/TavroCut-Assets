@@ -1,0 +1,57 @@
+{
+    "id":  "roadtrip_chapter_reel",
+    "title":  "Roadtrip Chapter Reel",
+    "name":  "Roadtrip Chapter Reel",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Chapter-titled highway montage with crisp slides",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.8,
+                            "targetCutSec":  2.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "slideleft",
+                        "dissolve"
+                    ],
+    "filter_preset":  {
+                          "id":  "warm_golden_film",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "CHAPTER 01",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.8,
+                          "text":  "CHAPTER 01"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F97316",
+                          "secondaryColor":  "#1C1917",
+                          "motionType":  "slideleft",
+                          "sampleHeadline":  "CHAPTER 01",
+                          "badgeText":  "Chapters • Silent"
+                      }
+}

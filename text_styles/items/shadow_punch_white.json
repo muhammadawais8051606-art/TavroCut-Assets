@@ -1,0 +1,12 @@
+{
+    "id":  "shadow_punch_white",
+    "name":  "Shadow Punch White",
+    "textColor":  "#FFFFFF",
+    "isBold":  true,
+    "fontFamily":  "Bebas Neue",
+    "subCategory":  "Bold",
+    "strokeColor":  "#090D16",
+    "strokeWidth":  4.5,
+    "glowColor":  "#000000",
+    "glowRadius":  10
+}

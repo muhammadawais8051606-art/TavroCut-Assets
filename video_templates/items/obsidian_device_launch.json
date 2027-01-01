@@ -1,0 +1,57 @@
+{
+    "id":  "obsidian_device_launch",
+    "title":  "Obsidian Device Launch",
+    "name":  "Obsidian Device Launch",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Dark obsidian flagship reveal with Indigo Violet typography",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.4,
+                            "targetCutSec":  2.4,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoomin",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "moody_obsidian",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "NEXT GEN",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.4,
+                          "text":  "NEXT GEN"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#8B5CF6",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "zoomin",
+                          "sampleHeadline":  "NEXT GEN",
+                          "badgeText":  "Flagship • Silent"
+                      }
+}

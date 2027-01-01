@@ -1,0 +1,57 @@
+{
+    "id":  "matte_stealth_edit",
+    "title":  "Matte Stealth Edit",
+    "name":  "Matte Stealth Edit",
+    "category":  "car_velocity",
+    "category_label":  "Car \u0026 Velocity Edits",
+    "subCategory":  "Car \u0026 Velocity Edits",
+    "description":  "Stealth matte black grade with clean wide letterbox",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.5,
+                            "targetCutSec":  2.5,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "smoothleft"
+                    ],
+    "filter_preset":  {
+                          "id":  "matte_black_car",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "film_grain_35mm"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "STEALTH MODE",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.5,
+                          "text":  "STEALTH MODE"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#64748B",
+                          "secondaryColor":  "#020617",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "STEALTH MODE",
+                          "badgeText":  "Letterbox • Silent"
+                      }
+}

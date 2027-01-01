@@ -1,0 +1,57 @@
+{
+    "id":  "sneaker_drop_zoom",
+    "title":  "Sneaker Drop Zoom",
+    "name":  "Sneaker Drop Zoom",
+    "category":  "tech_product",
+    "category_label":  "Tech \u0026 Product Reveal",
+    "subCategory":  "Tech \u0026 Product Reveal",
+    "description":  "Punchy zoom transitions for footwear and streetwear drops",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  1.9,
+                            "targetCutSec":  1.9,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "zoomin",
+                        "slideleft"
+                    ],
+    "filter_preset":  {
+                          "id":  "studio_crisp",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "flash_impact"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "LIMITED DROP",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  1.9,
+                          "text":  "LIMITED DROP"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#F43F5E",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "zoomin",
+                          "sampleHeadline":  "LIMITED DROP",
+                          "badgeText":  "Zoom Drop • Silent"
+                      }
+}

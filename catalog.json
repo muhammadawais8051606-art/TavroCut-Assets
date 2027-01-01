@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0",
-    "updatedAt":  "2026-12-31T13:15:00Z",
+    "version":  "2.0.0",
+    "updatedAt":  "2027-01-01T16:30:00Z",
     "categories":  {
                        "video_templates":  "video_templates/index.json",
                        "clip_animations":  "clip_animations/index.json",
@@ -19,44 +19,57 @@
                        "sound_fx":  "sound_fx/index.json",
                        "backgrounds":  "backgrounds/index.json",
                        "masks":  "masks/index.json",
-                       "sfx":  "sfx/index.json"
+                       "sfx":  "sfx/index.json",
+                       "luts":  "luts/index.json"
                    },
     "ai_models":  {
                       "auto_captions":  [
-                          {
-                              "id":  "whisper_tiny_multilingual",
-                              "name":  "Fast Multilingual (Urdu, Hindi, English)",
-                              "engine":  "whisper_ggml",
-                              "languages":  ["en", "ur", "hi", "auto"],
-                              "size_mb":  32.2,
-                              "recommended_for":  "Low-RAM & fast devices",
-                              "license":  "MIT",
-                              "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin",
-                              "filename":  "ggml-tiny-q5_1.bin"
-                          },
-                          {
-                              "id":  "whisper_base_multilingual",
-                              "name":  "Pro Multilingual (Higher Accuracy)",
-                              "engine":  "whisper_ggml",
-                              "languages":  ["en", "ur", "hi", "auto"],
-                              "size_mb":  59.7,
-                              "recommended_for":  "Best accuracy for Urdu, Hindi & English",
-                              "is_default":  true,
-                              "license":  "MIT",
-                              "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base-q5_1.bin",
-                              "filename":  "ggml-base-q5_1.bin"
-                          },
-                          {
-                              "id":  "whisper_tiny_en",
-                              "name":  "Ultra-Fast English Only",
-                              "engine":  "whisper_ggml",
-                              "languages":  ["en"],
-                              "size_mb":  32.2,
-                              "recommended_for":  "Fastest English-only captions",
-                              "license":  "MIT",
-                              "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.en-q5_1.bin",
-                              "filename":  "ggml-tiny.en-q5_1.bin"
-                          }
-                      ]
+                                            {
+                                                "id":  "whisper_tiny_multilingual",
+                                                "name":  "Fast Multilingual (Urdu, Hindi, English)",
+                                                "engine":  "whisper_ggml",
+                                                "languages":  [
+                                                                  "en",
+                                                                  "ur",
+                                                                  "hi",
+                                                                  "auto"
+                                                              ],
+                                                "size_mb":  32.2,
+                                                "recommended_for":  "Low-RAM \u0026 fast devices",
+                                                "license":  "MIT",
+                                                "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin",
+                                                "filename":  "ggml-tiny-q5_1.bin"
+                                            },
+                                            {
+                                                "id":  "whisper_base_multilingual",
+                                                "name":  "Pro Multilingual (Higher Accuracy)",
+                                                "engine":  "whisper_ggml",
+                                                "languages":  [
+                                                                  "en",
+                                                                  "ur",
+                                                                  "hi",
+                                                                  "auto"
+                                                              ],
+                                                "size_mb":  59.7,
+                                                "recommended_for":  "Best accuracy for Urdu, Hindi \u0026 English",
+                                                "is_default":  true,
+                                                "license":  "MIT",
+                                                "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base-q5_1.bin",
+                                                "filename":  "ggml-base-q5_1.bin"
+                                            },
+                                            {
+                                                "id":  "whisper_tiny_en",
+                                                "name":  "Ultra-Fast English Only",
+                                                "engine":  "whisper_ggml",
+                                                "languages":  [
+                                                                  "en"
+                                                              ],
+                                                "size_mb":  32.2,
+                                                "recommended_for":  "Fastest English-only captions",
+                                                "license":  "MIT",
+                                                "download_url":  "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.en-q5_1.bin",
+                                                "filename":  "ggml-tiny.en-q5_1.bin"
+                                            }
+                                        ]
                   }
 }

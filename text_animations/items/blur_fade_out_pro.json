@@ -1,0 +1,19 @@
+{
+    "id":  "blur_fade_out_pro",
+    "name":  "Blur Fade Out",
+    "phase":  "out",
+    "mode":  "out",
+    "subCategory":  "Out",
+    "duration_ms":  440,
+    "durationSec":  0.44,
+    "curve":  "easeInCubic",
+    "translate_x":  32,
+    "translate_y":  0,
+    "scale_from":  1,
+    "scale_to":  0.88,
+    "rotation_deg":  0,
+    "opacity_from":  1,
+    "opacity_to":  0,
+    "frequency":  0,
+    "amplitude":  0
+}

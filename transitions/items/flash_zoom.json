@@ -1,0 +1,8 @@
+{
+    "id":  "flash_zoom",
+    "name":  "Flash Zoom",
+    "ffmpegXfade":  "zoomin",
+    "defaultDurationSec":  0.45,
+    "motionBlur":  0.45,
+    "subCategory":  "Zoom"
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "monsoon_rain_mood",
+    "title":  "Monsoon Rain Mood",
+    "name":  "Monsoon Rain Mood",
+    "category":  "cinematic_travel",
+    "category_label":  "Cinematic Travel \u0026 Reels",
+    "subCategory":  "Cinematic Travel \u0026 Reels",
+    "description":  "Cool emerald-noir mood for rainy window and street reels",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  3.6,
+                            "targetCutSec":  3.6,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "dissolve",
+                        "fadeblack"
+                    ],
+    "filter_preset":  {
+                          "id":  "emerald_noir",
+                          "intensity":  0.72,
+                          "letterbox":  true
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "RAINY DAYS",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  3.6,
+                          "text":  "RAINY DAYS"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#2DD4BF",
+                          "secondaryColor":  "#042F2E",
+                          "motionType":  "dissolve",
+                          "sampleHeadline":  "RAINY DAYS",
+                          "badgeText":  "Moody Cut • Silent"
+                      }
+}

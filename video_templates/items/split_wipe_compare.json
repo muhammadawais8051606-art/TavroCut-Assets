@@ -1,0 +1,57 @@
+{
+    "id":  "split_wipe_compare",
+    "title":  "Split Wipe Compare",
+    "name":  "Split Wipe Compare",
+    "category":  "before_after",
+    "category_label":  "Before / After \u0026 Showcase",
+    "subCategory":  "Before / After \u0026 Showcase",
+    "description":  "Crisp left-to-right wipe revealing Before vs After edits",
+    "version":  2,
+    "is_silent":  true,
+    "aspectRatio":  "9:16",
+    "adaptive_pacing":  {
+                            "min_segments":  3,
+                            "max_segments":  6,
+                            "target_segment_seconds":  2.8,
+                            "targetCutSec":  2.8,
+                            "minSegments":  3,
+                            "maxSegments":  6,
+                            "preserve_full_duration":  true
+                        },
+    "transitions":  [
+                        "wipeleft",
+                        "wiperight"
+                    ],
+    "filter_preset":  {
+                          "id":  "studio_crisp",
+                          "intensity":  0.72,
+                          "letterbox":  false
+                      },
+    "video_fx":  [
+                     "vignette"
+                 ],
+    "text_overlays":  [
+                          {
+                              "position":  "center",
+                              "style":  "bold_clean",
+                              "default_text":  "BEFORE / AFTER",
+                              "animation":  "fade",
+                              "start_fraction":  0.04,
+                              "end_fraction":  0.34
+                          }
+                      ],
+    "textSlots":  [
+                      {
+                          "startSec":  0.2,
+                          "endSec":  2.8,
+                          "text":  "BEFORE / AFTER"
+                      }
+                  ],
+    "preview_style":  {
+                          "primaryColor":  "#8B5CF6",
+                          "secondaryColor":  "#0B0E14",
+                          "motionType":  "wipeleft",
+                          "sampleHeadline":  "BEFORE / AFTER",
+                          "badgeText":  "Wipe Reveal • Silent"
+                      }
+}
